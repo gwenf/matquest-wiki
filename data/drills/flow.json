@@ -1,0 +1,162 @@
+[
+  {
+    "id": "drill-guard-retention-flow",
+    "name": "Guard retention flow",
+    "drillType": "flow",
+    "focusArea": "Guard retention",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Your partner passes at about half speed and never commits to the pin. You keep recovering. There is no winner — the point is continuous movement.",
+    "steps": [
+      "Partner starts standing in your open guard and begins passing at roughly 50% speed.",
+      "Recover your guard continuously using frames, hip movement, and leg repositioning.",
+      "If your partner passes, they immediately release and reset to standing.",
+      "Neither person is trying to win. Keep the movement unbroken for the full round.",
+      "Swap roles and repeat."
+    ],
+    "relatedMoves": ["guard-retention", "open-guard", "shrimp-escape", "granby-roll", "torreando-pass"]
+  },
+  {
+    "id": "drill-position-flow-circuit",
+    "name": "Positional flow circuit",
+    "drillType": "flow",
+    "focusArea": "Transitions",
+    "category": "passing",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Cycle through the dominant top positions in order with no resistance. Builds a feel for how the pins connect rather than treating each as a separate destination.",
+    "steps": [
+      "Start in side control on a compliant partner.",
+      "Move to knee-on-belly, then to mount, then to the back, then to north-south.",
+      "Return through the same positions in reverse order.",
+      "Keep your weight connected throughout — no popping up between positions.",
+      "Repeat continuously, then swap roles."
+    ],
+    "relatedMoves": ["side-control", "knee-on-belly", "mount", "back-control", "north-south", "guard-to-mount-transition"]
+  },
+  {
+    "id": "drill-escape-flow",
+    "name": "Bottom escape flow",
+    "drillType": "flow",
+    "focusArea": "Escapes",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Your partner cycles through top positions while you escape each one in turn. Trains the recognition step — what position am I in, what is the escape — as much as the escapes.",
+    "steps": [
+      "Partner establishes side control at light pressure.",
+      "You escape to guard or turtle; they immediately take the next position.",
+      "They cycle side control, mount, knee-on-belly, north-south, and back control in any order.",
+      "Keep escaping continuously without stopping to reset.",
+      "Run for the full round, then swap."
+    ],
+    "relatedMoves": ["side-control-escape", "elbow-knee-escape", "back-escape", "knee-on-belly-escape", "north-south-escape"]
+  },
+  {
+    "id": "drill-sweep-pass-flow",
+    "name": "Sweep and pass flow",
+    "drillType": "flow",
+    "focusArea": "Top and bottom transitions",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "A continuous loop: bottom sweeps, top ends up on the bottom, sweeps back. Nobody resists, and the loop never stops.",
+    "steps": [
+      "Bottom player sweeps the top player with a sweep of their choice.",
+      "The swept player immediately establishes guard from the bottom.",
+      "They then sweep in turn, and the cycle repeats.",
+      "Keep the pace conversational — this is about smooth transitions, not winning exchanges.",
+      "Vary the sweeps each cycle rather than repeating one."
+    ],
+    "relatedMoves": ["butterfly-sweep", "scissor-sweep", "tripod-sweep", "open-guard", "guard-passing"]
+  },
+  {
+    "id": "drill-takedown-flow",
+    "name": "Standing flow",
+    "drillType": "flow",
+    "focusArea": "Standing transitions",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Light standing exchanges where both people enter takedowns and neither finishes hard. Builds comfort in the standing phase without the wear of live wrestling.",
+    "steps": [
+      "Start in a light hand fight with your partner.",
+      "Enter a takedown at about 50% and let your partner defend and counter.",
+      "They then enter their own takedown, and you defend and counter in turn.",
+      "Nobody finishes a takedown — you break contact and reset instead.",
+      "Keep moving continuously for the round."
+    ],
+    "relatedMoves": ["double-leg", "single-leg", "sprawl", "clinch-pummeling", "snap-down"]
+  },
+  {
+    "id": "drill-back-take-flow",
+    "name": "Back take and escape flow",
+    "drillType": "flow",
+    "focusArea": "Back control",
+    "category": "back",
+    "position": "back-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 7,
+    "description": "One partner takes the back, the other escapes, and the roles immediately swap. Both halves of the position get equal volume, which rarely happens in live rolling.",
+    "steps": [
+      "Partner establishes back control with both hooks and a seatbelt grip.",
+      "You escape by defending the neck and sliding your shoulders to the mat.",
+      "As soon as you are out and facing them, they let you take their back.",
+      "Continue swapping continuously for the full round.",
+      "No submissions — the focus is the position, not the finish."
+    ],
+    "relatedMoves": ["back-control", "back-escape", "body-triangle", "turtle", "rear-naked-choke"]
+  },
+  {
+    "id": "drill-guard-pass-recover-flow",
+    "name": "Pass and recover loop",
+    "drillType": "flow",
+    "focusArea": "Passing and retention",
+    "category": "passing",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Top passes, bottom lets them arrive, then immediately recovers guard. A high-volume way to get repetitions on both sides of the passing exchange.",
+    "steps": [
+      "Top player passes the guard using any pass, at moderate speed.",
+      "Bottom player allows the pass to complete and the pin to settle briefly.",
+      "Bottom player then recovers guard using frames and hip movement.",
+      "Top player immediately passes again.",
+      "Run the loop for the full round, then swap roles."
+    ],
+    "relatedMoves": ["guard-passing", "guard-retention", "knee-slice-pass", "torreando-pass", "shrimp-escape"]
+  },
+  {
+    "id": "drill-submission-chain-flow",
+    "name": "Guard submission flow",
+    "drillType": "flow",
+    "focusArea": "Guard attacks",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Move between guard submissions continuously without finishing any of them. Trains the transitions between attacks, which is where most submissions actually come from.",
+    "steps": [
+      "Start in closed guard with your partner offering light, consistent defence.",
+      "Enter an armbar, then flow to a triangle, then to an omoplata, then back to guard.",
+      "Add the kimura and the guillotine into the rotation as you get comfortable.",
+      "Never finish — move to the next attack as soon as the current one is set.",
+      "Keep the rotation unbroken for the full round."
+    ],
+    "relatedMoves": ["armbar-from-guard", "triangle-choke", "omoplata", "kimura", "guillotine-choke", "closed-guard"]
+  }
+]

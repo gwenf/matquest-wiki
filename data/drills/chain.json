@@ -1,0 +1,222 @@
+[
+  {
+    "id": "drill-armbar-triangle-omoplata",
+    "name": "Armbar to triangle to omoplata",
+    "drillType": "chain",
+    "focusArea": "Attack chaining",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The classic closed guard attack triangle. Each defence your partner gives opens the next attack, which is exactly how these three are meant to be used.",
+    "steps": [
+      "From closed guard, break posture and attack the armbar.",
+      "Partner defends by pulling the arm out and stacking — transition to the triangle.",
+      "Partner defends the triangle by posturing and freeing the trapped arm — transition to the omoplata.",
+      "Reset to closed guard and repeat the full chain.",
+      "Partner should defend at a consistent, moderate level so the chain keeps flowing."
+    ],
+    "relatedMoves": ["armbar-from-guard", "triangle-choke", "omoplata", "closed-guard"]
+  },
+  {
+    "id": "drill-snapdown-to-back",
+    "name": "Snap down to the back",
+    "drillType": "chain",
+    "focusArea": "Front headlock attacks",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "no-gi",
+    "durationMinutes": 8,
+    "description": "Links the snap down, the front headlock, and the go-behind into one sequence. This is the most common no-gi route from a hand fight to back control.",
+    "steps": [
+      "Start in a standing hand fight at collar-tie range.",
+      "Snap your partner down sharply and step back as you pull.",
+      "Secure the front headlock with a chin strap and control of the near arm.",
+      "Circle to the side of the controlled arm and take the back as they try to stand.",
+      "Reset to standing and repeat. Partner gives realistic but non-resisting reactions."
+    ],
+    "relatedMoves": ["snap-down", "front-headlock", "back-control", "turtle", "guillotine-choke"]
+  },
+  {
+    "id": "drill-scissor-to-hipbump",
+    "name": "Scissor sweep to hip bump",
+    "drillType": "chain",
+    "focusArea": "Sweep chaining",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Two fundamental sweeps that fail in opposite directions. When your partner posts against one, the other is already there.",
+    "steps": [
+      "Attack the scissor sweep from closed guard.",
+      "Partner defends by posting their arm out wide and basing away from the sweep.",
+      "Immediately sit up into the hip bump sweep in the other direction.",
+      "If they defend the hip bump by posturing back, switch to the kimura.",
+      "Reset and repeat both directions."
+    ],
+    "relatedMoves": ["scissor-sweep", "hip-bump-sweep", "kimura", "closed-guard"]
+  },
+  {
+    "id": "drill-knee-slice-to-backstep",
+    "name": "Knee slice to back step",
+    "drillType": "chain",
+    "focusArea": "Passing chains",
+    "category": "passing",
+    "position": "half-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The two directions out of the same passing position. When the knee cut gets blocked by a frame, the back step goes the other way around.",
+    "steps": [
+      "Establish the headquarters position with your knee between your partner's legs.",
+      "Attack the knee slice pass on one side.",
+      "Partner blocks with a knee shield or a strong frame.",
+      "Back step in the opposite direction and pass to the other side.",
+      "Reset and repeat, alternating which side you attack first."
+    ],
+    "relatedMoves": ["knee-slice-pass", "long-step-pass", "headquarters-position", "knee-shield-half-guard"]
+  },
+  {
+    "id": "drill-tripod-to-sickle",
+    "name": "Tripod to sickle sweep",
+    "drillType": "chain",
+    "focusArea": "Sweep chaining",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Two open guard sweeps off identical grips that go in opposite directions. Drilled together, they cover both of the partner's escape routes.",
+    "steps": [
+      "Establish open guard against a standing partner with a foot on the hip and a heel grip.",
+      "Attack the tripod sweep, taking them backward.",
+      "Partner steps their trapped leg back to recover base.",
+      "Immediately switch to the sickle sweep in the other direction.",
+      "Reset and repeat, alternating which sweep you lead with."
+    ],
+    "relatedMoves": ["tripod-sweep", "sickle-sweep", "open-guard", "overhead-sweep"]
+  },
+  {
+    "id": "drill-armdrag-to-back",
+    "name": "Arm drag to back take",
+    "drillType": "chain",
+    "focusArea": "Back takes",
+    "category": "back",
+    "position": "butterfly-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 7,
+    "description": "The arm drag is only half the technique. Drilling it through to hooks makes the difference between a drag that works and one that just annoys people.",
+    "steps": [
+      "Sit in butterfly guard facing your partner, who is kneeling.",
+      "Grip their wrist and triceps and drag the arm across your centre line.",
+      "Move your own hips to the outside as the drag happens.",
+      "Come up behind them and insert both hooks with a seatbelt grip.",
+      "Reset and repeat, 10 reps each side."
+    ],
+    "relatedMoves": ["arm-drag", "butterfly-guard", "back-control", "butterfly-sweep"]
+  },
+  {
+    "id": "drill-half-guard-underhook-chain",
+    "name": "Half guard underhook to sweep or back",
+    "drillType": "chain",
+    "focusArea": "Half guard offence",
+    "category": "guard",
+    "position": "half-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "One underhook, two destinations. Which one you get depends entirely on how your partner reacts, which is why it has to be drilled as a fork rather than a fixed sequence.",
+    "steps": [
+      "Start in bottom half guard and win the underhook.",
+      "Come up onto your elbow and then your hand into the dogfight.",
+      "If your partner drives into you, take the old school sweep by grabbing the far ankle.",
+      "If your partner pulls away or whizzers, circle behind to take the back.",
+      "Reset and repeat, letting your partner vary the reaction."
+    ],
+    "relatedMoves": ["underhook-half-guard-sweep", "old-school-sweep", "half-guard", "underhook", "back-control"]
+  },
+  {
+    "id": "drill-single-to-double",
+    "name": "Single leg to double leg",
+    "drillType": "chain",
+    "focusArea": "Takedown chaining",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Takedowns rarely land on the first attempt. Chaining between the two most common leg attacks trains you to keep attacking rather than resetting.",
+    "steps": [
+      "Start in a standing hand fight and shoot the single leg.",
+      "Partner defends by whizzering or pulling their leg back.",
+      "Switch immediately to the double leg by driving to their other side.",
+      "If the double is defended with a sprawl, come up to the front headlock.",
+      "Reset to standing and repeat."
+    ],
+    "relatedMoves": ["single-leg", "double-leg", "sprawl", "front-headlock", "single-leg-defense"]
+  },
+  {
+    "id": "drill-mount-attack-chain",
+    "name": "Mount attack chain",
+    "drillType": "chain",
+    "focusArea": "Mount offence",
+    "category": "mount",
+    "position": "mount",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "durationMinutes": 8,
+    "description": "Three mount attacks that share a setup. The partner's defence to each one hands you the next, and the back take catches them when they turn away from all three.",
+    "steps": [
+      "Establish a high mount with your knees in your partner's armpits.",
+      "Attack the cross collar choke with a deep first grip.",
+      "When they defend by pushing the arm across, attack the americana or the armbar.",
+      "When they bridge and turn away, follow to take the back.",
+      "Reset to mount and repeat."
+    ],
+    "relatedMoves": ["mount", "cross-collar-choke", "americana", "armbar-from-mount", "back-control"]
+  },
+  {
+    "id": "drill-guillotine-darce-anaconda",
+    "name": "Front headlock choke chain",
+    "drillType": "chain",
+    "focusArea": "Front headlock attacks",
+    "category": "submissions",
+    "position": "front-headlock",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "durationMinutes": 8,
+    "description": "Three chokes from one control position, each available depending on where the partner's arm ends up. Drill the entries and stop short of the finishes.",
+    "steps": [
+      "Establish the front headlock on a partner who is down on all fours.",
+      "If their near arm is out, attack the guillotine.",
+      "If their near arm is in, thread through for the d'arce.",
+      "If they roll away from the d'arce, follow into the anaconda.",
+      "Set each grip and stop before finishing. Reset and repeat."
+    ],
+    "relatedMoves": ["front-headlock", "guillotine-choke", "darce-choke", "anaconda-choke", "turtle"]
+  },
+  {
+    "id": "drill-dlr-sweep-berimbolo",
+    "name": "De La Riva sweep to berimbolo",
+    "drillType": "chain",
+    "focusArea": "Guard offence",
+    "category": "guard",
+    "position": "de-la-riva-guard",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "durationMinutes": 9,
+    "description": "The modern competitive guard fork. The sweep and the back take come off the same hook, and the partner's base tells you which one is there.",
+    "steps": [
+      "Establish De La Riva guard with a hook behind the knee and an ankle or sleeve grip.",
+      "Off-balance them backward and attack the De La Riva sweep.",
+      "If they post and drive forward to defend, invert underneath into the berimbolo.",
+      "Come out behind them and establish back control.",
+      "Reset and repeat. Go slowly — the inversion needs control, not speed."
+    ],
+    "relatedMoves": ["de-la-riva-guard", "de-la-riva-sweep", "berimbolo", "back-control"]
+  }
+]

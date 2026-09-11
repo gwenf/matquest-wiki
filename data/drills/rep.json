@@ -1,0 +1,242 @@
+[
+  {
+    "id": "drill-armbar-guard-reps",
+    "name": "Armbar from guard — 20 reps a side",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Straight repetition on the armbar entry from closed guard with a compliant partner, to make the angle and the leg swing automatic.",
+    "steps": [
+      "Partner kneels in your closed guard with normal posture, offering light resistance only.",
+      "Break their posture, establish your grip on the target arm, and create your angle.",
+      "Swing the leg over the head and finish to the point of extension — no pressure at the end.",
+      "Reset your partner to the starting posture and repeat.",
+      "Do 20 reps on one side, then 20 on the other."
+    ],
+    "relatedMoves": ["armbar-from-guard", "armbar", "closed-guard", "pendulum-sweep"]
+  },
+  {
+    "id": "drill-triangle-entry-reps",
+    "name": "Triangle entry reps",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Repetition on getting the legs into the triangle and finding the angle. Stop before the squeeze so you can do high volume without cooking your partner's neck.",
+    "steps": [
+      "Partner kneels in your guard with one arm in and one arm out.",
+      "Break posture, shoot the leg over the shoulder, and lock the figure-four.",
+      "Create your angle by turning your hips perpendicular and pull the head down.",
+      "Stop at the point where the choke would tighten — do not finish.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": ["triangle-choke", "closed-guard", "armbar-from-guard", "omoplata"]
+  },
+  {
+    "id": "drill-scissor-sweep-reps",
+    "name": "Scissor sweep reps",
+    "drillType": "rep",
+    "focusArea": "Sweeping",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Volume on one of the first sweeps most people learn. The angle and the posture break are what make it work, so drill those, not just the leg motion.",
+    "steps": [
+      "Partner kneels in your closed guard with a neutral base.",
+      "Establish your grips, break their posture, and create an angle.",
+      "Set the shin across their torso and the other leg behind their knee.",
+      "Scissor the legs and come up on top into mount.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": ["scissor-sweep", "closed-guard", "mount", "pendulum-sweep"]
+  },
+  {
+    "id": "drill-hip-bump-reps",
+    "name": "Hip bump sweep reps",
+    "drillType": "rep",
+    "focusArea": "Sweeping",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "The sit-up motion is the whole technique. High reps build the explosiveness that makes it land against a resisting opponent.",
+    "steps": [
+      "Partner kneels in your closed guard with their weight slightly back.",
+      "Sit up explosively, posting on your elbow then your hand.",
+      "Reach your free arm over their shoulder and drive your hip into their torso.",
+      "Roll them over and finish in mount.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": ["hip-bump-sweep", "kimura", "closed-guard", "mount"]
+  },
+  {
+    "id": "drill-knee-slice-reps",
+    "name": "Knee slice pass reps",
+    "drillType": "rep",
+    "focusArea": "Guard passing",
+    "category": "passing",
+    "position": "half-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The highest-percentage pass in jiu-jitsu deserves the most repetitions. Focus on the underhook and the diagonal angle of the cut.",
+    "steps": [
+      "Start in your partner's half guard with your knee positioned to cut across.",
+      "Establish the underhook or shoulder pressure on the far side.",
+      "Slice the knee across on a diagonal, keeping your hips low.",
+      "Finish by settling chest-to-chest in side control.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": ["knee-slice-pass", "half-guard", "side-control", "crossface", "underhook"]
+  },
+  {
+    "id": "drill-torreando-reps",
+    "name": "Toreando pass reps",
+    "drillType": "rep",
+    "focusArea": "Guard passing",
+    "category": "passing",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "A footwork drill as much as a passing drill. The hands steer, but the feet do the actual passing.",
+    "steps": [
+      "Partner lies in open guard with their legs up, offering light resistance.",
+      "Grip both legs at the knees or pants and push them down and to one side.",
+      "Move your feet quickly around to the open side, keeping your hips clear of their hooks.",
+      "Land chest-to-chest in side control or knee-on-belly.",
+      "Reset and repeat, alternating sides, 20 reps total."
+    ],
+    "relatedMoves": ["torreando-pass", "open-guard", "side-control", "knee-on-belly", "leg-drag-pass"]
+  },
+  {
+    "id": "drill-upa-reps",
+    "name": "Bridge and roll reps",
+    "drillType": "rep",
+    "focusArea": "Mount escapes",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "Repetition on the upa until the trap-bridge-roll sequence happens as one movement rather than three.",
+    "steps": [
+      "Partner mounts you with their weight forward and one hand posted.",
+      "Trap their posting arm at the wrist and hook their leg on the same side.",
+      "Bridge explosively over that shoulder and roll them over.",
+      "Land inside their guard and pause before resetting.",
+      "Repeat 15 reps each side."
+    ],
+    "relatedMoves": ["bridge-and-roll-escape", "upa-escape", "mount", "closed-guard"]
+  },
+  {
+    "id": "drill-elbow-knee-reps",
+    "name": "Elbow-knee escape reps",
+    "drillType": "rep",
+    "focusArea": "Mount escapes",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "The other half of the mount escape pair. Getting to half guard counts as a successful rep — do not rush to full guard.",
+    "steps": [
+      "Partner mounts you with a low, based mount.",
+      "Frame on their hip or thigh with your forearm.",
+      "Bridge slightly, shrimp your hips out, and thread your knee into the space.",
+      "Recover to half guard and pause, then continue to full guard if the space is there.",
+      "Repeat 15 reps each side."
+    ],
+    "relatedMoves": ["elbow-knee-escape", "mount", "half-guard", "shrimp-escape"]
+  },
+  {
+    "id": "drill-rnc-hand-fighting-reps",
+    "name": "Rear naked choke grip reps",
+    "drillType": "rep",
+    "focusArea": "Back attacks",
+    "category": "submissions",
+    "position": "back-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Most rear naked chokes are won in the hand fight, not the squeeze. Drill getting the arm under the chin against a partner who defends at a fixed level.",
+    "steps": [
+      "Take back control with both hooks and a seatbelt grip.",
+      "Partner defends their neck with both hands at about 50% effort.",
+      "Strip one hand and feed your choking arm under the chin.",
+      "Lock the figure-four grip and stop — do not apply the squeeze.",
+      "Partner resets their defence and you repeat, 15 reps each side."
+    ],
+    "relatedMoves": ["rear-naked-choke", "back-control", "body-triangle", "bow-and-arrow-choke"]
+  },
+  {
+    "id": "drill-double-leg-reps",
+    "name": "Double leg entry reps",
+    "drillType": "rep",
+    "focusArea": "Takedown entries",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Partner reps on the double leg entry. Use a crash pad if you have one, and agree beforehand how far each rep goes.",
+    "steps": [
+      "Start in a standing hand fight with your partner at normal range.",
+      "Change levels and penetrate to the double leg, locking your hands behind their knees.",
+      "Drive through to the finish, or stop at the lift point if you are limiting the impact.",
+      "Partner resets to standing.",
+      "Repeat 10 reps each side, then swap."
+    ],
+    "relatedMoves": ["double-leg", "single-leg", "high-crotch", "clinch-pummeling"]
+  },
+  {
+    "id": "drill-kimura-reps",
+    "name": "Kimura grip reps from side control",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "The kimura grip appears everywhere, so the entry is worth isolating. Stop at the grip and the body position, not the finish.",
+    "steps": [
+      "Establish side control with your partner's far arm available.",
+      "Trap their wrist, thread your other arm under, and lock the figure-four.",
+      "Step over or switch your hips to the position that makes the lock available.",
+      "Stop before applying rotation. Hold the position for two seconds.",
+      "Reset and repeat, 12 reps each side."
+    ],
+    "relatedMoves": ["kimura", "side-control", "north-south", "americana"]
+  },
+  {
+    "id": "drill-butterfly-sweep-reps",
+    "name": "Butterfly sweep reps",
+    "drillType": "rep",
+    "focusArea": "Sweeping",
+    "category": "guard",
+    "position": "butterfly-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Repetition on the elevate-and-fall mechanic. The underhook comes first every single rep, even when your partner is not resisting.",
+    "steps": [
+      "Sit in butterfly guard with both hooks in and an underhook on one side.",
+      "Off-balance your partner toward the underhook side.",
+      "Fall to that side while elevating with the opposite hook.",
+      "Follow the rotation and come up on top, staying chest-to-chest.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": ["butterfly-sweep", "butterfly-guard", "underhook", "arm-drag"]
+  }
+]

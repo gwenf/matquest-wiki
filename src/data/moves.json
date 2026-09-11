@@ -1,0 +1,4188 @@
+[
+  {
+    "id": "fifty-fifty",
+    "name": "50/50 guard",
+    "aliases": [
+      "Fifty fifty",
+      "50-50"
+    ],
+    "moveType": "position",
+    "position": "leg-entanglement",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A symmetrical leg entanglement where both players have one leg triangled around the other's in a mirrored configuration. Because it is symmetrical, both players have access to broadly the same attacks.",
+    "keyDetails": [
+      "The position is neutral by nature — advantage comes from grips, angle, and who moves first.",
+      "Controlling the opponent's free leg is usually what breaks the symmetry.",
+      "Sitting up and creating an angle beats lying flat and stalling.",
+      "Know your competition ruleset — leg lock legality in 50/50 varies by organisation and belt."
+    ],
+    "commonMistakes": [
+      "Treating it as a stalling position rather than working for an angle.",
+      "Ignoring the opponent's grips while focusing only on your own attack.",
+      "Attacking a heel hook without controlling the hip, which lets them simply spin free."
+    ],
+    "relatedMoves": [
+      "heel-hook",
+      "straight-ankle-lock",
+      "saddle",
+      "single-leg-x-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "americana",
+    "name": "Americana",
+    "aliases": [
+      "Ude garami",
+      "Keylock",
+      "Figure-four armlock",
+      "Paintbrush"
+    ],
+    "moveType": "submission",
+    "position": "side-control",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A shoulder lock from a top pin where the opponent's arm is bent at ninety degrees and rotated toward their head using a figure-four grip. The mirror image of the kimura.",
+    "keyDetails": [
+      "Pin their wrist to the mat first, then thread your other arm underneath for the figure-four.",
+      "Slide the elbow toward their hip as you lift, which is what applies the pressure.",
+      "Keep your chest and shoulder weight on them so they cannot turn into you.",
+      "Lift the elbow rather than pushing the wrist down."
+    ],
+    "commonMistakes": [
+      "Lifting the wrist instead of the elbow, which does nothing.",
+      "Losing the pin while setting the grip, letting them turn in.",
+      "Letting their arm straighten out of the ninety-degree angle."
+    ],
+    "relatedMoves": [
+      "kimura",
+      "side-control",
+      "mount",
+      "armbar-from-mount",
+      "scarf-hold"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "anaconda-choke",
+    "name": "Anaconda choke",
+    "aliases": [
+      "Anaconda"
+    ],
+    "moveType": "submission",
+    "position": "front-headlock",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A head-and-arm choke from a front headlock where your arm threads under the opponent's near arm and around their neck, finished by rolling them onto their side and driving in.",
+    "keyDetails": [
+      "The arm threads through the same gap as a d'arce, but the finish direction differs.",
+      "Roll the opponent toward the side of the trapped arm and come up on top.",
+      "Drive your chest into them and walk your feet toward their head to finish.",
+      "Lock the figure-four grip before you roll, not during."
+    ],
+    "commonMistakes": [
+      "Rolling before the grip is locked.",
+      "Rolling in the wrong direction, which loosens rather than tightens the choke.",
+      "Staying on the side after the roll instead of driving up and in."
+    ],
+    "relatedMoves": [
+      "darce-choke",
+      "front-headlock",
+      "guillotine-choke",
+      "turtle"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "ankle-pick",
+    "name": "Ankle pick",
+    "aliases": [
+      "Ankle picks"
+    ],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Reaching down to grab the opponent's ankle while simultaneously driving their upper body in the opposite direction, dropping them onto their back or side.",
+    "keyDetails": [
+      "The upper-body push and the ankle pull must happen at the same moment.",
+      "Time it when their weight is already loaded onto the leg you are picking.",
+      "A collar or head grip gives you the steering to make the opponent's weight shift.",
+      "Change levels rather than bending at the waist to reach the ankle."
+    ],
+    "commonMistakes": [
+      "Grabbing the ankle without moving their upper body, so they simply step out.",
+      "Picking a leg that has no weight on it.",
+      "Reaching down and exposing the neck to a front headlock."
+    ],
+    "relatedMoves": [
+      "single-leg",
+      "snap-down",
+      "knee-tap",
+      "double-leg"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "arm-drag",
+    "name": "Arm drag",
+    "aliases": [
+      "Drag",
+      "Arrasto"
+    ],
+    "moveType": "transition",
+    "position": "butterfly-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Grabbing the opponent's wrist and triceps and pulling their arm across your body, which turns their shoulders and exposes their back or side. Works seated, standing, and from most guards.",
+    "keyDetails": [
+      "Two points of contact — wrist and triceps — give you control of the whole arm.",
+      "Drag the arm across your centre line so their shoulders turn away from you.",
+      "Move your own body to the outside as you drag; the drag alone does not take the back.",
+      "It works identically standing and seated, which makes it high-value to drill."
+    ],
+    "commonMistakes": [
+      "Pulling the arm without moving your own hips, so they simply re-square.",
+      "Gripping only the wrist, which lets them circle the elbow free.",
+      "Dragging and then pausing instead of immediately attacking the exposed back."
+    ],
+    "relatedMoves": [
+      "butterfly-guard",
+      "back-control",
+      "russian-tie",
+      "butterfly-sweep",
+      "collar-drag"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "arm-triangle-choke",
+    "name": "Arm triangle choke",
+    "aliases": [
+      "Head and arm choke",
+      "Kata gatame"
+    ],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A choke using your own arm and the opponent's shoulder to compress both sides of their neck, typically finished from side control after sliding off to the side.",
+    "keyDetails": [
+      "Their arm must be across their own neck, pressed by their shoulder into the far carotid.",
+      "Your head goes tight to theirs and your shoulder drives into the near side.",
+      "Come off to the side and drive your hips forward to tighten the finish.",
+      "Walking your hips toward their head increases the pressure considerably."
+    ],
+    "commonMistakes": [
+      "Trying to finish while still square on top, where there is no compression.",
+      "Leaving space between your head and their shoulder.",
+      "Letting their trapped arm slip back down to their side."
+    ],
+    "relatedMoves": [
+      "mount",
+      "side-control",
+      "darce-choke",
+      "north-south-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "armbar",
+    "name": "Armbar",
+    "aliases": [
+      "Juji gatame",
+      "Straight armbar",
+      "Arm bar"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A joint lock that hyperextends the opponent's elbow by trapping the arm between your legs with the thumb pointing up, and bridging the hips against the joint. Available from almost every position.",
+    "keyDetails": [
+      "Pinch your knees together so the arm cannot slide out.",
+      "The opponent's thumb should point upward so the elbow bends the wrong way against your hips.",
+      "Keep their arm tight to your chest and control the wrist before lifting the hips.",
+      "Bridge the hips slowly and smoothly rather than jerking — this is a joint, not a rope."
+    ],
+    "commonMistakes": [
+      "Letting the knees come apart, which gives them room to pull the arm free.",
+      "Lifting the hips before the arm is controlled at the wrist.",
+      "Crossing the feet over the face and pushing, rather than clamping the knees."
+    ],
+    "relatedMoves": [
+      "armbar-from-guard",
+      "armbar-from-mount",
+      "triangle-choke",
+      "omoplata",
+      "kimura"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "armbar-from-guard",
+    "name": "Armbar from guard",
+    "aliases": [
+      "Juji gatame from guard"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From closed guard, breaking the opponent's posture, creating an angle, and swinging a leg over their head to isolate and extend the arm.",
+    "keyDetails": [
+      "Break their posture and create an angle before attempting to swing the leg over.",
+      "Control the target arm at the wrist or sleeve throughout the transition.",
+      "Your leg comes over the head tight and fast; a slow swing gets stacked.",
+      "It shares its setup with the pendulum sweep, so they flow into each other."
+    ],
+    "commonMistakes": [
+      "Attacking from square on with their posture intact.",
+      "Losing control of the arm during the transition.",
+      "Leaving space under the hips so the opponent can stack and posture out."
+    ],
+    "relatedMoves": [
+      "armbar",
+      "closed-guard",
+      "pendulum-sweep",
+      "triangle-choke",
+      "omoplata"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "armbar-from-mount",
+    "name": "Armbar from mount",
+    "aliases": [
+      "Mounted armbar"
+    ],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From mount, isolating one of the opponent's arms, stepping over their head, and sitting back to extend the elbow.",
+    "keyDetails": [
+      "Isolate the arm and clear it across their centre line before moving your leg.",
+      "Move to a high mount or S-mount first so there is room to step over.",
+      "Keep your weight down on their chest during the transition to the top of the head.",
+      "Sit back slowly, staying tight, rather than throwing yourself backward."
+    ],
+    "commonMistakes": [
+      "Stepping over the head before the arm is isolated, losing the mount for nothing.",
+      "Sitting back too far and letting them roll or stack you.",
+      "Letting the arm bend and getting stuck defending instead of finishing."
+    ],
+    "relatedMoves": [
+      "armbar",
+      "mount",
+      "s-mount",
+      "americana",
+      "cross-collar-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "back-control",
+    "name": "Back control",
+    "aliases": [
+      "Back mount",
+      "Rear mount",
+      "Pegada nas costas"
+    ],
+    "moveType": "position",
+    "position": "back-control",
+    "category": "back",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Attacking from behind the opponent with both heels hooked inside their thighs and the upper body controlled, usually with a seatbelt grip. It is the most dominant position in the sport because the opponent cannot see or face you.",
+    "keyDetails": [
+      "Both hooks in and a seatbelt grip — one arm over the shoulder, one under the armpit.",
+      "Stay attached to the back and to one side, not squarely behind, so they cannot flatten you.",
+      "Control the opponent's hands: if they defend the neck, strip the defensive grips first.",
+      "A body triangle is an alternative to hooks when the size difference allows it."
+    ],
+    "commonMistakes": [
+      "Crossing the ankles in front of the opponent, which invites a footlock and loses control.",
+      "Going for the choke before stripping the defensive hands.",
+      "Letting the opponent slide down and put their shoulders on the mat to escape."
+    ],
+    "relatedMoves": [
+      "rear-naked-choke",
+      "bow-and-arrow-choke",
+      "body-triangle",
+      "back-escape",
+      "turtle"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "back-escape",
+    "name": "Back escape",
+    "aliases": [
+      "Escaping back control",
+      "Shoulder slide escape"
+    ],
+    "moveType": "escape",
+    "position": "back-control",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping back control by defending the neck, sliding the shoulders down to the mat toward the choking-arm side, and working the hips out to turn in and face the opponent.",
+    "keyDetails": [
+      "Neck defence comes first and never stops — the escape is worthless if you get choked doing it.",
+      "Slide your shoulders toward the mat on the side of their choking arm.",
+      "Clear one hook at a time with your own leg or hand rather than trying to clear both.",
+      "Once your back is flat on the mat you are winning; turn in from there."
+    ],
+    "commonMistakes": [
+      "Sliding toward the wrong shoulder, straight into the choking arm's power.",
+      "Prying at the hooks while leaving the neck exposed.",
+      "Turning in too early, before the hooks are cleared, which gives up the choke."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "rear-naked-choke",
+      "body-triangle",
+      "turtle"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "baseball-choke",
+    "name": "Baseball bat choke",
+    "aliases": [
+      "Baseball choke"
+    ],
+    "moveType": "submission",
+    "position": "knee-on-belly",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke where both hands grip the same collar with the palms facing opposite directions, like holding a baseball bat, then the body rotates to close the strangle.",
+    "keyDetails": [
+      "Both hands grip the same collar, one palm up and one palm down.",
+      "The finish comes from rotating your body, often by moving toward north-south.",
+      "It is commonly entered from knee-on-belly or while passing the guard.",
+      "Set the grips before you commit to the rotation."
+    ],
+    "commonMistakes": [
+      "Setting the second grip too shallow.",
+      "Rotating before the grips are fully established.",
+      "Giving up the position to chase the rotation and losing both."
+    ],
+    "relatedMoves": [
+      "knee-on-belly",
+      "cross-collar-choke",
+      "side-control",
+      "north-south"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "berimbolo",
+    "name": "Berimbolo",
+    "aliases": [
+      "Berimbolo back take"
+    ],
+    "moveType": "transition",
+    "position": "de-la-riva-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "An inverted rotation from De La Riva guard where the bottom player spins underneath the opponent to come out behind them and take the back. A signature technique of the modern competitive guard game.",
+    "keyDetails": [
+      "The De La Riva hook and a grip on the far collar or belt control the rotation.",
+      "Invert under their hips rather than rolling out to the side.",
+      "The goal is the back, so establish hooks as you come out of the rotation.",
+      "It is grip-dependent and works best in the gi, where the collar grip is reliable."
+    ],
+    "commonMistakes": [
+      "Inverting without secure grips, which just puts you on your shoulders under a passer.",
+      "Rotating too slowly, so the opponent steps away before you finish.",
+      "Coming out of the roll without getting hooks in and settling for a scramble."
+    ],
+    "relatedMoves": [
+      "de-la-riva-guard",
+      "back-control",
+      "de-la-riva-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "bicep-slicer",
+    "name": "Bicep slicer",
+    "aliases": [
+      "Biceps slicer",
+      "Arm crush"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Catch wrestling",
+    "description": "A compression lock where a shin or forearm is placed into the crook of the opponent's elbow and their forearm is pulled against it, compressing the muscle and the joint.",
+    "keyDetails": [
+      "The fulcrum goes into the bend of the elbow, and their arm closes around it.",
+      "It is a compression lock, so it hurts before it damages — but it can damage quickly.",
+      "It is banned in many gi rulesets at lower belts, so check before using it in competition.",
+      "Control their body first, or the pressure is easy to roll away from."
+    ],
+    "commonMistakes": [
+      "Applying it without controlling their hips, so they roll straight out.",
+      "Cranking it suddenly rather than applying pressure gradually.",
+      "Using it in a competition where it is not legal for your belt level."
+    ],
+    "relatedMoves": [
+      "kneebar",
+      "armbar",
+      "closed-guard",
+      "leg-lock-safety"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "body-lock-takedown",
+    "name": "Body lock takedown",
+    "aliases": [
+      "Body lock",
+      "Bear hug takedown"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From double underhooks with the hands locked behind the opponent's back, walking them off balance and tripping or lifting them to the mat.",
+    "keyDetails": [
+      "Lock low around the hips so their hips cannot separate from yours.",
+      "Walk them backward or sideways to break their base before trying to finish.",
+      "A trip with the leg behind theirs makes the finish much easier than a pure lift.",
+      "Keep your head tight to their chest or shoulder to deny them a frame."
+    ],
+    "commonMistakes": [
+      "Locking too high, which they can sit down and break out of.",
+      "Trying to lift with the back instead of walking and tripping.",
+      "Leaving space between the hips, which gives them room to defend."
+    ],
+    "relatedMoves": [
+      "double-underhooks",
+      "clinch-pummeling",
+      "underhook",
+      "osoto-gari"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "body-triangle",
+    "name": "Body triangle",
+    "aliases": [
+      "Body lock triangle"
+    ],
+    "moveType": "control",
+    "position": "back-control",
+    "category": "back",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A back control variation where instead of hooks, the legs form a triangle around the opponent's torso. It offers very strong control and frees up the legs from having to fight for hooks.",
+    "keyDetails": [
+      "Lock the triangle across the hips and abdomen, not over the floating ribs.",
+      "Stay on the side of the locked triangle so the opponent cannot spin into you.",
+      "It frees your attention for hand fighting since the legs are locked and self-maintaining."
+    ],
+    "commonMistakes": [
+      "Locking too high on the ribs, which is uncomfortable but not controlling.",
+      "Staying flat behind the opponent, letting them work their shoulders to the mat.",
+      "Relying on the leg squeeze alone without any upper-body control."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "rear-naked-choke",
+      "back-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "bow-and-arrow-choke",
+    "name": "Bow and arrow choke",
+    "aliases": [
+      "Bow-and-arrow"
+    ],
+    "moveType": "submission",
+    "position": "back-control",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke from back control using a deep collar grip with one hand and a grip on the opponent's far pant leg or knee with the other, pulling in opposite directions like drawing a bow.",
+    "keyDetails": [
+      "The collar grip must be deep, over the shoulder and behind the neck.",
+      "The pant grip and the collar grip pull in opposite directions — that opposition is the choke.",
+      "Rotate your body perpendicular to theirs and drop your hips toward the mat.",
+      "It is one of the highest-percentage gi chokes in competition."
+    ],
+    "commonMistakes": [
+      "Pulling both hands in the same direction instead of in opposition.",
+      "A shallow collar grip that slides off under pressure.",
+      "Staying directly behind them rather than rotating to the side."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "rear-naked-choke",
+      "cross-collar-choke",
+      "clock-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "bridge-and-roll-escape",
+    "name": "Bridge and roll",
+    "aliases": [
+      "Upa",
+      "Upa escape",
+      "Bridge escape"
+    ],
+    "moveType": "escape",
+    "position": "mount",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The classic mount escape: trap one of the opponent's arms and the leg on the same side, then bridge explosively over that shoulder to roll them off and land inside their guard.",
+    "keyDetails": [
+      "Trap the arm and the leg on the same side, or they will simply post and stop the roll.",
+      "Bridge over your shoulder, not straight up — the roll is diagonal.",
+      "Drive off both feet with the heels close to your hips for maximum power.",
+      "Turn into them as you land so you finish inside their guard rather than beside them."
+    ],
+    "commonMistakes": [
+      "Bridging without trapping the arm, which lets them post out easily.",
+      "Bridging straight up instead of rolling over the trapped shoulder.",
+      "Bridging with the feet too far from the hips, which kills the power."
+    ],
+    "relatedMoves": [
+      "mount",
+      "upa-escape",
+      "elbow-knee-escape",
+      "shrimp-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "bulldog-choke",
+    "name": "Bulldog choke",
+    "aliases": [
+      "Headlock choke"
+    ],
+    "moveType": "submission",
+    "position": "turtle",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A choke applied to a turtled or downed opponent from the side or behind, wrapping the neck with the forearm and squeezing against your own body.",
+    "keyDetails": [
+      "Wrap the neck with the forearm blade against the throat, not the jaw.",
+      "Keep your chest tight against their back or shoulder to close any gap.",
+      "Control their hips or body so they cannot spin out while you tighten.",
+      "It is a common opportunistic attack when someone turtles under pressure."
+    ],
+    "commonMistakes": [
+      "Wrapping the jaw rather than the throat, which becomes a neck crank.",
+      "Leaving space between your body and theirs.",
+      "Squeezing without controlling their hips, so they simply roll free."
+    ],
+    "relatedMoves": [
+      "turtle",
+      "front-headlock",
+      "guillotine-choke",
+      "rear-naked-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "butterfly-guard",
+    "name": "Butterfly guard",
+    "aliases": [
+      "Hooks guard",
+      "Guarda borboleta"
+    ],
+    "moveType": "position",
+    "position": "butterfly-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Seated guard with both insteps hooked inside the opponent's thighs. The hooks let you elevate and off-balance the opponent, making it one of the most sweep-heavy guards.",
+    "keyDetails": [
+      "Sit up and stay chest-to-chest — butterfly guard played flat on the back loses its power.",
+      "The hooks lift; the upper-body grip steers. You need both to sweep.",
+      "An underhook or a body-lock gives you the connection to take the opponent with you.",
+      "Constant off-balancing in small increments beats one big committed lift."
+    ],
+    "commonMistakes": [
+      "Lying back and trying to hook-lift without any upper-body connection.",
+      "Letting the opponent flatten your hooks by pushing your knees down to the mat.",
+      "Sitting square in front of the opponent instead of creating an angle."
+    ],
+    "relatedMoves": [
+      "butterfly-sweep",
+      "arm-drag",
+      "x-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "butterfly-sweep",
+    "name": "Butterfly sweep",
+    "aliases": [
+      "Elevator sweep",
+      "Hook sweep from butterfly"
+    ],
+    "moveType": "sweep",
+    "position": "butterfly-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From butterfly guard with an underhook or upper-body grip, the bottom player falls to one side while elevating the opponent with the opposite hook, rolling them over and coming up on top.",
+    "keyDetails": [
+      "Get the underhook or a strong upper-body connection before attempting to elevate.",
+      "Off-balance the opponent toward the side you are sweeping before you lift.",
+      "You fall to one side and the hook lifts on the other — the two happen together.",
+      "Keep your chest connected to theirs through the whole rotation so you arrive on top."
+    ],
+    "commonMistakes": [
+      "Lifting with the hook while lying flat, which has no leverage.",
+      "Sweeping without any upper-body grip, so they simply post and stay up.",
+      "Lifting straight up instead of up and across."
+    ],
+    "relatedMoves": [
+      "butterfly-guard",
+      "arm-drag",
+      "x-guard-sweep",
+      "underhook"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "calf-slicer",
+    "name": "Calf slicer",
+    "aliases": [
+      "Calf crush",
+      "Leg slicer"
+    ],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Catch wrestling",
+    "description": "A compression lock where your shin is placed behind the opponent's knee and their leg is folded over it, compressing the calf muscle and the knee joint.",
+    "keyDetails": [
+      "The shin acts as a fulcrum in the back of their knee.",
+      "Folding their lower leg over the fulcrum creates the compression.",
+      "Like all compression locks it can cause damage quickly, so apply gradually.",
+      "It is banned in many gi rulesets below brown belt."
+    ],
+    "commonMistakes": [
+      "Applying it suddenly rather than progressively.",
+      "Failing to control their body, so they roll out of it.",
+      "Using it in competition without checking the rules."
+    ],
+    "relatedMoves": [
+      "kneebar",
+      "bicep-slicer",
+      "leg-lock-safety",
+      "saddle"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "can-opener",
+    "name": "Can opener",
+    "aliases": [
+      "Neck crank",
+      "Fisherman's crank"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A neck crank applied from inside the opponent's closed guard by gripping behind their head and pulling it toward their chest. Legal in some rulesets and banned in others.",
+    "keyDetails": [
+      "It is a neck crank, not a choke — the pressure is on the cervical spine.",
+      "It is illegal in many competition rulesets, including most gi tournaments.",
+      "Because it targets the spine, it deserves particular care in training.",
+      "It is included here mainly so you can recognise and defend it."
+    ],
+    "commonMistakes": [
+      "Applying it in training without care — neck cranks injure with little warning.",
+      "Using it in a competition where it is banned.",
+      "Relying on it instead of learning to open the guard properly."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "standing-guard-break",
+      "leg-lock-safety"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "clock-choke",
+    "name": "Clock choke",
+    "aliases": [
+      "Relogio"
+    ],
+    "moveType": "submission",
+    "position": "turtle",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke applied to a turtled opponent using a deep collar grip from above while your body walks around their head like the hands of a clock.",
+    "keyDetails": [
+      "Get the collar grip deep before you start walking around.",
+      "Your chest weight stays on their back so they cannot roll away.",
+      "The walk around the head is what tightens the choke — the grip stays still.",
+      "Blocking their far arm or hip stops them from rolling out."
+    ],
+    "commonMistakes": [
+      "Walking around before the grip is deep enough.",
+      "Taking the weight off their back, letting them stand or roll.",
+      "Pulling with the arm rather than using the body rotation."
+    ],
+    "relatedMoves": [
+      "turtle",
+      "bow-and-arrow-choke",
+      "back-control",
+      "cross-collar-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "closed-guard",
+    "name": "Closed guard",
+    "aliases": [
+      "Full guard",
+      "Guarda fechada"
+    ],
+    "moveType": "position",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Bottom player wraps both legs around the opponent's waist and locks the ankles behind their back. The most controlling and most fundamental guard, and the position where most beginners first learn to attack off their back.",
+    "keyDetails": [
+      "Control the opponent's posture first — a broken-down opponent cannot pass or strike effectively.",
+      "Keep your hips mobile. Closed guard is a base to angle off from, not a place to lie flat.",
+      "Grip fighting decides the exchange: control sleeves, collars, wrists, or the head before committing to an attack.",
+      "Breaking their posture and creating an angle sets up almost every attack from here."
+    ],
+    "commonMistakes": [
+      "Lying flat with the legs locked and no grips, letting the opponent posture up and work.",
+      "Crossing the ankles and relying on squeeze alone instead of controlling posture and grips.",
+      "Letting the opponent get both elbows inside your knees, which is the first step of most guard breaks."
+    ],
+    "relatedMoves": [
+      "hip-bump-sweep",
+      "scissor-sweep",
+      "armbar-from-guard",
+      "triangle-choke",
+      "kimura",
+      "guard-retention"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "collar-sleeve-guard",
+    "name": "Collar and sleeve guard",
+    "aliases": [
+      "Collar sleeve"
+    ],
+    "moveType": "position",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi open guard using a collar grip on one side and a sleeve grip on the other, with a foot in the hip or biceps. The asymmetric grips make it a strong platform for off-balancing and submissions.",
+    "keyDetails": [
+      "The collar grip breaks posture; the sleeve grip takes away the post on the other side.",
+      "The foot on the hip or biceps holds the distance the grips have created.",
+      "With one arm controlled and posture broken, the far side opens for triangles and sweeps."
+    ],
+    "commonMistakes": [
+      "Holding the collar with a bent arm, which lets the opponent posture straight up.",
+      "Letting the opponent strip the sleeve grip and stack you.",
+      "Forgetting the leg, so the grips carry all the work and eventually fail."
+    ],
+    "relatedMoves": [
+      "triangle-choke",
+      "omoplata",
+      "sickle-sweep",
+      "open-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "collar-drag",
+    "name": "Collar drag",
+    "aliases": [],
+    "moveType": "transition",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi variation of the arm drag using a collar grip to pull the opponent's upper body down and past you, creating an angle to come up behind them or take the back.",
+    "keyDetails": [
+      "Pull the collar down and across rather than straight toward you.",
+      "Your body has to move as the drag happens — off the line they are travelling on.",
+      "It works particularly well from a seated guard against a standing passer."
+    ],
+    "commonMistakes": [
+      "Pulling the collar while staying square in front of them.",
+      "Holding the collar too loosely to break their posture.",
+      "Failing to follow up immediately once they are dragged past."
+    ],
+    "relatedMoves": [
+      "arm-drag",
+      "open-guard",
+      "back-control",
+      "collar-sleeve-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "cross-collar-choke",
+    "name": "Cross collar choke",
+    "aliases": [
+      "Cross choke",
+      "X choke",
+      "Juji jime"
+    ],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A gi choke using both hands gripping deep into the opponent's collars in a crossed configuration, closing both carotid arteries when the elbows drop and the hands rotate.",
+    "keyDetails": [
+      "The first grip must be deep, thumb inside the collar, behind their neck.",
+      "The second hand goes under or over the first depending on the variation you want.",
+      "Drop your elbows to the mat and expand your chest — do not pull with the arms.",
+      "Bring your head down beside theirs to close the distance and tighten the choke."
+    ],
+    "commonMistakes": [
+      "Shallow grips that cannot reach the sides of the neck.",
+      "Pulling the collars apart rather than rotating the wrists and dropping the elbows.",
+      "Posturing up to finish, which loses both the mount and the choke."
+    ],
+    "relatedMoves": [
+      "mount",
+      "closed-guard",
+      "loop-choke",
+      "bow-and-arrow-choke",
+      "baseball-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "crossface",
+    "name": "Crossface",
+    "aliases": [
+      "Cross face"
+    ],
+    "moveType": "control",
+    "position": "side-control",
+    "category": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Driving the forearm or upper arm across the opponent's face and jawline to turn their head away from you. A foundational control detail that underpins most top pressure.",
+    "keyDetails": [
+      "Turning the head away turns the shoulders, and the hips follow the shoulders.",
+      "Pressure comes from driving with the shoulder and hips, not from pulling with the arm.",
+      "Combined with a far-side underhook it makes the opponent's turn-in nearly impossible.",
+      "Place it across the jaw and cheek rather than the throat."
+    ],
+    "commonMistakes": [
+      "Reaching across without any pressure, which lets the opponent frame on the arm.",
+      "Using the arm alone instead of connecting it to the shoulder and hips.",
+      "Pushing on the throat rather than the jaw, which is both less effective and unsafe."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "north-south",
+      "knee-slice-pass",
+      "underhook"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "darce-choke",
+    "name": "D'arce choke",
+    "aliases": [
+      "Darce",
+      "Brabo choke"
+    ],
+    "moveType": "submission",
+    "position": "front-headlock",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A head-and-arm choke where your arm threads under the opponent's near arm and across the back of their neck, with the other arm completing the figure-four, compressing their neck against their own shoulder.",
+    "keyDetails": [
+      "Thread the arm deep so your biceps is against the side of their neck.",
+      "Their trapped arm must stay in; if it escapes, the choke disappears.",
+      "Drop your hips and drive your chest down to tighten the compression.",
+      "It is commonly found from a front headlock or when passing a turtled opponent."
+    ],
+    "commonMistakes": [
+      "Threading the arm too shallow, so there is no pressure on the neck.",
+      "Finishing before the figure-four is locked.",
+      "Letting them straighten their trapped arm and clear it."
+    ],
+    "relatedMoves": [
+      "anaconda-choke",
+      "front-headlock",
+      "arm-triangle-choke",
+      "turtle",
+      "guillotine-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "de-la-riva-guard",
+    "name": "De La Riva guard",
+    "aliases": [
+      "DLR",
+      "De la Riva"
+    ],
+    "moveType": "position",
+    "position": "de-la-riva-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "An open guard where the bottom player hooks one leg around the outside of the opponent's lead leg, with the foot hooking behind their knee. Named after Ricardo De La Riva.",
+    "keyDetails": [
+      "The DLR hook wraps outside the lead leg and the foot hooks behind the knee, not the ankle.",
+      "The free leg pushes on the far hip or knee to control distance and complete the frame.",
+      "A grip on the ankle, sleeve, or collar is what turns the hook into real off-balancing.",
+      "Pulling with the hook while pushing with the other leg creates the rotational force for sweeps."
+    ],
+    "commonMistakes": [
+      "Hooking with no grips, letting the opponent step back and strip the hook.",
+      "Letting the opponent flatten you onto your back instead of staying on your side.",
+      "Sitting too far away, so the hook has no tension and cannot off-balance anyone."
+    ],
+    "relatedMoves": [
+      "de-la-riva-sweep",
+      "berimbolo",
+      "open-guard",
+      "x-guard",
+      "reverse-de-la-riva-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "de-la-riva-sweep",
+    "name": "De La Riva sweep",
+    "aliases": [
+      "DLR sweep"
+    ],
+    "moveType": "sweep",
+    "position": "de-la-riva-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From De La Riva guard, the bottom player uses the hook behind the opponent's knee together with grips on the ankle or sleeve to off-balance them backward or to the side and come up on top.",
+    "keyDetails": [
+      "The DLR hook pulls their knee toward you while the free leg pushes the far hip away.",
+      "An ankle grip on the hooked leg prevents them from stepping out of the sweep.",
+      "Off-balancing in small increments reveals which direction they are vulnerable in.",
+      "Come up onto a knee as they fall rather than staying on your back."
+    ],
+    "commonMistakes": [
+      "Pulling with the hook alone and giving them time to rebuild base.",
+      "Losing the grip on the ankle, which is what keeps them trapped.",
+      "Flattening onto the back instead of staying on the side."
+    ],
+    "relatedMoves": [
+      "de-la-riva-guard",
+      "berimbolo",
+      "sickle-sweep",
+      "x-guard-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "deep-half-guard",
+    "name": "Deep half guard",
+    "aliases": [
+      "Deep half"
+    ],
+    "moveType": "position",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Bottom player slides underneath the opponent, ending up beneath their hips with one of their legs trapped between the arms and legs. From here the opponent's base is compromised and sweeps are available.",
+    "keyDetails": [
+      "Get your head to the outside of the trapped leg — head on the inside invites trouble.",
+      "You must be fully underneath the opponent's centre of gravity for the sweeps to work.",
+      "Control the far leg or hip so the opponent cannot simply step over and flatten you."
+    ],
+    "commonMistakes": [
+      "Stopping halfway under the opponent, where you have neither the sweep nor the guard.",
+      "Leaving the head on the inside of the leg, which exposes the neck and the back.",
+      "Staying in deep half without working — it is a transitional position, not a resting place."
+    ],
+    "relatedMoves": [
+      "half-guard",
+      "waiter-sweep",
+      "old-school-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "double-leg",
+    "name": "Double leg takedown",
+    "aliases": [
+      "Double leg",
+      "Morote gari",
+      "Blast double"
+    ],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Shooting in on both of the opponent's legs, driving through with the shoulder and lifting or running them backward to put them on the mat. The most recognisable takedown in grappling.",
+    "keyDetails": [
+      "Change levels before you shoot — dropping the hips is what gets you under them.",
+      "Penetration step: the lead knee drives to the mat between their feet.",
+      "Head position on the inside or outside determines the finish; keep the head up either way.",
+      "The finish comes from driving forward and turning, not from pulling with the arms."
+    ],
+    "commonMistakes": [
+      "Shooting from too far away, which lets them sprawl easily.",
+      "Bending at the waist instead of changing levels with the legs.",
+      "Dropping the head, which invites a guillotine or a front headlock."
+    ],
+    "relatedMoves": [
+      "single-leg",
+      "sprawl",
+      "high-crotch",
+      "clinch-pummeling",
+      "snap-down"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "double-under-pass",
+    "name": "Double under pass",
+    "aliases": [
+      "Double unders pass",
+      "Stack pass"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player threads both arms under the opponent's legs, lifts the hips, and stacks their weight forward over them before sliding around to a pin.",
+    "keyDetails": [
+      "Lock the hands under the hips or grip the belt to control the whole lower body.",
+      "Stack their weight over their own shoulders to take away hip mobility.",
+      "Walk your feet toward their head as you stack rather than pushing with the arms.",
+      "Come around to the side low and connected, not high over the top."
+    ],
+    "commonMistakes": [
+      "Stacking with the head too low, which invites a guillotine or a back take.",
+      "Lifting with the back instead of walking the hips forward.",
+      "Releasing the stack too early so they can bring the legs back in."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "over-under-pass",
+      "side-control",
+      "closed-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "double-underhooks",
+    "name": "Double underhooks",
+    "aliases": [
+      "Body lock",
+      "Double unders"
+    ],
+    "moveType": "control",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Both arms threaded under the opponent's arms with the hands locked behind their back, controlling their torso completely. A powerful clinch position that leads to body lock takedowns.",
+    "keyDetails": [
+      "Lock the hands low on the back, around the hips, rather than high between the shoulder blades.",
+      "Head position on the chest or to one side keeps them from framing on your face.",
+      "Closing the gap so your hips connect with theirs is what makes the lift or trip available."
+    ],
+    "commonMistakes": [
+      "Locking high on the back, which lets the opponent sit down and break the grip.",
+      "Standing upright with straight legs instead of loading the hips underneath.",
+      "Leaving space between the bodies, giving them room to frame and pummel out."
+    ],
+    "relatedMoves": [
+      "underhook",
+      "body-lock-takedown",
+      "clinch-pummeling",
+      "russian-tie"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "duck-under",
+    "name": "Duck under",
+    "aliases": [],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From a clinch or a tie-up, lifting the opponent's arm and ducking your head underneath it to move behind them and take their back or complete a takedown.",
+    "keyDetails": [
+      "Lift their elbow up and step your head under in one continuous motion.",
+      "Change levels slightly as you duck so you go under rather than around.",
+      "Finish by getting your hips behind theirs, not just your head.",
+      "It pairs naturally with the Russian tie, where the arm is already isolated."
+    ],
+    "commonMistakes": [
+      "Ducking without lifting the arm, so you run into their shoulder.",
+      "Standing up too early and arriving beside them rather than behind.",
+      "Ducking into the side where they still have a strong underhook."
+    ],
+    "relatedMoves": [
+      "russian-tie",
+      "arm-drag",
+      "back-control",
+      "clinch-pummeling"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "elbow-knee-escape",
+    "name": "Elbow-knee escape",
+    "aliases": [
+      "Elbow escape from mount",
+      "Knee-elbow escape"
+    ],
+    "moveType": "escape",
+    "position": "mount",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping mount by framing on the opponent's hip, shrimping to create space, and threading a knee through into half guard and then full guard.",
+    "keyDetails": [
+      "Frame on the hip or thigh, not on the chest — the hip is where the space comes from.",
+      "Shrimp and immediately insert the knee before the space closes.",
+      "Getting one leg out to half guard is a genuine win; do not rush for full guard.",
+      "Keep your elbows tight to your body so they cannot be isolated."
+    ],
+    "commonMistakes": [
+      "Pushing on the chest, which is strong for them and weak for you.",
+      "Shrimping without a frame, so the opponent simply follows your hips.",
+      "Letting the elbows drift away from the body and getting armbarred."
+    ],
+    "relatedMoves": [
+      "mount",
+      "shrimp-escape",
+      "bridge-and-roll-escape",
+      "half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "electric-chair",
+    "name": "Electric chair",
+    "aliases": [
+      "Crotch ripper"
+    ],
+    "moveType": "submission",
+    "position": "half-guard",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "Catch wrestling",
+    "description": "A groin and hip stretch applied from a half guard or lockdown position, where the opponent's legs are separated while their upper body is controlled. Also functions as a sweep.",
+    "keyDetails": [
+      "It is primarily a hip and adductor stretch rather than a joint lock.",
+      "Control the upper body so they cannot simply sit up and relieve the pressure.",
+      "It doubles as a sweep, so take the position if the submission is not there.",
+      "Apply gradually — hip and groin injuries take a long time to heal."
+    ],
+    "commonMistakes": [
+      "Applying it explosively.",
+      "Attempting it without upper-body control.",
+      "Chasing the submission when the sweep is clearly available."
+    ],
+    "relatedMoves": [
+      "half-guard",
+      "leg-lock-safety",
+      "old-school-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "ezekiel-choke",
+    "name": "Ezekiel choke",
+    "aliases": [
+      "Sode guruma jime",
+      "Ezequiel choke",
+      "Sleeve choke"
+    ],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A choke using your own sleeve: one hand grips inside your opposite sleeve, that forearm goes behind the opponent's neck and the other blades across their throat.",
+    "keyDetails": [
+      "Grip deep inside your own sleeve to give the choke its structure.",
+      "The forearm across the throat does the choking; the sleeve grip provides the frame.",
+      "It works from mount and is one of the few chokes available from inside someone's guard.",
+      "A no-gi version exists using the wrist instead of the sleeve, but it is much harder."
+    ],
+    "commonMistakes": [
+      "A shallow sleeve grip that slips as soon as pressure is applied.",
+      "Placing the forearm on the chin instead of the throat.",
+      "Posturing up to finish and losing the position."
+    ],
+    "relatedMoves": [
+      "mount",
+      "cross-collar-choke",
+      "back-control",
+      "closed-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "fireman-carry",
+    "name": "Fireman's carry",
+    "aliases": [
+      "Kata guruma",
+      "Fireman carry"
+    ],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Dropping under the opponent while controlling one arm, loading them across your shoulders, and rolling them over to the mat.",
+    "keyDetails": [
+      "Control the arm firmly before changing levels — the arm is the steering wheel.",
+      "Drop your level deeply so you get fully underneath their centre of gravity.",
+      "The throw is a rotation across your shoulders, not a vertical lift.",
+      "It is often set up from a two-on-one or a collar tie."
+    ],
+    "commonMistakes": [
+      "Dropping under without controlling the arm, so they sprawl on you.",
+      "Not getting low enough, which turns it into a failed shot.",
+      "Trying to lift with the back rather than rolling them across."
+    ],
+    "relatedMoves": [
+      "russian-tie",
+      "double-leg",
+      "arm-drag",
+      "seoi-nage"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "front-headlock",
+    "name": "Front headlock",
+    "aliases": [
+      "Front head lock"
+    ],
+    "moveType": "control",
+    "position": "front-headlock",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "A wrestling control where you trap the opponent's head and one arm from the front while they are bent over, typically after a failed shot or a snap down. It leads to go-behinds and to several strangles.",
+    "keyDetails": [
+      "The chin strap or head grip plus control of the near arm is what makes it tight.",
+      "Keep your hips back and your weight down on the opponent's head and shoulders.",
+      "It is a hub position: go-behinds, guillotines, anacondas, and d'arces all start here.",
+      "Elbow pressure into the neck line is what stops them from simply standing up."
+    ],
+    "commonMistakes": [
+      "Letting the opponent's head come up, which frees them to re-shoot or stand.",
+      "Squaring your hips to them, giving them access to a double leg.",
+      "Controlling only the head and leaving the arm free, so they can post and escape."
+    ],
+    "relatedMoves": [
+      "guillotine-choke",
+      "anaconda-choke",
+      "darce-choke",
+      "snap-down",
+      "turtle"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "gogoplata",
+    "name": "Gogoplata",
+    "aliases": [
+      "Kagato jime"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A choke applied with the shin across the opponent's throat while their head is controlled, typically set up from rubber guard or a very high closed guard.",
+    "keyDetails": [
+      "The shin must be placed across the throat, with the foot pulled through past the head.",
+      "Pull down on their head to close the space and apply the pressure.",
+      "It requires significant flexibility to get the leg into position.",
+      "Control their posture completely or the setup will not be available."
+    ],
+    "commonMistakes": [
+      "Attempting it without the flexibility to place the shin properly.",
+      "Failing to break posture first, so the leg cannot get through.",
+      "Letting go of the head, which removes all the pressure."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "omoplata",
+      "triangle-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "granby-roll",
+    "name": "Granby roll",
+    "aliases": [
+      "Shoulder roll",
+      "Granby"
+    ],
+    "moveType": "movement",
+    "position": "turtle",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "A wrestling roll over the shoulders used to invert and spin out of a bad position or to recover guard when the opponent is passing. Rolls over the upper back rather than the head or neck.",
+    "keyDetails": [
+      "Roll across the shoulder line, never over the top of the head or neck.",
+      "Keep tight and compact through the roll so there is nothing for them to grab.",
+      "It is a way of changing the angle of your hips when you cannot move them normally.",
+      "Come out facing the opponent, not with your back turned."
+    ],
+    "commonMistakes": [
+      "Rolling on the head or neck, which is both slow and unsafe.",
+      "Rolling loosely, so the opponent simply follows you around.",
+      "Using it when there is no space, which just hands over the back."
+    ],
+    "relatedMoves": [
+      "turtle",
+      "guard-retention",
+      "sit-out",
+      "shrimp-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "guard-passing",
+    "name": "Guard passing",
+    "aliases": [
+      "Passing the guard",
+      "Passagem de guarda"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Getting past the opponent's legs to establish a dominant top position. Passing is best understood as a set of principles — control the hips, beat the legs, settle the pin — rather than a list of individual techniques.",
+    "keyDetails": [
+      "Control the hips first. Legs can only defend where the hips let them go.",
+      "Pressure and speed are alternative strategies, not opposites — good passers use both.",
+      "The pass is not finished until the pin is settled; most passes are lost in the last moment.",
+      "Grips and head position dictate which pass is available to you."
+    ],
+    "commonMistakes": [
+      "Attacking the legs directly without controlling the hips.",
+      "Standing up into the guard with no grips and no plan.",
+      "Celebrating the pass before establishing chest-to-chest control, and losing it."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "torreando-pass",
+      "over-under-pass",
+      "double-under-pass",
+      "leg-drag-pass",
+      "side-control"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "guard-pull",
+    "name": "Guard pull",
+    "aliases": [
+      "Pulling guard"
+    ],
+    "moveType": "transition",
+    "position": "standing",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Deliberately sitting or lying down from standing to bring the fight to the ground into your guard, rather than contesting the takedown. A common strategic choice in sport jiu-jitsu.",
+    "keyDetails": [
+      "Establish grips before you sit — pulling guard without grips gives away top position for free.",
+      "Sit down close to the opponent so you land in a connected guard, not out of range.",
+      "Pull them down with you rather than simply dropping away from them.",
+      "Know the ruleset: guard pulling is scored and penalised differently across organisations."
+    ],
+    "commonMistakes": [
+      "Sitting down with no grips, handing over a free passing opportunity.",
+      "Pulling from too far away and landing in a disconnected open guard.",
+      "Flopping straight onto the back instead of landing seated and facing them."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "open-guard",
+      "collar-sleeve-guard",
+      "de-la-riva-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "guard-retention",
+    "name": "Guard retention",
+    "aliases": [
+      "Guard recovery"
+    ],
+    "moveType": "movement",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The skill of keeping your legs between you and the opponent as they try to pass, using frames, hip movement, and leg repositioning. Less a single technique than the connective tissue of all guard play.",
+    "keyDetails": [
+      "Frames buy time and space; hips convert that space into a recovered guard.",
+      "Keep at least one leg or frame between you and the opponent at all times.",
+      "Turn to face the opponent constantly — passing happens when you get flattened and square.",
+      "Retention is reactive: you move because they moved, which is why drilling it live matters."
+    ],
+    "commonMistakes": [
+      "Waiting until the pass is nearly complete before reacting.",
+      "Framing with straight, locked arms that collapse under pressure.",
+      "Lying flat on the back rather than staying on a hip."
+    ],
+    "relatedMoves": [
+      "open-guard",
+      "shrimp-escape",
+      "granby-roll",
+      "closed-guard",
+      "half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "guillotine-choke",
+    "name": "Guillotine choke",
+    "aliases": [
+      "Guillotine",
+      "Front choke",
+      "Mae hadaka jime"
+    ],
+    "moveType": "submission",
+    "position": "front-headlock",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A front choke where the opponent's head is trapped under your arm and their neck is compressed between your forearm and your body. Comes in arm-in and high-elbow variations.",
+    "keyDetails": [
+      "Get the forearm blade across the throat rather than under the jaw.",
+      "Pull their head up and into your chest as you extend your body.",
+      "Closing the guard or hooking a leg stops them from moving out of the choke.",
+      "The arm-in and high-elbow versions finish differently; know which one you have."
+    ],
+    "commonMistakes": [
+      "Pulling on the head rather than lifting and extending through their neck.",
+      "Leaving space between your body and their shoulder for them to escape into.",
+      "Attempting it without controlling their body, so they simply walk around."
+    ],
+    "relatedMoves": [
+      "front-headlock",
+      "snap-down",
+      "closed-guard",
+      "darce-choke",
+      "guillotine-defense"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "guillotine-defense",
+    "name": "Guillotine defence",
+    "aliases": [
+      "Defending the guillotine"
+    ],
+    "moveType": "escape",
+    "position": "front-headlock",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Defending a guillotine choke by improving head and shoulder position, relieving the pressure on the neck, and moving to the side where the choke has no leverage.",
+    "keyDetails": [
+      "Get your shoulder into the side of their neck and turn your head to relieve pressure.",
+      "Moving to the same side as the choking arm takes the leverage away.",
+      "Posture and hand-fighting matter more than trying to rip the arm off.",
+      "Defend early — a fully locked guillotine with the arm in is much harder to escape."
+    ],
+    "commonMistakes": [
+      "Pulling straight back, which tightens the choke rather than loosening it.",
+      "Staying on the wrong side of the choking arm.",
+      "Panicking and burning energy instead of methodically improving position."
+    ],
+    "relatedMoves": [
+      "guillotine-choke",
+      "front-headlock",
+      "turtle",
+      "sprawl"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "half-guard",
+    "name": "Half guard",
+    "aliases": [
+      "Meia guarda"
+    ],
+    "moveType": "position",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Bottom player traps one of the opponent's legs between their own. Once considered a defensive last resort, it is now a full offensive guard with its own sweeps and back-takes.",
+    "keyDetails": [
+      "Get on your side facing the opponent — flat on your back in half guard is a losing position.",
+      "The underhook is the key grip. Whoever wins the underhook usually wins the exchange.",
+      "A knee shield or a frame on the shoulder keeps the opponent from flattening you out.",
+      "Trapping the leg is not enough on its own; you need an angle and an upper-body connection."
+    ],
+    "commonMistakes": [
+      "Lying flat and letting the opponent get a crossface and an underhook at the same time.",
+      "Holding the trapped leg with only the legs while giving up all upper-body control.",
+      "Letting the opponent free the trapped foot and slide the knee through to side control."
+    ],
+    "relatedMoves": [
+      "knee-shield-half-guard",
+      "old-school-sweep",
+      "deep-half-guard",
+      "underhook-half-guard-sweep",
+      "knee-slice-pass"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "underhook-half-guard-sweep",
+    "name": "Half guard come-up",
+    "aliases": [
+      "Dogfight sweep",
+      "Coming up from half guard"
+    ],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From half guard with an underhook, the bottom player comes up onto their elbow and then their hand into the dogfight position, from where they can finish a sweep or take the back.",
+    "keyDetails": [
+      "Coming up to the elbow and then the hand is what converts the underhook into position.",
+      "Keep your head on the outside of their body, on the same side as the underhook.",
+      "From the dogfight you have a fork: finish the sweep or circle behind to the back.",
+      "Your trapped leg still needs to control their leg until the sweep finishes."
+    ],
+    "commonMistakes": [
+      "Coming up without the underhook, which walks you into a whizzer and a guillotine.",
+      "Putting the head on the inside, which exposes the neck.",
+      "Staying in the dogfight too long and letting them re-flatten you."
+    ],
+    "relatedMoves": [
+      "old-school-sweep",
+      "half-guard",
+      "underhook",
+      "back-control"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "harai-goshi",
+    "name": "Harai goshi",
+    "aliases": [
+      "Sweeping hip throw"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A judo hip throw where you turn in, load the opponent across your hip, and sweep their leg and hip away with the back of your own leg as you rotate them over.",
+    "keyDetails": [
+      "Break their balance forward and load their weight onto your hip.",
+      "Your sweeping leg brushes their thigh and hip, clearing their base as you turn.",
+      "The throw is a rotation; the leg sweep completes it rather than causing it.",
+      "Strong lapel and sleeve grips are what make the entry possible."
+    ],
+    "commonMistakes": [
+      "Sweeping the leg without first loading their weight on your hip.",
+      "Turning in without breaking their posture, so they simply step around.",
+      "Leaving space between your hip and theirs."
+    ],
+    "relatedMoves": [
+      "uchi-mata",
+      "seoi-nage",
+      "osoto-gari"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "headlock-escape",
+    "name": "Headlock escape",
+    "aliases": [
+      "Escaping scarf hold",
+      "Kesa gatame escape"
+    ],
+    "moveType": "escape",
+    "position": "scarf-hold",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping scarf hold or a side headlock by freeing the trapped arm, framing against the opponent's body, and either bridging them backward or turning in to recover guard.",
+    "keyDetails": [
+      "Freeing the trapped arm is the first priority; everything else follows from it.",
+      "Frame into their hip or lower back to stop them settling their weight.",
+      "Bridging backward over your own shoulder exploits the narrow base of scarf hold.",
+      "Getting to your side and facing them is the goal, as with all bottom escapes."
+    ],
+    "commonMistakes": [
+      "Trying to escape with the near arm still pinned under their armpit.",
+      "Bridging into their strong side rather than toward their weak, narrow base.",
+      "Staying flat and absorbing pressure instead of moving immediately."
+    ],
+    "relatedMoves": [
+      "scarf-hold",
+      "side-control-escape",
+      "bridge-and-roll-escape",
+      "kuzure-kesa-gatame"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "headquarters-position",
+    "name": "Headquarters",
+    "aliases": [
+      "HQ position",
+      "Combat base passing position"
+    ],
+    "moveType": "control",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A passing control position where the top player wedges one knee between the opponent's legs while the other leg is posted out, creating a hub from which several passes become available.",
+    "keyDetails": [
+      "The inside knee splits the opponent's legs and takes away half their guard options.",
+      "It is a decision point, not a destination — knee slice, back step, and leg drag all branch from here.",
+      "Keep your posted foot heavy and wide so you are not swept off the position.",
+      "Grips on the legs or upper body determine which branch is open."
+    ],
+    "commonMistakes": [
+      "Settling in headquarters without attacking, letting them build a new guard.",
+      "Letting the inside knee get pushed out or hooked.",
+      "Posting the outside leg too narrow, which makes you easy to off-balance."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "long-step-pass",
+      "leg-drag-pass",
+      "guard-passing"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "heel-hook",
+    "name": "Heel hook",
+    "aliases": [
+      "Inside heel hook",
+      "Outside heel hook"
+    ],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "Catch wrestling",
+    "description": "A rotational leg lock that twists the heel to apply torque to the knee. Extremely effective and correspondingly dangerous, because it damages ligaments before pain gives a clear warning.",
+    "keyDetails": [
+      "Control the hip and the knee line first — without that control there is no safe attack.",
+      "The heel is the handle; the knee is the joint actually under threat.",
+      "It gives very little warning before injury, so both partners must go slowly.",
+      "It is illegal in many gi rulesets and at lower belt levels. Know your competition rules."
+    ],
+    "commonMistakes": [
+      "Applying it quickly. This is the most common cause of serious training injuries.",
+      "Attacking before controlling the hip, which lets the opponent spin free.",
+      "Training it without agreeing on the rules with your partner first."
+    ],
+    "relatedMoves": [
+      "saddle",
+      "fifty-fifty",
+      "single-leg-x-guard",
+      "leg-lock-safety",
+      "kneebar"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "high-crotch",
+    "name": "High crotch",
+    "aliases": [
+      "High-c",
+      "High crotch takedown"
+    ],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "A shot that attacks the opponent's near leg high up on the thigh with the head on the inside, elevating them onto one leg before finishing to either side.",
+    "keyDetails": [
+      "The head goes to the inside, against their body, which is what separates it from a single leg.",
+      "Elevating the leg high takes their base away before you pick a finishing direction.",
+      "It transitions naturally into a double leg if they defend the initial attack.",
+      "Keeping your own posture upright makes the lift far easier."
+    ],
+    "commonMistakes": [
+      "Leaving the head on the outside, which turns it into a weaker single leg.",
+      "Failing to elevate, so they simply post the leg back down.",
+      "Shooting without a setup, which makes it easy to sprawl on."
+    ],
+    "relatedMoves": [
+      "double-leg",
+      "single-leg",
+      "sprawl",
+      "russian-tie"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "hip-bump-sweep",
+    "name": "Hip bump sweep",
+    "aliases": [
+      "Sit-up sweep",
+      "Sit up sweep"
+    ],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From closed guard, the bottom player sits up, posts on one hand, and drives their hip into the opponent's torso to roll them over into mount. One of the first sweeps taught and a direct partner to the kimura.",
+    "keyDetails": [
+      "Sit up explosively and post on the elbow then the hand before the opponent can react.",
+      "Your free arm reaches over their shoulder or around their back to take them with you.",
+      "The sweep comes from driving the hips upward and over, not from pulling with the arms.",
+      "It works best when the opponent has their weight back or is posturing up."
+    ],
+    "commonMistakes": [
+      "Sitting up without posting, so there is no structure behind the bump.",
+      "Bumping into a well-based opponent instead of waiting for their weight to shift.",
+      "Releasing the legs too early so they can simply step back and rebuild base."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "kimura",
+      "guillotine-choke",
+      "scissor-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "john-wayne-sweep",
+    "name": "John Wayne sweep",
+    "aliases": [],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A half guard sweep where the bottom player controls the opponent's far leg and uses their own legs to lift and turn the opponent over the top, ending in a dominant position.",
+    "keyDetails": [
+      "Controlling the far leg is what removes the opponent's ability to post out.",
+      "An angle away from the opponent's hips makes the lift much easier.",
+      "Lift and rotate together rather than trying to push them straight over."
+    ],
+    "commonMistakes": [
+      "Attempting the lift while flat on the back and square to the opponent.",
+      "Letting the far leg slip free before the sweep completes.",
+      "Relying on strength instead of the angle and the off-balance."
+    ],
+    "relatedMoves": [
+      "half-guard",
+      "old-school-sweep",
+      "deep-half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "kimura",
+    "name": "Kimura",
+    "aliases": [
+      "Gyaku ude garami",
+      "Reverse keylock",
+      "Double wristlock"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A shoulder lock using a figure-four grip on the opponent's wrist and your own forearm, rotating their arm behind their back. Named after Masahiko Kimura. Available from guard, side control, north-south, and standing.",
+    "keyDetails": [
+      "Establish the figure-four grip: your hand on their wrist, your other hand over their arm gripping your own wrist.",
+      "Their elbow must be bent to roughly ninety degrees for the lock to work.",
+      "Move their arm behind their back in an arc, keeping their elbow close to their body.",
+      "Control their body as well as their arm, or they will simply roll out of it."
+    ],
+    "commonMistakes": [
+      "Cranking the arm before the grip and body control are established.",
+      "Letting their elbow straighten, which turns it into a different lock entirely.",
+      "Pulling the arm straight up instead of rotating it behind their back."
+    ],
+    "relatedMoves": [
+      "americana",
+      "closed-guard",
+      "side-control",
+      "north-south",
+      "hip-bump-sweep",
+      "omoplata"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "knee-shield-half-guard",
+    "name": "Knee shield half guard",
+    "aliases": [
+      "Z-guard",
+      "93 guard"
+    ],
+    "moveType": "position",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A half guard variation where the top leg's shin is placed across the opponent's torso as a frame, creating distance and preventing the crossface.",
+    "keyDetails": [
+      "The shin across the body is a frame — it manages distance and buys you time to work.",
+      "Pair the knee shield with an upper-body grip so the opponent cannot simply walk around it.",
+      "Staying on your side with the bottom elbow tight keeps the frame structurally strong."
+    ],
+    "commonMistakes": [
+      "Letting the knee shield get flattened or pushed across, which collapses the frame.",
+      "Using the shield without any grip, so the opponent strips it and passes.",
+      "Placing the shin too low on the hip, which gives the opponent access to your head."
+    ],
+    "relatedMoves": [
+      "half-guard",
+      "old-school-sweep",
+      "underhook-half-guard-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "knee-slice-pass",
+    "name": "Knee slice pass",
+    "aliases": [
+      "Knee cut",
+      "Knee slide",
+      "Knee through pass"
+    ],
+    "moveType": "pass",
+    "position": "half-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player slices one knee across the opponent's thigh, cutting through the guard on an angle while controlling the upper body. One of the highest-percentage passes at every level.",
+    "keyDetails": [
+      "Get the underhook or a strong shoulder pressure on the far side before you cut.",
+      "Drive the knee across on a diagonal, not straight down, and keep the hips low.",
+      "Pin the opponent's bottom leg with your trailing leg so they cannot recover half guard.",
+      "Head position matters: your head should be on the same side as your underhook."
+    ],
+    "commonMistakes": [
+      "Cutting the knee through while the opponent still has a knee shield or frame in place.",
+      "Letting the far arm go, which gives them the underhook and the come-up.",
+      "Rushing to the pin and leaving the trailing leg behind for them to trap."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "half-guard",
+      "knee-shield-half-guard",
+      "side-control",
+      "crossface"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "knee-tap",
+    "name": "Knee tap",
+    "aliases": [
+      "Knee pick"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From the clinch with an underhook, driving the opponent sideways while reaching down to block or tap behind their far knee, folding them to the mat.",
+    "keyDetails": [
+      "The underhook drives them laterally while the hand blocks the knee from stepping.",
+      "It works with the direction they are already moving, not against it.",
+      "Keep your head up and your posture strong as you reach for the knee.",
+      "The tap is a block, not a pull — their own momentum does the work."
+    ],
+    "commonMistakes": [
+      "Reaching for the knee without first moving them off balance.",
+      "Dropping the head down as you reach, which exposes the neck.",
+      "Tapping the wrong knee, the one they are not weighted on."
+    ],
+    "relatedMoves": [
+      "underhook",
+      "ankle-pick",
+      "clinch-pummeling",
+      "double-leg"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "knee-on-belly",
+    "name": "Knee-on-belly",
+    "aliases": [
+      "Knee ride",
+      "Joelho na barriga",
+      "KOB"
+    ],
+    "moveType": "position",
+    "position": "knee-on-belly",
+    "category": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Top player places one knee across the opponent's abdomen with the other leg posted wide, staying upright. It is mobile, scores in competition, and applies uncomfortable pressure.",
+    "keyDetails": [
+      "Stay tall and light on the knee — you should be able to move instantly in any direction.",
+      "The posted foot is your base; keep it wide and ready to step.",
+      "Grips on the collar and belt, or the head and hip in no-gi, stop the opponent from shrimping away.",
+      "Mobility is the point: the threat of switching sides or mounting is what makes it strong."
+    ],
+    "commonMistakes": [
+      "Settling too much weight forward and getting bumped off.",
+      "Letting the opponent frame on your knee and push it across.",
+      "Staying in place too long instead of using the mobility it gives you."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "mount",
+      "baseball-choke",
+      "knee-on-belly-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "knee-on-belly-escape",
+    "name": "Knee-on-belly escape",
+    "aliases": [
+      "Escaping knee ride"
+    ],
+    "moveType": "escape",
+    "position": "knee-on-belly",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping the knee ride by framing against the knee and hip, turning to the side, and creating enough space to insert a leg and recover guard.",
+    "keyDetails": [
+      "Frame on the knee with both hands and turn your hips toward the opponent's legs.",
+      "Bridge to lift the knee momentarily, then shrimp into the space.",
+      "Act early — knee-on-belly gets harder to escape the longer it is settled.",
+      "Never push the knee with a straight arm; keep the elbows bent and connected."
+    ],
+    "commonMistakes": [
+      "Pushing the knee with straight arms, which gets your arm attacked.",
+      "Turning away from the opponent, giving up the back.",
+      "Waiting passively and absorbing the pressure instead of moving immediately."
+    ],
+    "relatedMoves": [
+      "knee-on-belly",
+      "shrimp-escape",
+      "side-control-escape",
+      "guard-retention"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "kneebar",
+    "name": "Kneebar",
+    "aliases": [
+      "Hiza juji gatame"
+    ],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A joint lock that hyperextends the knee, working like an armbar applied to the leg: the leg is trapped between your own and the hips bridge against the joint.",
+    "keyDetails": [
+      "Pinch your knees together to stop the leg from rotating or sliding out.",
+      "Their kneecap should face away from you so the joint extends the wrong way.",
+      "Bridge the hips against the knee joint smoothly and progressively.",
+      "Control their hip so they cannot spin toward you and relieve the pressure."
+    ],
+    "commonMistakes": [
+      "Letting the knees separate, giving them room to turn the leg.",
+      "Bridging explosively rather than applying steady pressure.",
+      "Attacking without hip control, so they simply rotate out."
+    ],
+    "relatedMoves": [
+      "heel-hook",
+      "saddle",
+      "armbar",
+      "leg-lock-safety",
+      "straight-ankle-lock"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "lasso-guard",
+    "name": "Lasso guard",
+    "aliases": [
+      "Lapela lasso",
+      "Leg lasso"
+    ],
+    "moveType": "position",
+    "position": "lasso-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi guard where one leg wraps around the outside of the opponent's arm and hooks back underneath it, while the hand grips the same sleeve. The wrap makes the arm very hard to free.",
+    "keyDetails": [
+      "The lasso leg wraps outside and underneath the arm, pinning it against your own body.",
+      "The sleeve grip on the lassoed arm is what keeps the wrap from sliding off.",
+      "The free leg controls the opponent's other side, usually with a foot on the hip or biceps.",
+      "The wrapped arm is effectively removed from the fight, so attack the side it leaves open."
+    ],
+    "commonMistakes": [
+      "Wrapping without the sleeve grip, which lets the opponent circle the arm free.",
+      "Letting the opponent step over the lasso leg toward the pass.",
+      "Getting stacked, which compresses the lasso and takes away your mobility."
+    ],
+    "relatedMoves": [
+      "spider-guard",
+      "omoplata",
+      "triangle-choke",
+      "open-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "leg-drag-pass",
+    "name": "Leg drag pass",
+    "aliases": [
+      "Leg drag"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player pulls one of the opponent's legs across their own body and pins it to the mat, taking away the hips' ability to turn back in, then settles into the pass from the side.",
+    "keyDetails": [
+      "Dragging the leg across misaligns the opponent's hips from their shoulders.",
+      "Once the leg is dragged, put your weight on it and connect your hip to theirs.",
+      "Control the upper body with a grip or underhook or they will simply turn back in.",
+      "It is a hub position — from the leg drag you can settle, back-step, or move to the back."
+    ],
+    "commonMistakes": [
+      "Dragging the leg but leaving the upper body free to rotate back.",
+      "Standing too upright after the drag instead of connecting hips.",
+      "Letting the dragged leg slide back underneath you."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "torreando-pass",
+      "open-guard",
+      "back-control",
+      "side-control"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "long-step-pass",
+    "name": "Long step pass",
+    "aliases": [
+      "Backstep pass",
+      "Back step"
+    ],
+    "moveType": "pass",
+    "position": "half-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player steps their trailing leg back and around in a large step, turning away from the opponent momentarily to clear their legs and arrive on the far side.",
+    "keyDetails": [
+      "Commit to the step — a half-step leaves you in the worst of both positions.",
+      "Keep an upper-body connection through the turn so they cannot follow you.",
+      "It pairs with the knee slice: when they block the cut, you back-step instead.",
+      "Re-establish chest contact immediately on landing."
+    ],
+    "commonMistakes": [
+      "Turning away without upper-body control, which exposes your back.",
+      "Stepping too short and landing back in the same guard.",
+      "Pausing after the step instead of settling into the pin."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "half-guard",
+      "guard-passing",
+      "side-control"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "loop-choke",
+    "name": "Loop choke",
+    "aliases": [
+      "Loop"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke where a collar grip is looped around the back of the opponent's neck and tightened as they posture forward, using their own forward pressure against them.",
+    "keyDetails": [
+      "It is a counter to forward pressure — let them drive in and use their momentum.",
+      "The grip loops around the neck, and your forearm closes the other side.",
+      "Turning your body as you finish is what applies the pressure.",
+      "It often appears when the opponent lowers their head to pass."
+    ],
+    "commonMistakes": [
+      "Trying to force it against an opponent with upright posture.",
+      "Failing to turn the body, so the loop never tightens.",
+      "Gripping too shallow to reach around the neck."
+    ],
+    "relatedMoves": [
+      "cross-collar-choke",
+      "closed-guard",
+      "collar-sleeve-guard",
+      "guillotine-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "lumberjack-sweep",
+    "name": "Lumberjack sweep",
+    "aliases": [],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Used when the opponent stands up inside closed guard. The bottom player grabs behind both of the opponent's heels or ankles and pulls them forward while lifting with the legs, dropping them backward.",
+    "keyDetails": [
+      "Reach behind both heels rather than gripping the front of the ankles.",
+      "Pull the heels toward you while your legs push their upper body away and up.",
+      "Timing matters — hit it as they stand, before they settle their base."
+    ],
+    "commonMistakes": [
+      "Waiting until the opponent is fully standing and balanced.",
+      "Grabbing the pants or ankles from the front, which does not remove their base.",
+      "Letting go of the closed guard before the opponent is off-balanced."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "tripod-sweep",
+      "overhead-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "kuzure-kesa-gatame",
+    "name": "Modified scarf hold",
+    "aliases": [
+      "Kuzure kesa gatame",
+      "Broken scarf hold"
+    ],
+    "moveType": "control",
+    "position": "scarf-hold",
+    "category": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A variation of scarf hold where instead of wrapping the head, the top player posts the arm over the far shoulder or underneath the opponent's far armpit. It trades some head control for a more stable base.",
+    "keyDetails": [
+      "The posted arm gives a much stronger base than the head-wrap version.",
+      "It is usually safer against upa-style bridging escapes than orthodox scarf hold.",
+      "Keeping chest pressure on while basing wide holds the pin together."
+    ],
+    "commonMistakes": [
+      "Basing the arm too far out so the pressure comes off the opponent's chest.",
+      "Allowing the opponent to turn in toward you and recover guard.",
+      "Letting the near-arm control loosen while focusing on the base."
+    ],
+    "relatedMoves": [
+      "scarf-hold",
+      "side-control",
+      "north-south"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "mount",
+    "name": "Mount",
+    "aliases": [
+      "Full mount",
+      "Montada"
+    ],
+    "moveType": "position",
+    "position": "mount",
+    "category": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Top player sits astride the opponent's torso with a knee on each side. Widely considered the most dominant position in jiu-jitsu and scores highly in competition.",
+    "keyDetails": [
+      "Ride high with the knees in the armpits to take away the opponent's hip movement.",
+      "Keep your weight forward onto the upper body rather than sitting back on their hips.",
+      "Grapevining the legs or, at higher positions, pinching the knees keeps you connected.",
+      "Base with the hands or head when the opponent bridges — never post both hands high at once."
+    ],
+    "commonMistakes": [
+      "Sitting low on the hips, which gives the opponent room to bridge and shrimp.",
+      "Posting both hands on the mat while the opponent bridges, inviting the upa escape.",
+      "Chasing a submission and losing the position instead of settling the pin first."
+    ],
+    "relatedMoves": [
+      "armbar-from-mount",
+      "americana",
+      "cross-collar-choke",
+      "s-mount",
+      "upa-escape",
+      "elbow-knee-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "north-south",
+    "name": "North-south",
+    "aliases": [
+      "North south position",
+      "Cabeçalho"
+    ],
+    "moveType": "position",
+    "position": "north-south",
+    "category": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Top player controls the opponent from directly above their head, facing the opposite direction, with chest on chest. It is a heavy pin and a common transition point between sides.",
+    "keyDetails": [
+      "Chest on the opponent's chest or upper abdomen carries the weight, not the knees.",
+      "Controlling the arms — often by trapping them or gripping the triceps — stops the escape.",
+      "Keep your hips low and mobile so you can follow the opponent as they turn.",
+      "It is a natural bridge between the two sides of side control."
+    ],
+    "commonMistakes": [
+      "Putting weight on the opponent's face or throat instead of their chest.",
+      "Kneeling too high, leaving space for the opponent to shrimp out.",
+      "Staying static rather than using it as a transition to attacks or back to side control."
+    ],
+    "relatedMoves": [
+      "north-south-choke",
+      "kimura",
+      "side-control",
+      "mount"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "north-south-choke",
+    "name": "North-south choke",
+    "aliases": [
+      "NS choke"
+    ],
+    "moveType": "submission",
+    "position": "north-south",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A choke from north-south where your arm wraps under the opponent's neck and your shoulder and chest compress the far side, finished by settling weight and rotating.",
+    "keyDetails": [
+      "The choking arm goes deep under the neck with the shoulder pressed into the far side.",
+      "Control their near arm or it will be used to frame and relieve the pressure.",
+      "The finish comes from dropping your weight and rotating, not from pulling with the arm.",
+      "Small adjustments in angle change it from uncomfortable to finishing."
+    ],
+    "commonMistakes": [
+      "Pulling with the arm instead of settling the shoulder and chest.",
+      "Leaving their near arm free to frame.",
+      "Losing the north-south pin while adjusting for the choke."
+    ],
+    "relatedMoves": [
+      "north-south",
+      "arm-triangle-choke",
+      "kimura",
+      "side-control"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "north-south-escape",
+    "name": "North-south escape",
+    "aliases": [
+      "Escaping north south"
+    ],
+    "moveType": "escape",
+    "position": "north-south",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping from underneath north-south by framing on the hips, turning to one side, and moving out to recover guard or reach the opponent's side.",
+    "keyDetails": [
+      "Frame on both of the opponent's hips to stop them settling their weight on your chest.",
+      "Turn to one side and bring a knee toward your chest to make a path out.",
+      "Moving toward one side beats bridging straight up into their weight.",
+      "Protect the arms — north-south is a strong position for kimura and arm attacks."
+    ],
+    "commonMistakes": [
+      "Pushing straight up against their chest, which is their strongest direction.",
+      "Leaving the arms loose where they can be isolated.",
+      "Staying square underneath rather than committing to one side."
+    ],
+    "relatedMoves": [
+      "north-south",
+      "side-control-escape",
+      "kimura",
+      "shrimp-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "old-school-sweep",
+    "name": "Old school sweep",
+    "aliases": [
+      "Half guard underhook sweep"
+    ],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From half guard with an underhook, the bottom player reaches down to grab the opponent's far ankle and drives forward into them, taking away their base and coming up on top.",
+    "keyDetails": [
+      "The underhook must come first; without it the opponent simply flattens you.",
+      "Grabbing the far ankle removes the leg they would otherwise step out with.",
+      "Drive forward and up into the opponent rather than trying to roll them sideways.",
+      "Come up onto your knees as you drive so you finish in a strong top position."
+    ],
+    "commonMistakes": [
+      "Reaching for the ankle before securing the underhook.",
+      "Staying flat on the back instead of turning onto the side first.",
+      "Driving sideways rather than forward into the space you created."
+    ],
+    "relatedMoves": [
+      "half-guard",
+      "underhook",
+      "underhook-half-guard-sweep",
+      "knee-shield-half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "omoplata",
+    "name": "Omoplata",
+    "aliases": [
+      "Shoulder lock",
+      "Sankaku garami"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A shoulder lock applied with the legs, where you triangle your leg over the opponent's shoulder and arm, then sit up and rotate to pressure the shoulder joint.",
+    "keyDetails": [
+      "Control their hips or belt so they cannot roll forward out of it.",
+      "Sit up and turn toward their body; the pressure comes from the rotation.",
+      "Their posture must be broken down for your leg to get over the shoulder.",
+      "If they roll, follow them — the sweep is available when the submission is not."
+    ],
+    "commonMistakes": [
+      "Staying flat on the back, which gives them no reason to tap and easy escapes.",
+      "Failing to control the hips, so they somersault free.",
+      "Cranking the leg without sitting up, which has no leverage."
+    ],
+    "relatedMoves": [
+      "omoplata-sweep",
+      "triangle-choke",
+      "closed-guard",
+      "armbar-from-guard",
+      "spider-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "omoplata-sweep",
+    "name": "Omoplata sweep",
+    "aliases": [
+      "Omoplata roll-through"
+    ],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "When the opponent rolls or postures out of an omoplata, the attacker follows the movement and uses the shoulder lock control to sweep them over into a top position instead of chasing the submission.",
+    "keyDetails": [
+      "Hold the hip or the belt so you travel with them instead of losing the connection.",
+      "The sweep and the submission are the same position; you take whichever the opponent gives.",
+      "Keep the leg over the shoulder throughout so the control never releases."
+    ],
+    "commonMistakes": [
+      "Chasing the submission when the opponent has already posted out.",
+      "Letting go of the hip control, which lets them roll away free.",
+      "Sitting up too slowly, so they re-establish posture and base."
+    ],
+    "relatedMoves": [
+      "omoplata",
+      "closed-guard",
+      "pendulum-sweep",
+      "triangle-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "open-guard",
+    "name": "Open guard",
+    "aliases": [
+      "Guarda aberta"
+    ],
+    "moveType": "position",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Any guard where the legs are not locked around the opponent, using the feet, shins, and grips to manage distance. It is a family of positions rather than a single one, and it covers most modern guard play.",
+    "keyDetails": [
+      "Connection matters more than leg position — at least one grip and one point of leg contact at all times.",
+      "Frames and distance management are what keep you safe; losing distance is what gets you passed.",
+      "Your feet on the hips are the primary tool for pushing the opponent away and recovering space."
+    ],
+    "commonMistakes": [
+      "Letting the legs float with no grips, which gives the opponent a free pass.",
+      "Pushing with straight, locked-out legs instead of loading them with tension and staying mobile.",
+      "Staying flat on the back rather than turning onto a hip to face the opponent."
+    ],
+    "relatedMoves": [
+      "guard-retention",
+      "tripod-sweep",
+      "sickle-sweep",
+      "de-la-riva-guard",
+      "spider-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "osoto-gari",
+    "name": "Osoto gari",
+    "aliases": [
+      "Major outer reap",
+      "Osotogari"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A judo throw where you step alongside the opponent, load their weight onto one leg, and reap that leg out backward with your own while driving their upper body in the same direction.",
+    "keyDetails": [
+      "Off-balance the opponent backward onto the leg you intend to reap.",
+      "Step your supporting foot deep beside theirs before the reap.",
+      "The upper body drives backward as the leg sweeps — both halves must work together.",
+      "Head and chest pressure into their shoulder makes the throw much stronger."
+    ],
+    "commonMistakes": [
+      "Reaping a leg that has no weight on it.",
+      "Kicking the leg without driving the upper body backward.",
+      "Standing too upright and too far away to make contact with the hips."
+    ],
+    "relatedMoves": [
+      "ouchi-gari",
+      "body-lock-takedown",
+      "clinch-pummeling",
+      "uchi-mata"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "ouchi-gari",
+    "name": "Ouchi gari",
+    "aliases": [
+      "Major inner reap",
+      "Ōuchi gari"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A judo throw where you reap the opponent's inside leg with your own from the inside, driving them backward while their base leg is taken away.",
+    "keyDetails": [
+      "Load their weight onto the leg you intend to reap before you commit.",
+      "Your reaping leg hooks the inside of their thigh, not just the ankle.",
+      "Drive the upper body backward and diagonally as the leg sweeps.",
+      "It combines well with osoto gari as a left-right pair off the same grips."
+    ],
+    "commonMistakes": [
+      "Reaping without first breaking their balance backward.",
+      "Hooking too low on the leg, which has no lifting effect.",
+      "Losing the upper-body grip halfway through the throw."
+    ],
+    "relatedMoves": [
+      "osoto-gari",
+      "clinch-pummeling",
+      "body-lock-takedown",
+      "uchi-mata"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "over-under-pass",
+    "name": "Over-under pass",
+    "aliases": [
+      "Over under"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A heavy pressure pass where the top player takes an underhook on one of the opponent's legs and an over-grip on the other, then drives forward with the shoulder and hips to grind through the guard.",
+    "keyDetails": [
+      "Shoulder pressure into the opponent's thigh or torso is what makes the pass work.",
+      "Keep your head on the over side to stop them from turning into you.",
+      "Drive with the legs and hips — this pass is slow and heavy by design.",
+      "Stay low; lifting your hips gives them room to reframe."
+    ],
+    "commonMistakes": [
+      "Passing too high and getting caught in a triangle or a guillotine.",
+      "Standing up mid-pass, which releases all the pressure you built.",
+      "Letting the underhooked leg free before your chest connects."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "double-under-pass",
+      "side-control",
+      "half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "overhead-sweep",
+    "name": "Overhead sweep",
+    "aliases": [
+      "Balloon sweep",
+      "Helicopter sweep"
+    ],
+    "moveType": "sweep",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From open guard with both feet on the opponent's hips or thighs, the bottom player pulls them forward and extends the legs to launch them over their own head, then follows the roll to come up on top.",
+    "keyDetails": [
+      "Pull them off-balance forward first; the extension only works once their weight is over you.",
+      "Both feet load into the hips or thighs and extend together as you roll backward.",
+      "You must follow them over and come up — the sweep is not finished when they land.",
+      "Strong grips on the sleeves or collar keep them connected through the rotation."
+    ],
+    "commonMistakes": [
+      "Kicking upward before their weight is committed forward.",
+      "Letting go of the grips at the moment of extension, so they land free.",
+      "Staying on your back after the launch instead of following to the top."
+    ],
+    "relatedMoves": [
+      "open-guard",
+      "tripod-sweep",
+      "lumberjack-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "paper-cutter-choke",
+    "name": "Paper cutter choke",
+    "aliases": [
+      "Papercutter"
+    ],
+    "moveType": "submission",
+    "position": "side-control",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke from side control using a grip on the far collar behind the neck and the forearm of the other arm pressed across the near side of the neck.",
+    "keyDetails": [
+      "The far collar grip goes deep behind the neck, over their shoulder.",
+      "Your near forearm blades across the other side of their neck.",
+      "The pressure comes from dropping your chest weight, not from arm strength.",
+      "Keep the side control pin intact while setting up or they will simply turn away."
+    ],
+    "commonMistakes": [
+      "Giving up chest pressure while setting the grips.",
+      "Placing the forearm on the chest rather than across the neck.",
+      "Pulling with the arms rather than settling body weight."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "cross-collar-choke",
+      "baseball-choke",
+      "americana"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "guard-to-mount-transition",
+    "name": "Passing to mount",
+    "aliases": [
+      "Guard to mount",
+      "Mount transition"
+    ],
+    "moveType": "transition",
+    "position": "side-control",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Moving from a passed guard or side control up into mount, usually by stepping or sliding the knee across the opponent's belt line while maintaining upper-body control.",
+    "keyDetails": [
+      "Control the far hip or arm before moving the leg, or they will recover guard in the gap.",
+      "Slide the knee across tight to the body rather than swinging the leg over high.",
+      "Keep your chest connected throughout; the transition is where most positions are lost.",
+      "Land in a high mount rather than sitting low on the hips."
+    ],
+    "commonMistakes": [
+      "Swinging the leg over high, giving them space to shrimp underneath.",
+      "Losing upper-body connection mid-transition.",
+      "Transitioning without controlling the far side, so they turn in and recover."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "mount",
+      "knee-on-belly",
+      "guard-passing"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "pendulum-sweep",
+    "name": "Pendulum sweep",
+    "aliases": [
+      "Flower sweep",
+      "Balancinho"
+    ],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From guard, the bottom player controls a sleeve and the opponent's far leg, then swings their own leg like a pendulum to generate the momentum that rolls the opponent over.",
+    "keyDetails": [
+      "Control the opponent's arm on the side you are sweeping toward so they cannot post.",
+      "Blocking or scooping the far leg removes their ability to step out.",
+      "The swing of your outside leg is the engine of the sweep — commit to it.",
+      "It shares its entry with the armbar from guard, which makes them a natural pair."
+    ],
+    "commonMistakes": [
+      "Sweeping without trapping the posting arm, so they simply catch themselves.",
+      "Using only arm strength instead of the leg swing for momentum.",
+      "Failing to come up on top after the roll, giving up the advantage you created."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "armbar-from-guard",
+      "scissor-sweep",
+      "omoplata"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "clinch-pummeling",
+    "name": "Pummeling",
+    "aliases": [
+      "Clinch pummeling",
+      "Inside position"
+    ],
+    "moveType": "control",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "The continuous exchange of underhooks in the clinch, threading your arms inside the opponent's to win inside position. It is the baseline skill of all clinch work.",
+    "keyDetails": [
+      "Inside position — arms under theirs — is the goal of every exchange.",
+      "Keep your head up and your hips in; pummeling with the hips back lets them snap you down.",
+      "It is a continuous process, not a single move. You are always re-pummeling.",
+      "Small, tight circles with the elbows beat big swinging arm movements."
+    ],
+    "commonMistakes": [
+      "Swinging the arms wide, which telegraphs the movement and gives up the underhook.",
+      "Standing too upright and getting broken down by a snap.",
+      "Fighting for the underhook while letting them control your head."
+    ],
+    "relatedMoves": [
+      "underhook",
+      "double-underhooks",
+      "russian-tie",
+      "body-lock-takedown"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "rear-naked-choke",
+    "name": "Rear naked choke",
+    "aliases": [
+      "RNC",
+      "Mata leão",
+      "Mata leao",
+      "Hadaka jime",
+      "Lion killer"
+    ],
+    "moveType": "submission",
+    "position": "back-control",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A blood choke from back control where one arm wraps the neck with the elbow under the chin, the hand grips the opposite biceps, and the second hand goes behind the head to close the strangle.",
+    "keyDetails": [
+      "The choking arm's elbow must be lined up under the chin, centred on the throat.",
+      "Grip your own biceps and place the second hand behind their head, not on top of it.",
+      "The squeeze is a chest expansion, not an arm curl — bring the elbows together.",
+      "Strip their defensive hands first; fighting the grip battle is most of the work."
+    ],
+    "commonMistakes": [
+      "Choking across the jaw or chin instead of under it.",
+      "Squeezing with the arms alone rather than expanding the chest.",
+      "Going for the choke before the hooks and upper-body control are secure."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "body-triangle",
+      "bow-and-arrow-choke",
+      "back-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "reverse-de-la-riva-guard",
+    "name": "Reverse De La Riva guard",
+    "aliases": [
+      "RDLR"
+    ],
+    "moveType": "position",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "An open guard where the hook goes inside the opponent's lead leg with the knee pointing across their body. It is commonly used against knee-cut style passing.",
+    "keyDetails": [
+      "The inside hook and a frame on the far hip stop the knee cut from finishing.",
+      "It pairs naturally with leg entries, since your body is already positioned under their base.",
+      "Keep the bottom shoulder off the mat and stay on your side to retain mobility."
+    ],
+    "commonMistakes": [
+      "Letting the opponent pin the framing arm, which collapses the structure.",
+      "Staying square underneath instead of angling off to a side.",
+      "Ignoring the far leg, which lets the opponent step around the hook entirely."
+    ],
+    "relatedMoves": [
+      "de-la-riva-guard",
+      "knee-slice-pass",
+      "single-leg-x-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "russian-tie",
+    "name": "Russian tie",
+    "aliases": [
+      "Two-on-one",
+      "Russian 2-on-1"
+    ],
+    "moveType": "control",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Controlling one of the opponent's arms with both of yours, pulling it across your body. It isolates an arm, breaks their posture sideways, and opens up go-behinds and takedowns.",
+    "keyDetails": [
+      "Pull the controlled arm across your centre line to turn their shoulders away.",
+      "Keep your elbows tight to your ribs so your structure is stronger than their pull.",
+      "Moving to the outside of the controlled arm is what opens the back and the go-behind.",
+      "It pairs well with snap downs and arm drags as a hand-fighting sequence."
+    ],
+    "commonMistakes": [
+      "Holding the arm with the elbows flared, which is easy to break.",
+      "Staying square in front of them instead of circling to the outside.",
+      "Holding the tie without attacking, allowing them to re-pummel and free the arm."
+    ],
+    "relatedMoves": [
+      "arm-drag",
+      "snap-down",
+      "duck-under",
+      "underhook",
+      "double-underhooks"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "s-mount",
+    "name": "S-mount",
+    "aliases": [
+      "S mount"
+    ],
+    "moveType": "position",
+    "position": "mount",
+    "category": "mount",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A high mount variation where one leg slides up under the opponent's arm and shoulder while the other knee stays tight, forming an S shape with the legs. It is a strong armbar and triangle platform.",
+    "keyDetails": [
+      "The knee slides high under the armpit, isolating the near arm before you settle.",
+      "Keep the opponent's far arm controlled or the escape route opens immediately.",
+      "Your weight stays on the upper body so the opponent cannot bridge into the gap."
+    ],
+    "commonMistakes": [
+      "Sliding the knee up before the opponent's arms are controlled, which gives up the mount.",
+      "Leaving space under the hips when transitioning, letting them recover half guard.",
+      "Rushing the armbar and losing the position instead of settling first."
+    ],
+    "relatedMoves": [
+      "mount",
+      "armbar-from-mount",
+      "triangle-choke",
+      "armbar"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "saddle",
+    "name": "Saddle",
+    "aliases": [
+      "Honey hole",
+      "411",
+      "Inside sankaku",
+      "Inside senkaku"
+    ],
+    "moveType": "position",
+    "position": "leg-entanglement",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "BJJ",
+    "description": "A leg entanglement where the opponent's leg is trapped with your legs triangled around their thigh, from inside their legs. It offers strong control of the hip and knee line and is a primary position for advanced leg attacks.",
+    "keyDetails": [
+      "Control the hip line first — if their hip can rotate freely, the entanglement leaks.",
+      "Breaking the opponent's posture down stops them from standing out of the position.",
+      "Position before submission: the control is what makes any attack from here work.",
+      "Leg entanglements carry real injury risk, so drill them slowly and tap early."
+    ],
+    "commonMistakes": [
+      "Cranking for a finish before the position is locked, which just gives up the leg.",
+      "Letting the opponent turn away and clear the entangled knee.",
+      "Ignoring the opponent's free leg, which they will use to push out of the position."
+    ],
+    "relatedMoves": [
+      "heel-hook",
+      "kneebar",
+      "toe-hold",
+      "single-leg-x-guard",
+      "fifty-fifty"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "scarf-hold",
+    "name": "Scarf hold",
+    "aliases": [
+      "Kesa-gatame",
+      "Kesa gatame",
+      "Head and arm pin"
+    ],
+    "moveType": "control",
+    "position": "scarf-hold",
+    "category": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A judo pin where the top player sits beside the opponent, controlling the head with one arm and trapping the near arm under the armpit. Strong for pinning but it commits your own upper body.",
+    "keyDetails": [
+      "Trapping the near arm tightly under your armpit is what makes the pin hold.",
+      "Wide, heavy legs give the base needed to resist the bridge and roll.",
+      "Chest pressure into the opponent's chest keeps them from turning toward you."
+    ],
+    "commonMistakes": [
+      "Letting the trapped arm slip free, which immediately opens escapes.",
+      "Sitting with narrow legs and no base, making the roll-back escape easy.",
+      "Committing so hard to the head control that your own back becomes exposed."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "americana",
+      "north-south",
+      "kuzure-kesa-gatame"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "scissor-sweep",
+    "name": "Scissor sweep",
+    "aliases": [
+      "Tesoura"
+    ],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From guard, the bottom player creates an angle, places one shin across the opponent's torso and the other leg behind their knee, then scissors the legs to tip them over sideways.",
+    "keyDetails": [
+      "Create the angle first — the sweep does not work square on.",
+      "Break the opponent's posture down with a collar or head grip before you scissor.",
+      "The shin across the body blocks while the bottom leg chops the base leg away.",
+      "Pull with the grips in the same direction the legs are moving."
+    ],
+    "commonMistakes": [
+      "Trying to scissor without off-balancing, so the opponent simply bases out.",
+      "Leaving the opponent's posture intact, which makes them too heavy to move.",
+      "Placing the shin too low on the hips instead of across the torso."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "pendulum-sweep",
+      "hip-bump-sweep",
+      "cross-collar-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "seoi-nage",
+    "name": "Seoi nage",
+    "aliases": [
+      "Shoulder throw"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A judo throw where you turn your back to the opponent, load them across your shoulders and back, and throw them forward over the top. Commonly done from one knee in BJJ.",
+    "keyDetails": [
+      "Break their balance forward so their weight is already coming onto your back.",
+      "Turn in tight with no space between your back and their chest.",
+      "Get your hips lower than theirs before you rotate.",
+      "The drop version, entering on one or both knees, is more common in jiu-jitsu."
+    ],
+    "commonMistakes": [
+      "Turning in with the hips too high, so there is nothing to load them onto.",
+      "Leaving a gap between the bodies, which kills the throw.",
+      "Turning your back without control, which can give up the back if it fails."
+    ],
+    "relatedMoves": [
+      "uchi-mata",
+      "harai-goshi",
+      "arm-drag",
+      "clinch-pummeling"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "shrimp-escape",
+    "name": "Shrimp",
+    "aliases": [
+      "Hip escape",
+      "Fuga de quadril",
+      "Elbow escape movement"
+    ],
+    "moveType": "movement",
+    "position": "side-control",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The foundational hip movement of jiu-jitsu: bridging slightly onto one shoulder and pushing off a foot to move the hips away from the opponent, creating space to insert a leg or frame.",
+    "keyDetails": [
+      "Push off the mat with the foot and move the hips away, not the shoulders.",
+      "Frames must be in place before you shrimp, or the space closes as fast as you make it.",
+      "Turn onto your side as you move rather than sliding flat on your back.",
+      "It is the base movement for almost every bottom escape, which is why it is drilled endlessly."
+    ],
+    "commonMistakes": [
+      "Shrimping flat on the back, which moves almost nothing.",
+      "Moving the shoulders away instead of the hips.",
+      "Creating space and then not immediately filling it with a knee or a frame."
+    ],
+    "relatedMoves": [
+      "elbow-knee-escape",
+      "side-control-escape",
+      "guard-retention",
+      "bridge-and-roll-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "sickle-sweep",
+    "name": "Sickle sweep",
+    "aliases": [
+      "Hook sweep"
+    ],
+    "moveType": "sweep",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Against a standing opponent, one foot pushes on the hip while the other leg chops behind their ankle in the opposite direction, taking their base out sideways.",
+    "keyDetails": [
+      "The pushing leg and the chopping leg must work in opposite directions at the same time.",
+      "Sleeve control on the side you are sweeping toward stops them from posting.",
+      "It is the natural counter when the opponent steps back to defend the tripod sweep."
+    ],
+    "commonMistakes": [
+      "Chopping too high on the leg instead of at the ankle.",
+      "Failing to control the arm, so they post out on landing.",
+      "Telegraphing the direction by setting up the push too slowly."
+    ],
+    "relatedMoves": [
+      "tripod-sweep",
+      "open-guard",
+      "de-la-riva-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "side-control",
+    "name": "Side control",
+    "aliases": [
+      "Cross side",
+      "100 kilos",
+      "Side mount"
+    ],
+    "moveType": "position",
+    "position": "side-control",
+    "category": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Top player controls the opponent perpendicular across their torso, chest to chest, without the legs entangled. A dominant pin and one of the first controlling positions taught.",
+    "keyDetails": [
+      "Chest-to-chest connection and hip pressure do more than arm strength ever will.",
+      "A crossface and an underhook on the far side take away the opponent's ability to turn in.",
+      "Keep your hips low and your legs wide for base; sprawled legs are hard to sweep.",
+      "Deny the frames: if their elbows get inside, the guard is coming back."
+    ],
+    "commonMistakes": [
+      "Kneeling up high, which gives the opponent space to shrimp and recover guard.",
+      "Letting the opponent establish frames on the hip and neck.",
+      "Reaching for submissions before the pin is actually settled."
+    ],
+    "relatedMoves": [
+      "americana",
+      "kimura",
+      "knee-on-belly",
+      "north-south",
+      "mount",
+      "bridge-and-roll-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "side-control-escape",
+    "name": "Side control escape",
+    "aliases": [
+      "Escaping side control",
+      "Ghost escape"
+    ],
+    "moveType": "escape",
+    "position": "side-control",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Recovering guard or turning out from underneath side control, usually by framing on the neck and hip, bridging to create space, and shrimping a knee back in.",
+    "keyDetails": [
+      "Establish frames first: one forearm on the hip, one on the neck or shoulder.",
+      "Bridge to move them, then shrimp into the space the bridge created — in that order.",
+      "Getting to your side facing them is the real goal; guard recovery follows from it.",
+      "If the knee will not fit, turning away to turtle is a legitimate second option."
+    ],
+    "commonMistakes": [
+      "Trying to bench-press the opponent off instead of framing and moving the hips.",
+      "Shrimping before bridging, so there is no space to move into.",
+      "Turning flat onto the back, which is exactly what the top player wants."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "shrimp-escape",
+      "bridge-and-roll-escape",
+      "guard-retention",
+      "turtle"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "single-leg-defense",
+    "name": "Single leg defence",
+    "aliases": [
+      "Defending the single leg",
+      "Whizzer defence"
+    ],
+    "moveType": "takedown-defense",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Defending once the opponent has hold of one leg, using a whizzer over their arm, limp-legging out, or hopping to re-establish base and free the leg.",
+    "keyDetails": [
+      "The whizzer — an overhook on their attacking arm — stops them from finishing straight away.",
+      "Keep your hips back and away so they cannot close the distance.",
+      "Getting your foot back to the mat is the immediate priority.",
+      "Turning into them with the whizzer often reverses the position entirely."
+    ],
+    "commonMistakes": [
+      "Standing square and letting them pull the leg into their chest.",
+      "Hopping backward in a straight line, which they simply run through.",
+      "Committing fully to the whizzer and getting taken down to the other side."
+    ],
+    "relatedMoves": [
+      "single-leg",
+      "sprawl",
+      "double-leg",
+      "front-headlock"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "single-leg",
+    "name": "Single leg takedown",
+    "aliases": [
+      "Single leg",
+      "Single"
+    ],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Attacking one of the opponent's legs, securing it against your body, and then finishing by running, tripping, or lifting them to the mat. Highly adaptable and available from many entries.",
+    "keyDetails": [
+      "Lock the leg tight against your chest with your head up and your back straight.",
+      "Keep your own hips underneath you; a bent-over single leg is easy to defend.",
+      "There are many finishes — running the pipe, the ankle pick finish, the inside trip.",
+      "Elevating the captured leg makes the opponent hop and removes their base."
+    ],
+    "commonMistakes": [
+      "Holding the leg out away from the body where it is easy to strip.",
+      "Standing bent over, which invites the whizzer and the front headlock.",
+      "Holding the leg without committing to a finish, letting them recover."
+    ],
+    "relatedMoves": [
+      "double-leg",
+      "high-crotch",
+      "ankle-pick",
+      "single-leg-defense",
+      "sprawl"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "single-leg-x-guard",
+    "name": "Single leg X-guard",
+    "aliases": [
+      "Ashi garami",
+      "SLX"
+    ],
+    "moveType": "position",
+    "position": "leg-entanglement",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A leg entanglement where you control one of the opponent's legs with both of your legs, one hooking behind the knee and one across the hip. It is both a sweeping position and the standard entry into straight ankle lock attacks.",
+    "keyDetails": [
+      "Keep your hips close to the opponent's base leg — distance is what lets them escape.",
+      "The foot on the hip controls the range and stops them from stepping over.",
+      "Elevating the trapped leg while the other leg pushes off-balances them backward.",
+      "It connects directly to ankle locks, so control comes before any submission attempt."
+    ],
+    "commonMistakes": [
+      "Letting the entangled leg straighten out and slip free.",
+      "Reaching for the submission before the position is actually controlled.",
+      "Allowing the opponent to turn toward you and free their knee."
+    ],
+    "relatedMoves": [
+      "straight-ankle-lock",
+      "x-guard",
+      "saddle",
+      "de-la-riva-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "sit-out",
+    "name": "Sit-out",
+    "aliases": [
+      "Sit out",
+      "Sit-out and turn"
+    ],
+    "moveType": "escape",
+    "position": "turtle",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From turtle or a bottom wrestling position, kicking one leg through and underneath to turn and face the opponent, often used to escape or to reverse them.",
+    "keyDetails": [
+      "Kick the leg through and sit onto the hip, turning to face the opponent in one motion.",
+      "Clear their arm or grip on the side you are sitting out toward first.",
+      "Speed is the point — a slow sit-out just exposes your back.",
+      "Finish by facing them or by continuing around behind them."
+    ],
+    "commonMistakes": [
+      "Sitting out while they still have a tight waist or a hook in.",
+      "Moving slowly enough that they can follow and take the back.",
+      "Sitting out into the side where they already have control."
+    ],
+    "relatedMoves": [
+      "turtle",
+      "granby-roll",
+      "back-escape",
+      "front-headlock"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "smash-pass",
+    "name": "Smash pass",
+    "aliases": [
+      "Shin smash",
+      "Body lock pass"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A pressure-based family of passes where the top player flattens the opponent's legs to one side by pressing their own shin or body weight across them, then walks around the smashed legs.",
+    "keyDetails": [
+      "Trap the legs to one side and keep them pinned with weight, not with the hands.",
+      "Stay chest-down and heavy; lifting up gives them the space to reguard.",
+      "Walk around the top of the legs rather than trying to step over them."
+    ],
+    "commonMistakes": [
+      "Using arm strength to hold the legs down instead of body weight.",
+      "Letting the bottom knee come back in front of your hip.",
+      "Rushing around before the legs are genuinely flattened."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "over-under-pass",
+      "leg-drag-pass",
+      "side-control"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "snap-down",
+    "name": "Snap down",
+    "aliases": [
+      "Snapdown",
+      "Front headlock snap"
+    ],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Pulling the opponent's head and shoulders sharply down toward the mat to break their posture, either to score directly, to get behind them, or to set up a front headlock.",
+    "keyDetails": [
+      "Snap down and toward you, at an angle, rather than straight to the floor.",
+      "Time it when the opponent is pushing forward into you.",
+      "Follow immediately — the snap creates a moment, and the moment closes fast.",
+      "It is the standard entry into the front headlock and all its attacks."
+    ],
+    "commonMistakes": [
+      "Snapping without following up, letting them simply re-posture.",
+      "Pulling straight down when their weight is already back.",
+      "Snapping with the arms only rather than stepping back as you pull."
+    ],
+    "relatedMoves": [
+      "front-headlock",
+      "guillotine-choke",
+      "ankle-pick",
+      "russian-tie",
+      "double-leg"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "spider-guard",
+    "name": "Spider guard",
+    "aliases": [
+      "Guarda aranha"
+    ],
+    "moveType": "position",
+    "position": "spider-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi guard using both sleeve grips with the feet placed in the opponent's biceps. The grips and foot placement extend the opponent's arms and let you steer their upper body.",
+    "keyDetails": [
+      "Deep sleeve grips are the foundation — if the grips go, the guard goes.",
+      "Keep tension by extending the legs and pulling the sleeves in opposition.",
+      "Your hips need to stay mobile underneath so you can angle rather than just push straight.",
+      "Controlling one arm long is a setup for triangles and omoplatas on the short side."
+    ],
+    "commonMistakes": [
+      "Holding the sleeves with bent arms and no tension, so the opponent postures out easily.",
+      "Letting the feet slide off the biceps to the shoulders, which loses the lever.",
+      "Staying flat on the back instead of using the hips to create angles."
+    ],
+    "relatedMoves": [
+      "lasso-guard",
+      "triangle-choke",
+      "omoplata",
+      "open-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "sprawl",
+    "name": "Sprawl",
+    "aliases": [
+      "Sprawling",
+      "Takedown defence"
+    ],
+    "moveType": "takedown-defense",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "The primary defence to a leg attack: throwing the legs back and dropping the hips onto the opponent's shoulders and head to flatten their shot and take away their grip on your legs.",
+    "keyDetails": [
+      "Hips drop onto them — the sprawl is a weight transfer, not just a leg kick.",
+      "Kick the legs back and wide so they cannot be recaptured.",
+      "Drive your chest and hips down onto their upper back to flatten them out.",
+      "Follow up immediately: circle behind, snap down, or attack the front headlock."
+    ],
+    "commonMistakes": [
+      "Kicking the legs back without dropping the hips, which leaves the legs reachable.",
+      "Sprawling and then standing straight back up, letting them re-shoot.",
+      "Sprawling too late, after they already have the legs locked."
+    ],
+    "relatedMoves": [
+      "front-headlock",
+      "double-leg",
+      "single-leg-defense",
+      "snap-down",
+      "guillotine-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "standing-guard-break",
+    "name": "Standing guard break",
+    "aliases": [
+      "Closed guard break",
+      "Standing guard opening"
+    ],
+    "moveType": "pass",
+    "position": "closed-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Standing up inside the opponent's closed guard to use gravity and posture to force the legs open, which is the necessary first step before any pass of the closed guard.",
+    "keyDetails": [
+      "Establish posture and control their hips or collar before you stand.",
+      "Stand with one knee up, keeping a strong base, rather than standing straight up.",
+      "Push down on the knee or thigh to break the ankles apart once you are standing.",
+      "Expect the sweep attempts that come with standing and keep your base wide."
+    ],
+    "commonMistakes": [
+      "Standing with a broken posture, which makes you easy to sweep or submit.",
+      "Standing square with both knees straight, giving up all base.",
+      "Leaving the arms low where they can be attacked as you rise."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "guard-passing",
+      "lumberjack-sweep",
+      "knee-slice-pass"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "straight-ankle-lock",
+    "name": "Straight ankle lock",
+    "aliases": [
+      "Achilles lock",
+      "Straight footlock",
+      "Ashi garami footlock"
+    ],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A leg lock applying pressure to the ankle and Achilles tendon by trapping the foot under the armpit and extending the hips. The most widely legal leg lock across rulesets.",
+    "keyDetails": [
+      "Trap their foot high in your armpit so their heel cannot slip out.",
+      "Your forearm blade goes across the Achilles tendon, not across the soft calf.",
+      "The finish comes from bridging the hips and arching, not from pulling with the arms.",
+      "Control the position with your legs first; a footlock without control is easy to escape."
+    ],
+    "commonMistakes": [
+      "Letting the foot slide down so the heel escapes past your armpit.",
+      "Pulling with the arms instead of extending the hips.",
+      "Attacking before the leg entanglement is established."
+    ],
+    "relatedMoves": [
+      "single-leg-x-guard",
+      "fifty-fifty",
+      "toe-hold",
+      "leg-lock-safety",
+      "heel-hook"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "leg-lock-safety",
+    "name": "Submission safety",
+    "aliases": [
+      "Tapping",
+      "Leg lock safety",
+      "Training safely"
+    ],
+    "moveType": "control",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Not a technique but the practice around submissions: apply slowly, tap early, release immediately, and know which submissions are legal at your level. Especially relevant for heel hooks, neck cranks, and compression locks.",
+    "keyDetails": [
+      "Apply every submission progressively. Speed is what causes injuries, not the technique.",
+      "Tap early and often. There is nothing to win in training and a lot to lose.",
+      "Release the instant your partner taps, speaks, or signals in any way.",
+      "Heel hooks and neck cranks give very little warning before damage — treat them differently."
+    ],
+    "commonMistakes": [
+      "Cranking a submission on to prove it works rather than applying it with control.",
+      "Refusing to tap to a fully locked submission out of pride.",
+      "Applying a submission that is illegal for your belt or ruleset out of habit."
+    ],
+    "relatedMoves": [
+      "heel-hook",
+      "kneebar",
+      "can-opener",
+      "bicep-slicer"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "sumi-gaeshi",
+    "name": "Sumi gaeshi",
+    "aliases": [
+      "Corner reversal",
+      "Sumi-gaeshi"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A sacrifice throw from a body lock or underhook where you sit back and hook one of the opponent's legs from the inside, rolling them over your body and coming up on top.",
+    "keyDetails": [
+      "Secure an underhook or body lock before sitting back.",
+      "The hooking leg elevates their thigh from the inside as you fall.",
+      "Turn your body as you roll so you land on top rather than underneath.",
+      "It shares its mechanics with the butterfly sweep, just from standing."
+    ],
+    "commonMistakes": [
+      "Sitting back without an upper-body connection, which just pulls guard.",
+      "Hooking the leg but rolling straight backward instead of turning.",
+      "Attempting it from too far away."
+    ],
+    "relatedMoves": [
+      "tomoe-nage",
+      "butterfly-sweep",
+      "underhook",
+      "clinch-pummeling"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "tani-otoshi",
+    "name": "Tani otoshi",
+    "aliases": [
+      "Valley drop"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A sacrifice throw where you drop down beside and behind the opponent, extending a leg behind theirs as a block, and drive their upper body backward over it.",
+    "keyDetails": [
+      "Your blocking leg extends behind both of their legs, not just one.",
+      "Drive their upper body backward and over the block as you drop.",
+      "It is often used as a counter when the opponent turns in for their own throw.",
+      "You must land beside them, not underneath, to come out on top."
+    ],
+    "commonMistakes": [
+      "Dropping straight down, which pulls guard rather than throwing them.",
+      "Blocking with the leg too high or too short to actually trap their base.",
+      "Failing to drive the upper body, so they simply step over."
+    ],
+    "relatedMoves": [
+      "osoto-gari",
+      "sumi-gaeshi",
+      "clinch-pummeling",
+      "body-lock-takedown"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "technical-stand-up",
+    "name": "Technical stand-up",
+    "aliases": [
+      "Technical get-up",
+      "Standing in base"
+    ],
+    "moveType": "movement",
+    "position": "open-guard",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Standing up from the ground safely by posting on one hand and the opposite foot, keeping the other leg forward as a shield against the opponent while you rise.",
+    "keyDetails": [
+      "Post on the hand and the opposite foot, keeping the free hand up to defend.",
+      "The forward leg stays between you and the opponent the whole time.",
+      "Look at the opponent throughout — never turn away to stand.",
+      "It is the safest way to disengage and reset to standing."
+    ],
+    "commonMistakes": [
+      "Standing straight up with both hands on the mat and no guard.",
+      "Turning away from the opponent while rising.",
+      "Rising too slowly, which gives them time to close the distance."
+    ],
+    "relatedMoves": [
+      "open-guard",
+      "guard-retention",
+      "shrimp-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "toe-hold",
+    "name": "Toe hold",
+    "aliases": [
+      "Ashi dori garami"
+    ],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A rotational lock on the ankle and foot using a figure-four grip on the toes and the heel, twisting the foot to apply pressure to the ankle and knee.",
+    "keyDetails": [
+      "Grip the toes with one hand and figure-four with the other around their ankle.",
+      "Rotate the foot toward their backside rather than pulling it straight.",
+      "It affects the ankle and the knee, so apply it slowly.",
+      "It is banned at lower belt levels in many gi rulesets."
+    ],
+    "commonMistakes": [
+      "Twisting sharply rather than rotating with control.",
+      "Attacking without any leg entanglement, which makes it easy to escape.",
+      "Using it in a ruleset where it is not legal for your division."
+    ],
+    "relatedMoves": [
+      "straight-ankle-lock",
+      "heel-hook",
+      "saddle",
+      "leg-lock-safety"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "tomoe-nage",
+    "name": "Tomoe nage",
+    "aliases": [
+      "Circle throw",
+      "Sacrifice throw"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A sacrifice throw where you sit back underneath the opponent, place a foot on their hip or abdomen, and roll them over your head as you fall, following through to come up on top.",
+    "keyDetails": [
+      "It works against an opponent already driving forward into you.",
+      "Place the foot on the hip or lower abdomen, not high on the chest.",
+      "Pull them forward with the grips as you sit, then extend the leg.",
+      "Follow the roll to come up on top; otherwise you have simply given up position."
+    ],
+    "commonMistakes": [
+      "Attempting it against an opponent whose weight is back.",
+      "Sitting down without pulling them forward first.",
+      "Failing to follow through, ending underneath rather than on top."
+    ],
+    "relatedMoves": [
+      "sumi-gaeshi",
+      "guard-pull",
+      "overhead-sweep",
+      "clinch-pummeling"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "torreando-pass",
+    "name": "Toreando pass",
+    "aliases": [
+      "Torreando",
+      "Bullfighter pass",
+      "Toreada"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player grips both of the opponent's legs at the knees or pants and steers them to one side like a bullfighter's cape, then moves around to the other side into the pin.",
+    "keyDetails": [
+      "Push the legs down and across, away from your passing side, to pin them out of the way.",
+      "Move your own feet quickly — this is a speed and angle pass, not a pressure pass.",
+      "Keep your hips back and out of range of their hooks until the legs are cleared.",
+      "Land with chest-to-chest connection rather than just arriving beside them."
+    ],
+    "commonMistakes": [
+      "Pushing the legs straight down without moving your own body around them.",
+      "Letting the hips drift too close, giving them a hook or a frame.",
+      "Running around the legs without settling the pin, so they recover guard."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "open-guard",
+      "leg-drag-pass",
+      "side-control",
+      "knee-on-belly"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "triangle-choke",
+    "name": "Triangle choke",
+    "aliases": [
+      "Sankaku jime",
+      "Triangle"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A blood choke applied with the legs, trapping the opponent's head and one arm in a figure-four so their own shoulder closes one side of the strangle and your thigh closes the other.",
+    "keyDetails": [
+      "One arm in, one arm out — this is what makes the strangle work.",
+      "Create an angle by turning your hips perpendicular to them; a square triangle rarely finishes.",
+      "Pull the head down and bring the trapped arm across their neck.",
+      "Lock your ankle behind your own knee and squeeze the knees together."
+    ],
+    "commonMistakes": [
+      "Squeezing straight on without creating an angle.",
+      "Leaving the trapped arm on their own side of the neck rather than across.",
+      "Locking ankle-to-ankle instead of putting the ankle behind the knee."
+    ],
+    "relatedMoves": [
+      "armbar-from-guard",
+      "omoplata",
+      "closed-guard",
+      "spider-guard",
+      "s-mount"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "tripod-sweep",
+    "name": "Tripod sweep",
+    "aliases": [
+      "Heel grab sweep",
+      "Foot grab sweep"
+    ],
+    "moveType": "sweep",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Against a standing opponent, one foot pushes the hip, the other hooks behind their far knee or ankle, and a hand grips their near heel. Pushing and pulling in opposite directions drops them backward.",
+    "keyDetails": [
+      "Three points of contact — foot on hip, hook behind the leg, hand on the heel — give the sweep its name.",
+      "The heel grip is what stops them from stepping back to recover base.",
+      "Push and pull simultaneously in opposing directions rather than one at a time.",
+      "It pairs with the sickle sweep as a left-right combination off the same grips."
+    ],
+    "commonMistakes": [
+      "Pushing on the hip without gripping the heel, so they step out of it.",
+      "Losing the sleeve or pant grip, letting them post a hand on landing.",
+      "Not coming up immediately after the sweep lands."
+    ],
+    "relatedMoves": [
+      "open-guard",
+      "sickle-sweep",
+      "overhead-sweep",
+      "lumberjack-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "turtle",
+    "name": "Turtle",
+    "aliases": [
+      "Turtle position"
+    ],
+    "moveType": "position",
+    "position": "turtle",
+    "category": "back",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A defensive position on the knees and elbows with the head tucked, used to deny the opponent a pin after a failed shot or a broken guard. Safe if held correctly but one step away from giving up the back.",
+    "keyDetails": [
+      "Keep the elbows tight to the knees so there is no space for hooks or arms to get inside.",
+      "Tuck the chin and protect the neck — the front headlock is the main threat from the front.",
+      "Turtle is a place to move through, not to sit in. Work to stand or recover guard.",
+      "Watch the opponent's hooks; one hook in is the start of losing the position."
+    ],
+    "commonMistakes": [
+      "Staying in turtle passively and waiting, which gives the opponent time to set up the back take.",
+      "Leaving space between the elbows and knees for the opponent to insert hooks.",
+      "Lifting the head, which hands over the front headlock and the neck."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "granby-roll",
+      "sit-out",
+      "front-headlock",
+      "guillotine-choke"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "twister",
+    "name": "Twister",
+    "aliases": [
+      "Wrestler's guillotine",
+      "Guillotine (wrestling)"
+    ],
+    "moveType": "submission",
+    "position": "back-control",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "Catch wrestling",
+    "description": "A spinal lock that twists the opponent's upper and lower body in opposite directions, controlling their leg with a lockdown-style hook while turning their head and shoulders the other way.",
+    "keyDetails": [
+      "It is a spine lock, so it requires real care and is banned in many rulesets.",
+      "The leg control and the head control must pull in opposite directions.",
+      "Popularised in modern no-gi by Eddie Bravo's system.",
+      "Because it targets the spine, apply it slowly and release instantly."
+    ],
+    "commonMistakes": [
+      "Applying it fast — spinal locks give little warning.",
+      "Using it in a competition where spine locks are illegal.",
+      "Attempting it without first controlling the leg."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "leg-lock-safety",
+      "half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "uchi-mata",
+    "name": "Uchi mata",
+    "aliases": [
+      "Inner thigh throw"
+    ],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A judo throw where you turn in, load the opponent onto your hip and back, and lift one of their legs with the back of your thigh, rotating them over. One of judo's signature techniques.",
+    "keyDetails": [
+      "Turn in fully so your back is against their chest before you lift.",
+      "Break their balance forward first — the throw needs their weight coming toward you.",
+      "The lifting leg sweeps up between their thighs rather than kicking sideways.",
+      "It is very grip-dependent, which is why it is far more common in the gi."
+    ],
+    "commonMistakes": [
+      "Trying to lift before their balance is broken forward.",
+      "Turning in only halfway, leaving a gap between the bodies.",
+      "Relying on the leg kick alone without the upper-body rotation."
+    ],
+    "relatedMoves": [
+      "harai-goshi",
+      "seoi-nage",
+      "osoto-gari",
+      "clinch-pummeling"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "underhook",
+    "name": "Underhook",
+    "aliases": [
+      "Under hook"
+    ],
+    "moveType": "control",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Threading your arm under the opponent's arm to control their shoulder and torso. One of the most important grips in grappling, relevant standing, in half guard, and on top.",
+    "keyDetails": [
+      "Get the underhook deep with your shoulder pressed into their armpit, not just the hand.",
+      "Pulling their shoulder toward you takes away their posture and their far-side options.",
+      "Whoever wins the underhook battle generally dictates the direction of the exchange.",
+      "In half guard the underhook is the primary route to coming up and sweeping."
+    ],
+    "commonMistakes": [
+      "A shallow underhook that the opponent can whizzer and turn against you.",
+      "Reaching for the underhook with the head on the wrong side, inviting the crossface.",
+      "Getting the underhook and then not using it, which lets them re-pummel."
+    ],
+    "relatedMoves": [
+      "crossface",
+      "russian-tie",
+      "double-underhooks",
+      "underhook-half-guard-sweep",
+      "half-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "upa-escape",
+    "name": "Upa",
+    "aliases": [
+      "Trap and roll"
+    ],
+    "moveType": "escape",
+    "position": "mount",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The Portuguese name for the bridging mount escape, generally used to describe the explosive hip drive itself. Commonly taught alongside the elbow-knee escape as the two core answers to mount.",
+    "keyDetails": [
+      "The power comes from the hips and the legs, not from pushing with the arms.",
+      "It works best when the opponent commits their weight forward or posts a hand.",
+      "Pair it with the elbow-knee escape: when one is defended, the other opens up."
+    ],
+    "commonMistakes": [
+      "Using it against a low, based mount where there is nothing to roll.",
+      "Bridging repeatedly without changing the attack when it is defended.",
+      "Forgetting to trap the arm first."
+    ],
+    "relatedMoves": [
+      "bridge-and-roll-escape",
+      "mount",
+      "elbow-knee-escape"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "waiter-sweep",
+    "name": "Waiter sweep",
+    "aliases": [
+      "Muscle sweep"
+    ],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From deep half guard, the bottom player cups the opponent's far leg and presses upward like carrying a tray, lifting their base off the mat and rolling them over.",
+    "keyDetails": [
+      "You must be fully underneath the opponent's hips before the lift will work.",
+      "The lifting arm supports under their thigh, close to the hip, not out near the knee.",
+      "Turning your body as you lift is what sends them over rather than straight up."
+    ],
+    "commonMistakes": [
+      "Lifting from too far away, where their weight is not over you.",
+      "Pressing with the arm alone rather than using the whole body to turn.",
+      "Losing control of their near leg during the rotation."
+    ],
+    "relatedMoves": [
+      "deep-half-guard",
+      "half-guard",
+      "old-school-sweep"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "worm-guard",
+    "name": "Worm guard",
+    "aliases": [
+      "Lapel guard"
+    ],
+    "moveType": "position",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A modern gi guard that uses the opponent's own lapel, fed underneath and around their leg, to control their base. Popularised by Keenan Cornelius, it is one of a family of lapel guards.",
+    "keyDetails": [
+      "The lapel must be pulled out and fed cleanly before it can be used as a control.",
+      "Once wrapped, the lapel acts like a rope tying the opponent's leg to your grip.",
+      "Wrapping the leg takes away the opponent's ability to step and rebuild base.",
+      "Lapel guards are gi-only and require patience to set up under pressure."
+    ],
+    "commonMistakes": [
+      "Trying to wrap the lapel while the opponent still has free, mobile hips.",
+      "Feeding the lapel but never establishing a secondary grip or leg connection.",
+      "Getting so absorbed in the lapel work that you ignore the passing threat."
+    ],
+    "relatedMoves": [
+      "open-guard",
+      "de-la-riva-guard",
+      "guard-retention"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "wrist-lock",
+    "name": "Wrist lock",
+    "aliases": [
+      "Mão de vaca"
+    ],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "Bending the opponent's wrist beyond its range of motion, usually by trapping their hand against your body or the mat and applying pressure through the forearm.",
+    "keyDetails": [
+      "Trap the hand so it cannot rotate — the wrist must be isolated from the elbow and shoulder.",
+      "Pressure is applied slowly; the wrist has a very short range before injury.",
+      "It appears everywhere, often when the opponent grips your gi or posts a hand.",
+      "Check your competition ruleset, as wrist locks are not legal at all belt levels."
+    ],
+    "commonMistakes": [
+      "Applying it explosively — wrist locks injure fast and deserve extra care.",
+      "Failing to isolate the wrist, so they rotate the elbow and relieve the pressure.",
+      "Chasing it at the expense of a dominant position."
+    ],
+    "relatedMoves": [
+      "kimura",
+      "americana",
+      "closed-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "x-guard",
+    "name": "X-guard",
+    "aliases": [
+      "Guarda X"
+    ],
+    "moveType": "position",
+    "position": "x-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Bottom player sits underneath a standing opponent with their legs crossed around one of the opponent's legs, controlling it from below. The opponent's base is on one leg, which makes them very easy to off-balance.",
+    "keyDetails": [
+      "You must be underneath the opponent's hips, not out in front of them.",
+      "One leg hooks behind the knee, the other presses the hip — the X is what spreads their base.",
+      "Control the far ankle or the belt so the opponent cannot step out and rebuild base.",
+      "Small off-balancing movements tell you which direction the sweep will go."
+    ],
+    "commonMistakes": [
+      "Entering X-guard while too far away, giving the opponent room to step out.",
+      "Losing the ankle or upper-body grip, which lets them simply walk backward.",
+      "Staying in the position statically instead of sweeping while their weight is committed."
+    ],
+    "relatedMoves": [
+      "x-guard-sweep",
+      "single-leg-x-guard",
+      "butterfly-guard",
+      "de-la-riva-guard"
+    ],
+    "type": "move"
+  },
+  {
+    "id": "x-guard-sweep",
+    "name": "X-guard sweep",
+    "aliases": [
+      "Technical stand-up sweep from X"
+    ],
+    "moveType": "sweep",
+    "position": "x-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From X-guard underneath a standing opponent, the bottom player extends the legs to stretch the opponent's base and topple them, then follows up to come out on top.",
+    "keyDetails": [
+      "Extending the legs stretches their base wide, which is what removes their balance.",
+      "Keep control of the far ankle or belt so they cannot step to recover.",
+      "Sweep in the direction their weight is already travelling rather than fighting it.",
+      "Follow the sweep by coming up on top — the position ends standing or in a pass."
+    ],
+    "commonMistakes": [
+      "Sweeping before being properly underneath their hips.",
+      "Letting go of the upper-body or ankle control during the extension.",
+      "Staying on the ground after the sweep instead of following up."
+    ],
+    "relatedMoves": [
+      "x-guard",
+      "single-leg-x-guard",
+      "butterfly-sweep",
+      "de-la-riva-sweep"
+    ],
+    "type": "move"
+  }
+]

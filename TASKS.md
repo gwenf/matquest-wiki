@@ -19,12 +19,12 @@ Ordered checklist to a shippable v1. Work top to bottom. After each task:
 - [x] 0.10 Author moves: submissions — legs (`data/moves/submissions-legs.json`)
 - [x] 0.11 Verify ≥120 moves, all 8 categories covered, all cross-refs resolve
 - [x] 0.12 **Write 8 sample drills to `data/drills-sample.json`** 👈 **REVIEW ME**
-- [ ] 0.13 Author drills: warm-ups + solo movement
-- [ ] 0.14 Author drills: rep drills
-- [ ] 0.15 Author drills: chain drills
-- [ ] 0.16 Author drills: flow drills
-- [ ] 0.17 Author drills: positional sparring
-- [ ] 0.18 Verify ≥40 drills, all 6 drill types covered, all move refs resolve
+- [x] 0.13 Author drills: warm-ups + solo movement
+- [x] 0.14 Author drills: rep drills
+- [x] 0.15 Author drills: chain drills
+- [x] 0.16 Author drills: flow drills
+- [x] 0.17 Author drills: positional sparring
+- [x] 0.18 Verify ≥40 drills, all 6 drill types covered, all move refs resolve
 
 > ⚠️ **Task 0.12 is your review gate.** `data/drills-sample.json` holds 8 drills in
 > the final schema — one of each drill type plus two extras. Check the tone, the

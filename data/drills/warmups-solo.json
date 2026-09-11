@@ -1,0 +1,202 @@
+[
+  {
+    "id": "drill-shrimp-length-of-mat",
+    "name": "Shrimp the length of the mat",
+    "drillType": "solo-movement",
+    "focusArea": "Hip movement",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "The single most-drilled movement in jiu-jitsu. Shrimping down the mat builds the hip mechanics that every bottom escape depends on.",
+    "steps": [
+      "Start at one end of the mat lying on your back, knees bent, feet flat.",
+      "Turn onto one shoulder and frame your hands as if against an opponent's hip and neck.",
+      "Push off the mat with your bottom foot and drive your hips away from where an opponent would be.",
+      "Reset flat, switch to the other side, and repeat down the length of the mat.",
+      "Move deliberately rather than fast — the goal is the hip displacement, not the rep count."
+    ],
+    "relatedMoves": ["shrimp-escape", "elbow-knee-escape", "side-control-escape"]
+  },
+  {
+    "id": "drill-technical-stand-up-laps",
+    "name": "Technical stand-up laps",
+    "drillType": "solo-movement",
+    "focusArea": "Standing safely",
+    "category": "escapes",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "Getting off the ground without exposing yourself is a genuinely useful skill and an easy one to drill alone.",
+    "steps": [
+      "Sit on the mat with one leg bent and one hand posted behind you.",
+      "Post on the hand and opposite foot, lift your hips, and swing the free leg through to stand.",
+      "Keep your free hand up and your eyes forward the whole time, as if facing an opponent.",
+      "Sit back down the same way you came up, under control.",
+      "Alternate sides for the full duration."
+    ],
+    "relatedMoves": ["technical-stand-up", "open-guard", "guard-retention"]
+  },
+  {
+    "id": "drill-breakfall-circuit",
+    "name": "Breakfall and roll circuit",
+    "drillType": "warm-up",
+    "focusArea": "Falling safely",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "A warm-up that doubles as injury prevention. Knowing how to land is what makes takedown training sustainable over years.",
+    "steps": [
+      "Start with back breakfalls from seated, slapping the mat with both arms at roughly 45 degrees.",
+      "Progress to back breakfalls from squatting, then from standing.",
+      "Add forward rolls over the shoulder — never over the head — down the mat and back.",
+      "Finish with side breakfalls on both sides.",
+      "Keep the chin tucked throughout. Quality over speed."
+    ],
+    "relatedMoves": ["granby-roll", "technical-stand-up", "osoto-gari"]
+  },
+  {
+    "id": "drill-granby-roll-solo",
+    "name": "Granby rolls down the mat",
+    "drillType": "solo-movement",
+    "focusArea": "Inversion",
+    "category": "escapes",
+    "position": "turtle",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "Builds the shoulder roll that underpins guard retention and turtle escapes. Go slowly at first — the rolling surface matters more than the speed.",
+    "steps": [
+      "Start on your side in a compact ball, knees tucked.",
+      "Roll across your upper back and shoulders, keeping your head off the mat.",
+      "Come out facing the direction you started from, on the opposite side.",
+      "Continue down the length of the mat, alternating directions.",
+      "If your head or neck touches the mat, slow down and reduce the range."
+    ],
+    "relatedMoves": ["granby-roll", "guard-retention", "turtle", "sit-out"]
+  },
+  {
+    "id": "drill-hip-heist-solo",
+    "name": "Hip heist and sit-out laps",
+    "drillType": "solo-movement",
+    "focusArea": "Scramble movement",
+    "category": "escapes",
+    "position": "turtle",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "The wrestling movement behind sit-outs and turtle escapes. Drilling it solo makes it available in live scrambles where there is no time to think.",
+    "steps": [
+      "Start in a quad-pod position: both feet and one hand on the mat.",
+      "Kick the far leg through underneath you while turning your hips to face up.",
+      "Post on the opposite hand and finish facing the other direction.",
+      "Return to the start position and repeat on the other side.",
+      "Build speed only once the movement is smooth."
+    ],
+    "relatedMoves": ["sit-out", "turtle", "granby-roll", "technical-stand-up"]
+  },
+  {
+    "id": "drill-bridging-warmup",
+    "name": "Bridging and hip escape warm-up",
+    "drillType": "warm-up",
+    "focusArea": "Core movement",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "Pairs the two movements that every bottom escape combines. Doing them back to back builds the habit of bridging first and shrimping second.",
+    "steps": [
+      "Lie on your back with your heels close to your hips.",
+      "Bridge straight up, driving through both feet, and hold for a beat at the top.",
+      "Bridge over one shoulder, then the other, keeping the hips high.",
+      "Add a shrimp immediately after each bridge, moving into the space you just created.",
+      "Alternate sides continuously for the full duration."
+    ],
+    "relatedMoves": ["bridge-and-roll-escape", "shrimp-escape", "upa-escape", "elbow-knee-escape"]
+  },
+  {
+    "id": "drill-penetration-step-solo",
+    "name": "Penetration step drill",
+    "drillType": "solo-movement",
+    "focusArea": "Takedown entries",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "The level change and penetration step are the hard part of any leg attack. Drilling them without a partner removes every excuse for sloppy mechanics.",
+    "steps": [
+      "Start in your stance, hands up, knees bent.",
+      "Change levels by bending the knees — not the waist — keeping your chest upright.",
+      "Drive the lead knee down to the mat between where an opponent's feet would be.",
+      "Bring the trail leg through and stand up into the finish position.",
+      "Walk it down the mat, alternating the lead leg."
+    ],
+    "relatedMoves": ["double-leg", "single-leg", "high-crotch", "sprawl"]
+  },
+  {
+    "id": "drill-sprawl-sprint",
+    "name": "Sprawl and recover",
+    "drillType": "warm-up",
+    "focusArea": "Takedown defence",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "A conditioning warm-up that also trains the sprawl reflex. Both halves matter — the sprawl itself and the speed of getting back to a fighting stance.",
+    "steps": [
+      "Start in your standing stance, moving lightly on your feet.",
+      "On your own count or a partner's call, sprawl: kick the legs back and wide, hips down.",
+      "Drive your chest down toward the mat as if onto an opponent's shoulders.",
+      "Recover immediately back to your stance, hands up.",
+      "Repeat continuously, keeping the recovery as sharp as the sprawl."
+    ],
+    "relatedMoves": ["sprawl", "double-leg", "single-leg-defense", "snap-down"]
+  },
+  {
+    "id": "drill-guard-retention-solo",
+    "name": "Solo leg pummel and reguard",
+    "drillType": "solo-movement",
+    "focusArea": "Guard retention",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "Trains the leg repositioning that keeps a guard alive, without needing a partner. Imagining a specific passer makes it far more useful than moving at random.",
+    "steps": [
+      "Lie on your back with your hips off the mat and your legs in the air.",
+      "Circle one leg over and around an imaginary passing opponent, then the other.",
+      "Turn onto each hip as you switch, rather than staying flat.",
+      "Add frames with the arms as if fighting a real passing grip.",
+      "Keep moving continuously — guard retention is never static."
+    ],
+    "relatedMoves": ["guard-retention", "open-guard", "granby-roll", "de-la-riva-guard"]
+  },
+  {
+    "id": "drill-pummeling-warmup",
+    "name": "Clinch pummel warm-up",
+    "drillType": "warm-up",
+    "focusArea": "Inside position",
+    "category": "takedowns",
+    "position": "clinch",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "The standard wrestling warm-up. Continuous pummelling with a partner at low intensity builds the inside-position habit that all clinch work depends on.",
+    "steps": [
+      "Face your partner in a clinch, each with one underhook and one overhook.",
+      "Thread the overhooked arm underneath to swap to a double underhook, then let them do the same.",
+      "Keep the exchange continuous and light — this is not a contest.",
+      "Keep your head up, hips in, and elbows tight throughout.",
+      "Add small circling steps once the arm motion is smooth."
+    ],
+    "relatedMoves": ["clinch-pummeling", "underhook", "double-underhooks", "russian-tie"]
+  }
+]

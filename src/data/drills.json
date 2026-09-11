@@ -1,0 +1,1407 @@
+[
+  {
+    "id": "drill-armdrag-to-back",
+    "name": "Arm drag to back take",
+    "drillType": "chain",
+    "focusArea": "Back takes",
+    "category": "back",
+    "position": "butterfly-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 7,
+    "description": "The arm drag is only half the technique. Drilling it through to hooks makes the difference between a drag that works and one that just annoys people.",
+    "steps": [
+      "Sit in butterfly guard facing your partner, who is kneeling.",
+      "Grip their wrist and triceps and drag the arm across your centre line.",
+      "Move your own hips to the outside as the drag happens.",
+      "Come up behind them and insert both hooks with a seatbelt grip.",
+      "Reset and repeat, 10 reps each side."
+    ],
+    "relatedMoves": [
+      "arm-drag",
+      "butterfly-guard",
+      "back-control",
+      "butterfly-sweep"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-armbar-guard-reps",
+    "name": "Armbar from guard — 20 reps a side",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Straight repetition on the armbar entry from closed guard with a compliant partner, to make the angle and the leg swing automatic.",
+    "steps": [
+      "Partner kneels in your closed guard with normal posture, offering light resistance only.",
+      "Break their posture, establish your grip on the target arm, and create your angle.",
+      "Swing the leg over the head and finish to the point of extension — no pressure at the end.",
+      "Reset your partner to the starting posture and repeat.",
+      "Do 20 reps on one side, then 20 on the other."
+    ],
+    "relatedMoves": [
+      "armbar-from-guard",
+      "armbar",
+      "closed-guard",
+      "pendulum-sweep"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-armbar-triangle-omoplata",
+    "name": "Armbar to triangle to omoplata",
+    "drillType": "chain",
+    "focusArea": "Attack chaining",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The classic closed guard attack triangle. Each defence your partner gives opens the next attack, which is exactly how these three are meant to be used.",
+    "steps": [
+      "From closed guard, break posture and attack the armbar.",
+      "Partner defends by pulling the arm out and stacking — transition to the triangle.",
+      "Partner defends the triangle by posturing and freeing the trapped arm — transition to the omoplata.",
+      "Reset to closed guard and repeat the full chain.",
+      "Partner should defend at a consistent, moderate level so the chain keeps flowing."
+    ],
+    "relatedMoves": [
+      "armbar-from-guard",
+      "triangle-choke",
+      "omoplata",
+      "closed-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-back-positional",
+    "name": "Back control — escape or finish",
+    "drillType": "positional-sparring",
+    "focusArea": "Back control",
+    "category": "back",
+    "position": "back-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "The highest-value positional round there is, since back control decides more matches than any other position. Both hooks in to start, hand fighting from the first second.",
+    "steps": [
+      "Top player starts with both hooks and a seatbelt grip. Bottom player has both hands defending the neck.",
+      "Start live. Top wins with a submission, bottom wins by clearing both hooks and facing the opponent.",
+      "Reset immediately on either outcome.",
+      "Run 3-minute rounds and swap.",
+      "Bottom player: prioritise defending the neck over escaping quickly."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "rear-naked-choke",
+      "back-escape",
+      "body-triangle",
+      "bow-and-arrow-choke"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-back-take-flow",
+    "name": "Back take and escape flow",
+    "drillType": "flow",
+    "focusArea": "Back control",
+    "category": "back",
+    "position": "back-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 7,
+    "description": "One partner takes the back, the other escapes, and the roles immediately swap. Both halves of the position get equal volume, which rarely happens in live rolling.",
+    "steps": [
+      "Partner establishes back control with both hooks and a seatbelt grip.",
+      "You escape by defending the neck and sliding your shoulders to the mat.",
+      "As soon as you are out and facing them, they let you take their back.",
+      "Continue swapping continuously for the full round.",
+      "No submissions — the focus is the position, not the finish."
+    ],
+    "relatedMoves": [
+      "back-control",
+      "back-escape",
+      "body-triangle",
+      "turtle",
+      "rear-naked-choke"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-escape-flow",
+    "name": "Bottom escape flow",
+    "drillType": "flow",
+    "focusArea": "Escapes",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Your partner cycles through top positions while you escape each one in turn. Trains the recognition step — what position am I in, what is the escape — as much as the escapes.",
+    "steps": [
+      "Partner establishes side control at light pressure.",
+      "You escape to guard or turtle; they immediately take the next position.",
+      "They cycle side control, mount, knee-on-belly, north-south, and back control in any order.",
+      "Keep escaping continuously without stopping to reset.",
+      "Run for the full round, then swap."
+    ],
+    "relatedMoves": [
+      "side-control-escape",
+      "elbow-knee-escape",
+      "back-escape",
+      "knee-on-belly-escape",
+      "north-south-escape"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-breakfall-circuit",
+    "name": "Breakfall and roll circuit",
+    "drillType": "warm-up",
+    "focusArea": "Falling safely",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "A warm-up that doubles as injury prevention. Knowing how to land is what makes takedown training sustainable over years.",
+    "steps": [
+      "Start with back breakfalls from seated, slapping the mat with both arms at roughly 45 degrees.",
+      "Progress to back breakfalls from squatting, then from standing.",
+      "Add forward rolls over the shoulder — never over the head — down the mat and back.",
+      "Finish with side breakfalls on both sides.",
+      "Keep the chin tucked throughout. Quality over speed."
+    ],
+    "relatedMoves": [
+      "granby-roll",
+      "technical-stand-up",
+      "osoto-gari"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-upa-reps",
+    "name": "Bridge and roll reps",
+    "drillType": "rep",
+    "focusArea": "Mount escapes",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "Repetition on the upa until the trap-bridge-roll sequence happens as one movement rather than three.",
+    "steps": [
+      "Partner mounts you with their weight forward and one hand posted.",
+      "Trap their posting arm at the wrist and hook their leg on the same side.",
+      "Bridge explosively over that shoulder and roll them over.",
+      "Land inside their guard and pause before resetting.",
+      "Repeat 15 reps each side."
+    ],
+    "relatedMoves": [
+      "bridge-and-roll-escape",
+      "upa-escape",
+      "mount",
+      "closed-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-bridging-warmup",
+    "name": "Bridging and hip escape warm-up",
+    "drillType": "warm-up",
+    "focusArea": "Core movement",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "Pairs the two movements that every bottom escape combines. Doing them back to back builds the habit of bridging first and shrimping second.",
+    "steps": [
+      "Lie on your back with your heels close to your hips.",
+      "Bridge straight up, driving through both feet, and hold for a beat at the top.",
+      "Bridge over one shoulder, then the other, keeping the hips high.",
+      "Add a shrimp immediately after each bridge, moving into the space you just created.",
+      "Alternate sides continuously for the full duration."
+    ],
+    "relatedMoves": [
+      "bridge-and-roll-escape",
+      "shrimp-escape",
+      "upa-escape",
+      "elbow-knee-escape"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-butterfly-positional",
+    "name": "Butterfly guard — sweep or pass",
+    "drillType": "positional-sparring",
+    "focusArea": "Seated guard",
+    "category": "guard",
+    "position": "butterfly-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Seated guard rounds teach the upper-body connection that butterfly guard lives on. Without a grip, the hooks do nothing, and this round makes that obvious fast.",
+    "steps": [
+      "Bottom player sits in butterfly guard with both hooks in, chest to chest with the kneeling top player.",
+      "Start live. Bottom wins by sweeping to a top position.",
+      "Top wins by passing to a pin or flattening the bottom player out.",
+      "Reset on either outcome; run 3-minute rounds.",
+      "Swap roles each round."
+    ],
+    "relatedMoves": [
+      "butterfly-guard",
+      "butterfly-sweep",
+      "arm-drag",
+      "x-guard",
+      "guard-passing"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-butterfly-sweep-reps",
+    "name": "Butterfly sweep reps",
+    "drillType": "rep",
+    "focusArea": "Sweeping",
+    "category": "guard",
+    "position": "butterfly-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Repetition on the elevate-and-fall mechanic. The underhook comes first every single rep, even when your partner is not resisting.",
+    "steps": [
+      "Sit in butterfly guard with both hooks in and an underhook on one side.",
+      "Off-balance your partner toward the underhook side.",
+      "Fall to that side while elevating with the opposite hook.",
+      "Follow the rotation and come up on top, staying chest-to-chest.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": [
+      "butterfly-sweep",
+      "butterfly-guard",
+      "underhook",
+      "arm-drag"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-pummeling-warmup",
+    "name": "Clinch pummel warm-up",
+    "drillType": "warm-up",
+    "focusArea": "Inside position",
+    "category": "takedowns",
+    "position": "clinch",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "The standard wrestling warm-up. Continuous pummelling with a partner at low intensity builds the inside-position habit that all clinch work depends on.",
+    "steps": [
+      "Face your partner in a clinch, each with one underhook and one overhook.",
+      "Thread the overhooked arm underneath to swap to a double underhook, then let them do the same.",
+      "Keep the exchange continuous and light — this is not a contest.",
+      "Keep your head up, hips in, and elbows tight throughout.",
+      "Add small circling steps once the arm motion is smooth."
+    ],
+    "relatedMoves": [
+      "clinch-pummeling",
+      "underhook",
+      "double-underhooks",
+      "russian-tie"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-closed-guard-positional",
+    "name": "Closed guard — open it or attack",
+    "drillType": "positional-sparring",
+    "focusArea": "Closed guard",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "Top player wins by opening the guard and getting past the legs. Bottom wins by sweeping or submitting. Isolates a phase that live rolling often rushes through.",
+    "steps": [
+      "Bottom player has closed guard with the top player kneeling inside.",
+      "Start live. Top wins by opening the guard and passing to a pin.",
+      "Bottom wins with a sweep or a submission.",
+      "Reset on either outcome; run 4-minute rounds.",
+      "Swap roles each round."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "standing-guard-break",
+      "scissor-sweep",
+      "armbar-from-guard",
+      "triangle-choke"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-dlr-sweep-berimbolo",
+    "name": "De La Riva sweep to berimbolo",
+    "drillType": "chain",
+    "focusArea": "Guard offence",
+    "category": "guard",
+    "position": "de-la-riva-guard",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "durationMinutes": 9,
+    "description": "The modern competitive guard fork. The sweep and the back take come off the same hook, and the partner's base tells you which one is there.",
+    "steps": [
+      "Establish De La Riva guard with a hook behind the knee and an ankle or sleeve grip.",
+      "Off-balance them backward and attack the De La Riva sweep.",
+      "If they post and drive forward to defend, invert underneath into the berimbolo.",
+      "Come out behind them and establish back control.",
+      "Reset and repeat. Go slowly — the inversion needs control, not speed."
+    ],
+    "relatedMoves": [
+      "de-la-riva-guard",
+      "de-la-riva-sweep",
+      "berimbolo",
+      "back-control"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-double-leg-reps",
+    "name": "Double leg entry reps",
+    "drillType": "rep",
+    "focusArea": "Takedown entries",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Partner reps on the double leg entry. Use a crash pad if you have one, and agree beforehand how far each rep goes.",
+    "steps": [
+      "Start in a standing hand fight with your partner at normal range.",
+      "Change levels and penetrate to the double leg, locking your hands behind their knees.",
+      "Drive through to the finish, or stop at the lift point if you are limiting the impact.",
+      "Partner resets to standing.",
+      "Repeat 10 reps each side, then swap."
+    ],
+    "relatedMoves": [
+      "double-leg",
+      "single-leg",
+      "high-crotch",
+      "clinch-pummeling"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-elbow-knee-reps",
+    "name": "Elbow-knee escape reps",
+    "drillType": "rep",
+    "focusArea": "Mount escapes",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "The other half of the mount escape pair. Getting to half guard counts as a successful rep — do not rush to full guard.",
+    "steps": [
+      "Partner mounts you with a low, based mount.",
+      "Frame on their hip or thigh with your forearm.",
+      "Bridge slightly, shrimp your hips out, and thread your knee into the space.",
+      "Recover to half guard and pause, then continue to full guard if the space is there.",
+      "Repeat 15 reps each side."
+    ],
+    "relatedMoves": [
+      "elbow-knee-escape",
+      "mount",
+      "half-guard",
+      "shrimp-escape"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-guillotine-darce-anaconda",
+    "name": "Front headlock choke chain",
+    "drillType": "chain",
+    "focusArea": "Front headlock attacks",
+    "category": "submissions",
+    "position": "front-headlock",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "durationMinutes": 8,
+    "description": "Three chokes from one control position, each available depending on where the partner's arm ends up. Drill the entries and stop short of the finishes.",
+    "steps": [
+      "Establish the front headlock on a partner who is down on all fours.",
+      "If their near arm is out, attack the guillotine.",
+      "If their near arm is in, thread through for the d'arce.",
+      "If they roll away from the d'arce, follow into the anaconda.",
+      "Set each grip and stop before finishing. Reset and repeat."
+    ],
+    "relatedMoves": [
+      "front-headlock",
+      "guillotine-choke",
+      "darce-choke",
+      "anaconda-choke",
+      "turtle"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-granby-roll-solo",
+    "name": "Granby rolls down the mat",
+    "drillType": "solo-movement",
+    "focusArea": "Inversion",
+    "category": "escapes",
+    "position": "turtle",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "Builds the shoulder roll that underpins guard retention and turtle escapes. Go slowly at first — the rolling surface matters more than the speed.",
+    "steps": [
+      "Start on your side in a compact ball, knees tucked.",
+      "Roll across your upper back and shoulders, keeping your head off the mat.",
+      "Come out facing the direction you started from, on the opposite side.",
+      "Continue down the length of the mat, alternating directions.",
+      "If your head or neck touches the mat, slow down and reduce the range."
+    ],
+    "relatedMoves": [
+      "granby-roll",
+      "guard-retention",
+      "turtle",
+      "sit-out"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-guard-retention-flow",
+    "name": "Guard retention flow",
+    "drillType": "flow",
+    "focusArea": "Guard retention",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Your partner passes at about half speed and never commits to the pin. You keep recovering. There is no winner — the point is continuous movement.",
+    "steps": [
+      "Partner starts standing in your open guard and begins passing at roughly 50% speed.",
+      "Recover your guard continuously using frames, hip movement, and leg repositioning.",
+      "If your partner passes, they immediately release and reset to standing.",
+      "Neither person is trying to win. Keep the movement unbroken for the full round.",
+      "Swap roles and repeat."
+    ],
+    "relatedMoves": [
+      "guard-retention",
+      "open-guard",
+      "shrimp-escape",
+      "granby-roll",
+      "torreando-pass"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-submission-chain-flow",
+    "name": "Guard submission flow",
+    "drillType": "flow",
+    "focusArea": "Guard attacks",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Move between guard submissions continuously without finishing any of them. Trains the transitions between attacks, which is where most submissions actually come from.",
+    "steps": [
+      "Start in closed guard with your partner offering light, consistent defence.",
+      "Enter an armbar, then flow to a triangle, then to an omoplata, then back to guard.",
+      "Add the kimura and the guillotine into the rotation as you get comfortable.",
+      "Never finish — move to the next attack as soon as the current one is set.",
+      "Keep the rotation unbroken for the full round."
+    ],
+    "relatedMoves": [
+      "armbar-from-guard",
+      "triangle-choke",
+      "omoplata",
+      "kimura",
+      "guillotine-choke",
+      "closed-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-half-guard-positional",
+    "name": "Half guard — pass or come up",
+    "drillType": "positional-sparring",
+    "focusArea": "Half guard",
+    "category": "guard",
+    "position": "half-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "The underhook battle decides this round almost every time, which makes it a very direct way to teach why the underhook matters.",
+    "steps": [
+      "Bottom player has half guard on their side with a knee shield or an underhook.",
+      "Start live. Top wins by passing to side control or mount.",
+      "Bottom wins by sweeping, coming up to the top, or taking the back.",
+      "Reset on either outcome; run 4-minute rounds.",
+      "Swap roles each round."
+    ],
+    "relatedMoves": [
+      "half-guard",
+      "underhook",
+      "knee-slice-pass",
+      "old-school-sweep",
+      "underhook-half-guard-sweep"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-half-guard-underhook-chain",
+    "name": "Half guard underhook to sweep or back",
+    "drillType": "chain",
+    "focusArea": "Half guard offence",
+    "category": "guard",
+    "position": "half-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "One underhook, two destinations. Which one you get depends entirely on how your partner reacts, which is why it has to be drilled as a fork rather than a fixed sequence.",
+    "steps": [
+      "Start in bottom half guard and win the underhook.",
+      "Come up onto your elbow and then your hand into the dogfight.",
+      "If your partner drives into you, take the old school sweep by grabbing the far ankle.",
+      "If your partner pulls away or whizzers, circle behind to take the back.",
+      "Reset and repeat, letting your partner vary the reaction."
+    ],
+    "relatedMoves": [
+      "underhook-half-guard-sweep",
+      "old-school-sweep",
+      "half-guard",
+      "underhook",
+      "back-control"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-hip-bump-reps",
+    "name": "Hip bump sweep reps",
+    "drillType": "rep",
+    "focusArea": "Sweeping",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "The sit-up motion is the whole technique. High reps build the explosiveness that makes it land against a resisting opponent.",
+    "steps": [
+      "Partner kneels in your closed guard with their weight slightly back.",
+      "Sit up explosively, posting on your elbow then your hand.",
+      "Reach your free arm over their shoulder and drive your hip into their torso.",
+      "Roll them over and finish in mount.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": [
+      "hip-bump-sweep",
+      "kimura",
+      "closed-guard",
+      "mount"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-hip-heist-solo",
+    "name": "Hip heist and sit-out laps",
+    "drillType": "solo-movement",
+    "focusArea": "Scramble movement",
+    "category": "escapes",
+    "position": "turtle",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "The wrestling movement behind sit-outs and turtle escapes. Drilling it solo makes it available in live scrambles where there is no time to think.",
+    "steps": [
+      "Start in a quad-pod position: both feet and one hand on the mat.",
+      "Kick the far leg through underneath you while turning your hips to face up.",
+      "Post on the opposite hand and finish facing the other direction.",
+      "Return to the start position and repeat on the other side.",
+      "Build speed only once the movement is smooth."
+    ],
+    "relatedMoves": [
+      "sit-out",
+      "turtle",
+      "granby-roll",
+      "technical-stand-up"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-kimura-reps",
+    "name": "Kimura grip reps from side control",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "side-control",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "The kimura grip appears everywhere, so the entry is worth isolating. Stop at the grip and the body position, not the finish.",
+    "steps": [
+      "Establish side control with your partner's far arm available.",
+      "Trap their wrist, thread your other arm under, and lock the figure-four.",
+      "Step over or switch your hips to the position that makes the lock available.",
+      "Stop before applying rotation. Hold the position for two seconds.",
+      "Reset and repeat, 12 reps each side."
+    ],
+    "relatedMoves": [
+      "kimura",
+      "side-control",
+      "north-south",
+      "americana"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-knee-slice-reps",
+    "name": "Knee slice pass reps",
+    "drillType": "rep",
+    "focusArea": "Guard passing",
+    "category": "passing",
+    "position": "half-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The highest-percentage pass in jiu-jitsu deserves the most repetitions. Focus on the underhook and the diagonal angle of the cut.",
+    "steps": [
+      "Start in your partner's half guard with your knee positioned to cut across.",
+      "Establish the underhook or shoulder pressure on the far side.",
+      "Slice the knee across on a diagonal, keeping your hips low.",
+      "Finish by settling chest-to-chest in side control.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "half-guard",
+      "side-control",
+      "crossface",
+      "underhook"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-knee-slice-to-backstep",
+    "name": "Knee slice to back step",
+    "drillType": "chain",
+    "focusArea": "Passing chains",
+    "category": "passing",
+    "position": "half-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The two directions out of the same passing position. When the knee cut gets blocked by a frame, the back step goes the other way around.",
+    "steps": [
+      "Establish the headquarters position with your knee between your partner's legs.",
+      "Attack the knee slice pass on one side.",
+      "Partner blocks with a knee shield or a strong frame.",
+      "Back step in the opposite direction and pass to the other side.",
+      "Reset and repeat, alternating which side you attack first."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "long-step-pass",
+      "headquarters-position",
+      "knee-shield-half-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-knee-on-belly-positional",
+    "name": "Knee-on-belly — hold or escape",
+    "drillType": "positional-sparring",
+    "focusArea": "Knee ride",
+    "category": "escapes",
+    "position": "knee-on-belly",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "A short, sharp round. Knee-on-belly is hard to hold and unpleasant to be under, so both roles get a real workout in a small amount of time.",
+    "steps": [
+      "Top player establishes knee-on-belly with grips on the collar and belt, or the head and hip.",
+      "Start live. Top wins by holding for 10 seconds or transitioning to mount.",
+      "Bottom wins by recovering guard or turning out.",
+      "Reset immediately on either outcome.",
+      "Run 2-minute rounds and swap frequently."
+    ],
+    "relatedMoves": [
+      "knee-on-belly",
+      "knee-on-belly-escape",
+      "side-control",
+      "mount",
+      "shrimp-escape"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-leg-entanglement-positional",
+    "name": "Leg entanglement — control rounds",
+    "drillType": "positional-sparring",
+    "focusArea": "Leg control",
+    "category": "submissions",
+    "position": "leg-entanglement",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "durationMinutes": 8,
+    "description": "Positional rounds in leg entanglements with no submissions allowed. Removing the finish is what makes this safe to do at volume, and control is the part worth training anyway.",
+    "steps": [
+      "Both players start in a neutral leg entanglement such as single leg X or 50/50.",
+      "Start live. Points are scored by improving to a more dominant entanglement or escaping to a passing position.",
+      "No submissions at all — this is a control round only.",
+      "Reset every 90 seconds regardless of outcome.",
+      "Agree on the rules before starting, and go slowly."
+    ],
+    "relatedMoves": [
+      "single-leg-x-guard",
+      "fifty-fifty",
+      "saddle",
+      "leg-lock-safety",
+      "straight-ankle-lock"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-mount-positional",
+    "name": "Mount — escape or hold",
+    "drillType": "positional-sparring",
+    "focusArea": "Mount escapes",
+    "category": "escapes",
+    "position": "mount",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "Starting under mount is uncomfortable, which is exactly why it needs dedicated rounds rather than being something you only meet mid-roll.",
+    "steps": [
+      "Top player establishes mount. Bottom player starts flat with arms in a defensive position.",
+      "Start live. Bottom wins by recovering half guard or better.",
+      "Top wins by holding mount for the full round or submitting.",
+      "Reset on escape and run 3-minute rounds.",
+      "Swap roles after each round."
+    ],
+    "relatedMoves": [
+      "mount",
+      "upa-escape",
+      "elbow-knee-escape",
+      "bridge-and-roll-escape",
+      "half-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-mount-attack-chain",
+    "name": "Mount attack chain",
+    "drillType": "chain",
+    "focusArea": "Mount offence",
+    "category": "mount",
+    "position": "mount",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "durationMinutes": 8,
+    "description": "Three mount attacks that share a setup. The partner's defence to each one hands you the next, and the back take catches them when they turn away from all three.",
+    "steps": [
+      "Establish a high mount with your knees in your partner's armpits.",
+      "Attack the cross collar choke with a deep first grip.",
+      "When they defend by pushing the arm across, attack the americana or the armbar.",
+      "When they bridge and turn away, follow to take the back.",
+      "Reset to mount and repeat."
+    ],
+    "relatedMoves": [
+      "mount",
+      "cross-collar-choke",
+      "americana",
+      "armbar-from-mount",
+      "back-control"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-north-south-positional",
+    "name": "North-south — hold or escape",
+    "drillType": "positional-sparring",
+    "focusArea": "Pin escapes",
+    "category": "side-control",
+    "position": "north-south",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "North-south gets much less positional practice than side control despite being just as common. This round evens that out.",
+    "steps": [
+      "Top player establishes north-south with chest on chest and the arms controlled.",
+      "Start live. Top wins by holding for the round or transitioning to another dominant pin.",
+      "Bottom wins by recovering guard or getting to their side facing the opponent.",
+      "Reset on either outcome; run 3-minute rounds.",
+      "Swap roles each round."
+    ],
+    "relatedMoves": [
+      "north-south",
+      "north-south-escape",
+      "side-control",
+      "kimura",
+      "north-south-choke"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-guard-pass-recover-flow",
+    "name": "Pass and recover loop",
+    "drillType": "flow",
+    "focusArea": "Passing and retention",
+    "category": "passing",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Top passes, bottom lets them arrive, then immediately recovers guard. A high-volume way to get repetitions on both sides of the passing exchange.",
+    "steps": [
+      "Top player passes the guard using any pass, at moderate speed.",
+      "Bottom player allows the pass to complete and the pin to settle briefly.",
+      "Bottom player then recovers guard using frames and hip movement.",
+      "Top player immediately passes again.",
+      "Run the loop for the full round, then swap roles."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "guard-retention",
+      "knee-slice-pass",
+      "torreando-pass",
+      "shrimp-escape"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-pass-or-sweep",
+    "name": "Pass or sweep",
+    "drillType": "positional-sparring",
+    "focusArea": "Guard passing",
+    "category": "passing",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 12,
+    "description": "The most useful positional round in jiu-jitsu. Top passes, bottom sweeps or submits, and it resets constantly so both people get many repetitions of the same decision.",
+    "steps": [
+      "Bottom player sits in open guard; top player kneels or stands at passing range.",
+      "Start live. Top wins by establishing side control or mount for three seconds.",
+      "Bottom wins by sweeping to a top position or securing a submission.",
+      "Reset immediately on either outcome — do not continue past the win condition.",
+      "Run 4-minute rounds and swap."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "open-guard",
+      "torreando-pass",
+      "knee-slice-pass",
+      "tripod-sweep"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-penetration-step-solo",
+    "name": "Penetration step drill",
+    "drillType": "solo-movement",
+    "focusArea": "Takedown entries",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 5,
+    "description": "The level change and penetration step are the hard part of any leg attack. Drilling them without a partner removes every excuse for sloppy mechanics.",
+    "steps": [
+      "Start in your stance, hands up, knees bent.",
+      "Change levels by bending the knees — not the waist — keeping your chest upright.",
+      "Drive the lead knee down to the mat between where an opponent's feet would be.",
+      "Bring the trail leg through and stand up into the finish position.",
+      "Walk it down the mat, alternating the lead leg."
+    ],
+    "relatedMoves": [
+      "double-leg",
+      "single-leg",
+      "high-crotch",
+      "sprawl"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-position-flow-circuit",
+    "name": "Positional flow circuit",
+    "drillType": "flow",
+    "focusArea": "Transitions",
+    "category": "passing",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Cycle through the dominant top positions in order with no resistance. Builds a feel for how the pins connect rather than treating each as a separate destination.",
+    "steps": [
+      "Start in side control on a compliant partner.",
+      "Move to knee-on-belly, then to mount, then to the back, then to north-south.",
+      "Return through the same positions in reverse order.",
+      "Keep your weight connected throughout — no popping up between positions.",
+      "Repeat continuously, then swap roles."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "knee-on-belly",
+      "mount",
+      "back-control",
+      "north-south",
+      "guard-to-mount-transition"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-rnc-hand-fighting-reps",
+    "name": "Rear naked choke grip reps",
+    "drillType": "rep",
+    "focusArea": "Back attacks",
+    "category": "submissions",
+    "position": "back-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Most rear naked chokes are won in the hand fight, not the squeeze. Drill getting the arm under the chin against a partner who defends at a fixed level.",
+    "steps": [
+      "Take back control with both hooks and a seatbelt grip.",
+      "Partner defends their neck with both hands at about 50% effort.",
+      "Strip one hand and feed your choking arm under the chin.",
+      "Lock the figure-four grip and stop — do not apply the squeeze.",
+      "Partner resets their defence and you repeat, 15 reps each side."
+    ],
+    "relatedMoves": [
+      "rear-naked-choke",
+      "back-control",
+      "body-triangle",
+      "bow-and-arrow-choke"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-scissor-sweep-reps",
+    "name": "Scissor sweep reps",
+    "drillType": "rep",
+    "focusArea": "Sweeping",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Volume on one of the first sweeps most people learn. The angle and the posture break are what make it work, so drill those, not just the leg motion.",
+    "steps": [
+      "Partner kneels in your closed guard with a neutral base.",
+      "Establish your grips, break their posture, and create an angle.",
+      "Set the shin across their torso and the other leg behind their knee.",
+      "Scissor the legs and come up on top into mount.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": [
+      "scissor-sweep",
+      "closed-guard",
+      "mount",
+      "pendulum-sweep"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-scissor-to-hipbump",
+    "name": "Scissor sweep to hip bump",
+    "drillType": "chain",
+    "focusArea": "Sweep chaining",
+    "category": "guard",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Two fundamental sweeps that fail in opposite directions. When your partner posts against one, the other is already there.",
+    "steps": [
+      "Attack the scissor sweep from closed guard.",
+      "Partner defends by posting their arm out wide and basing away from the sweep.",
+      "Immediately sit up into the hip bump sweep in the other direction.",
+      "If they defend the hip bump by posturing back, switch to the kimura.",
+      "Reset and repeat both directions."
+    ],
+    "relatedMoves": [
+      "scissor-sweep",
+      "hip-bump-sweep",
+      "kimura",
+      "closed-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-shrimp-length-of-mat",
+    "name": "Shrimp the length of the mat",
+    "drillType": "solo-movement",
+    "focusArea": "Hip movement",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "The single most-drilled movement in jiu-jitsu. Shrimping down the mat builds the hip mechanics that every bottom escape depends on.",
+    "steps": [
+      "Start at one end of the mat lying on your back, knees bent, feet flat.",
+      "Turn onto one shoulder and frame your hands as if against an opponent's hip and neck.",
+      "Push off the mat with your bottom foot and drive your hips away from where an opponent would be.",
+      "Reset flat, switch to the other side, and repeat down the length of the mat.",
+      "Move deliberately rather than fast — the goal is the hip displacement, not the rep count."
+    ],
+    "relatedMoves": [
+      "shrimp-escape",
+      "elbow-knee-escape",
+      "side-control-escape"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-side-control-positional",
+    "name": "Side control — escape or hold",
+    "drillType": "positional-sparring",
+    "focusArea": "Pin escapes",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "Live rounds starting in side control. Bottom wins by recovering guard or reaching turtle; top wins by holding for the full round.",
+    "steps": [
+      "Top player establishes side control with a crossface and far-side underhook.",
+      "Start live. Bottom player works to recover guard or turn out to turtle.",
+      "If the bottom player escapes, reset to the same starting position.",
+      "Run 3-minute rounds, then swap top and bottom.",
+      "Top player: no submissions for the first few rounds, so the focus stays on the pin."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "side-control-escape",
+      "shrimp-escape",
+      "crossface",
+      "turtle"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-single-to-double",
+    "name": "Single leg to double leg",
+    "drillType": "chain",
+    "focusArea": "Takedown chaining",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Takedowns rarely land on the first attempt. Chaining between the two most common leg attacks trains you to keep attacking rather than resetting.",
+    "steps": [
+      "Start in a standing hand fight and shoot the single leg.",
+      "Partner defends by whizzering or pulling their leg back.",
+      "Switch immediately to the double leg by driving to their other side.",
+      "If the double is defended with a sprawl, come up to the front headlock.",
+      "Reset to standing and repeat."
+    ],
+    "relatedMoves": [
+      "single-leg",
+      "double-leg",
+      "sprawl",
+      "front-headlock",
+      "single-leg-defense"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-snapdown-to-back",
+    "name": "Snap down to the back",
+    "drillType": "chain",
+    "focusArea": "Front headlock attacks",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "no-gi",
+    "durationMinutes": 8,
+    "description": "Links the snap down, the front headlock, and the go-behind into one sequence. This is the most common no-gi route from a hand fight to back control.",
+    "steps": [
+      "Start in a standing hand fight at collar-tie range.",
+      "Snap your partner down sharply and step back as you pull.",
+      "Secure the front headlock with a chin strap and control of the near arm.",
+      "Circle to the side of the controlled arm and take the back as they try to stand.",
+      "Reset to standing and repeat. Partner gives realistic but non-resisting reactions."
+    ],
+    "relatedMoves": [
+      "snap-down",
+      "front-headlock",
+      "back-control",
+      "turtle",
+      "guillotine-choke"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-guard-retention-solo",
+    "name": "Solo leg pummel and reguard",
+    "drillType": "solo-movement",
+    "focusArea": "Guard retention",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "Trains the leg repositioning that keeps a guard alive, without needing a partner. Imagining a specific passer makes it far more useful than moving at random.",
+    "steps": [
+      "Lie on your back with your hips off the mat and your legs in the air.",
+      "Circle one leg over and around an imaginary passing opponent, then the other.",
+      "Turn onto each hip as you switch, rather than staying flat.",
+      "Add frames with the arms as if fighting a real passing grip.",
+      "Keep moving continuously — guard retention is never static."
+    ],
+    "relatedMoves": [
+      "guard-retention",
+      "open-guard",
+      "granby-roll",
+      "de-la-riva-guard"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-sprawl-sprint",
+    "name": "Sprawl and recover",
+    "drillType": "warm-up",
+    "focusArea": "Takedown defence",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "A conditioning warm-up that also trains the sprawl reflex. Both halves matter — the sprawl itself and the speed of getting back to a fighting stance.",
+    "steps": [
+      "Start in your standing stance, moving lightly on your feet.",
+      "On your own count or a partner's call, sprawl: kick the legs back and wide, hips down.",
+      "Drive your chest down toward the mat as if onto an opponent's shoulders.",
+      "Recover immediately back to your stance, hands up.",
+      "Repeat continuously, keeping the recovery as sharp as the sprawl."
+    ],
+    "relatedMoves": [
+      "sprawl",
+      "double-leg",
+      "single-leg-defense",
+      "snap-down"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-takedown-flow",
+    "name": "Standing flow",
+    "drillType": "flow",
+    "focusArea": "Standing transitions",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Light standing exchanges where both people enter takedowns and neither finishes hard. Builds comfort in the standing phase without the wear of live wrestling.",
+    "steps": [
+      "Start in a light hand fight with your partner.",
+      "Enter a takedown at about 50% and let your partner defend and counter.",
+      "They then enter their own takedown, and you defend and counter in turn.",
+      "Nobody finishes a takedown — you break contact and reset instead.",
+      "Keep moving continuously for the round."
+    ],
+    "relatedMoves": [
+      "double-leg",
+      "single-leg",
+      "sprawl",
+      "clinch-pummeling",
+      "snap-down"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-sweep-pass-flow",
+    "name": "Sweep and pass flow",
+    "drillType": "flow",
+    "focusArea": "Top and bottom transitions",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "A continuous loop: bottom sweeps, top ends up on the bottom, sweeps back. Nobody resists, and the loop never stops.",
+    "steps": [
+      "Bottom player sweeps the top player with a sweep of their choice.",
+      "The swept player immediately establishes guard from the bottom.",
+      "They then sweep in turn, and the cycle repeats.",
+      "Keep the pace conversational — this is about smooth transitions, not winning exchanges.",
+      "Vary the sweeps each cycle rather than repeating one."
+    ],
+    "relatedMoves": [
+      "butterfly-sweep",
+      "scissor-sweep",
+      "tripod-sweep",
+      "open-guard",
+      "guard-passing"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-standing-positional",
+    "name": "Takedown rounds",
+    "drillType": "positional-sparring",
+    "focusArea": "Takedowns",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "Live standing exchanges that stop as soon as someone lands a takedown. Keeps the volume high and the impact low compared to full rolling from the feet.",
+    "steps": [
+      "Both players start standing at hand-fighting range.",
+      "Start live. The round ends when either player scores a takedown and establishes top position.",
+      "Reset to standing immediately and go again.",
+      "Run 4-minute rounds. Use a crash pad if one is available.",
+      "Agree beforehand whether guard pulling is allowed."
+    ],
+    "relatedMoves": [
+      "double-leg",
+      "single-leg",
+      "sprawl",
+      "clinch-pummeling",
+      "osoto-gari",
+      "guard-pull"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-technical-stand-up-laps",
+    "name": "Technical stand-up laps",
+    "drillType": "solo-movement",
+    "focusArea": "Standing safely",
+    "category": "escapes",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "Getting off the ground without exposing yourself is a genuinely useful skill and an easy one to drill alone.",
+    "steps": [
+      "Sit on the mat with one leg bent and one hand posted behind you.",
+      "Post on the hand and opposite foot, lift your hips, and swing the free leg through to stand.",
+      "Keep your free hand up and your eyes forward the whole time, as if facing an opponent.",
+      "Sit back down the same way you came up, under control.",
+      "Alternate sides for the full duration."
+    ],
+    "relatedMoves": [
+      "technical-stand-up",
+      "open-guard",
+      "guard-retention"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-torreando-reps",
+    "name": "Toreando pass reps",
+    "drillType": "rep",
+    "focusArea": "Guard passing",
+    "category": "passing",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "A footwork drill as much as a passing drill. The hands steer, but the feet do the actual passing.",
+    "steps": [
+      "Partner lies in open guard with their legs up, offering light resistance.",
+      "Grip both legs at the knees or pants and push them down and to one side.",
+      "Move your feet quickly around to the open side, keeping your hips clear of their hooks.",
+      "Land chest-to-chest in side control or knee-on-belly.",
+      "Reset and repeat, alternating sides, 20 reps total."
+    ],
+    "relatedMoves": [
+      "torreando-pass",
+      "open-guard",
+      "side-control",
+      "knee-on-belly",
+      "leg-drag-pass"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-triangle-entry-reps",
+    "name": "Triangle entry reps",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Repetition on getting the legs into the triangle and finding the angle. Stop before the squeeze so you can do high volume without cooking your partner's neck.",
+    "steps": [
+      "Partner kneels in your guard with one arm in and one arm out.",
+      "Break posture, shoot the leg over the shoulder, and lock the figure-four.",
+      "Create your angle by turning your hips perpendicular and pull the head down.",
+      "Stop at the point where the choke would tighten — do not finish.",
+      "Reset and repeat, 15 reps each side."
+    ],
+    "relatedMoves": [
+      "triangle-choke",
+      "closed-guard",
+      "armbar-from-guard",
+      "omoplata"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-tripod-to-sickle",
+    "name": "Tripod to sickle sweep",
+    "drillType": "chain",
+    "focusArea": "Sweep chaining",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Two open guard sweeps off identical grips that go in opposite directions. Drilled together, they cover both of the partner's escape routes.",
+    "steps": [
+      "Establish open guard against a standing partner with a foot on the hip and a heel grip.",
+      "Attack the tripod sweep, taking them backward.",
+      "Partner steps their trapped leg back to recover base.",
+      "Immediately switch to the sickle sweep in the other direction.",
+      "Reset and repeat, alternating which sweep you lead with."
+    ],
+    "relatedMoves": [
+      "tripod-sweep",
+      "sickle-sweep",
+      "open-guard",
+      "overhead-sweep"
+    ],
+    "type": "drill"
+  },
+  {
+    "id": "drill-turtle-positional",
+    "name": "Turtle — take the back or escape",
+    "drillType": "positional-sparring",
+    "focusArea": "Turtle and back takes",
+    "category": "back",
+    "position": "turtle",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Turtle is where a lot of matches are decided and where most people have the least structured practice. This round fixes that.",
+    "steps": [
+      "Bottom player starts in turtle with elbows tight to knees. Top player starts with chest on their back.",
+      "Start live. Top wins by taking the back with both hooks or securing a front headlock choke.",
+      "Bottom wins by recovering guard, standing up, or reversing to the top.",
+      "Reset on either outcome; run 3-minute rounds.",
+      "Swap roles each round."
+    ],
+    "relatedMoves": [
+      "turtle",
+      "back-control",
+      "granby-roll",
+      "sit-out",
+      "front-headlock"
+    ],
+    "type": "drill"
+  }
+]
