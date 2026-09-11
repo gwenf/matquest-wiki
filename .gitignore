@@ -20,3 +20,6 @@ android/.idea/
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Generated native assets are reproducible via @capacitor/assets
+assets/
