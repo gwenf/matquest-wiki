@@ -4,6 +4,9 @@ import { IonicVue } from '@ionic/vue'
 
 import App from './App.vue'
 import router from './router'
+import { useFavoritesStore } from './stores/favorites'
+import { useRoutinesStore } from './stores/routines'
+import { useSettingsStore } from './stores/settings'
 
 import '@ionic/vue/css/core.css'
 import '@ionic/vue/css/normalize.css'
@@ -15,6 +18,21 @@ import '@ionic/vue/css/flex-utils.css'
 import '@ionic/vue/css/palettes/dark.class.css'
 import './theme/variables.css'
 
-const app = createApp(App).use(IonicVue).use(createPinia()).use(router)
+const pinia = createPinia()
+const app = createApp(App).use(IonicVue).use(pinia).use(router)
 
-router.isReady().then(() => app.mount('#app'))
+/**
+ * Hydrate persisted state before the first paint. Mounting first would flash
+ * the wrong theme and briefly render every favorite as unfavorited.
+ */
+async function bootstrap(): Promise<void> {
+  await Promise.all([
+    useSettingsStore(pinia).hydrate(),
+    useFavoritesStore(pinia).hydrate(),
+    useRoutinesStore(pinia).hydrate(),
+  ])
+  await router.isReady()
+  app.mount('#app')
+}
+
+void bootstrap()

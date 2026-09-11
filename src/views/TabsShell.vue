@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { IonPage, IonRouterOutlet, IonTabBar, IonTabButton, IonTabs } from '@ionic/vue'
+import { IonIcon, IonLabel, IonPage, IonRouterOutlet, IonTabBar, IonTabButton, IonTabs } from '@ionic/vue'
+import { bookOutline, heartOutline, informationCircleOutline, listOutline } from 'ionicons/icons'
 </script>
 
 <template>
@@ -7,7 +8,22 @@ import { IonPage, IonRouterOutlet, IonTabBar, IonTabButton, IonTabs } from '@ion
     <IonTabs>
       <IonRouterOutlet />
       <IonTabBar slot="bottom">
-        <IonTabButton tab="search" href="/tabs/search">Search</IonTabButton>
+        <IonTabButton tab="search" href="/tabs/search">
+          <IonIcon aria-hidden="true" :icon="bookOutline" />
+          <IonLabel>Search</IonLabel>
+        </IonTabButton>
+        <IonTabButton tab="routines" href="/tabs/routines">
+          <IonIcon aria-hidden="true" :icon="listOutline" />
+          <IonLabel>Routines</IonLabel>
+        </IonTabButton>
+        <IonTabButton tab="favorites" href="/tabs/favorites">
+          <IonIcon aria-hidden="true" :icon="heartOutline" />
+          <IonLabel>Favorites</IonLabel>
+        </IonTabButton>
+        <IonTabButton tab="about" href="/tabs/about">
+          <IonIcon aria-hidden="true" :icon="informationCircleOutline" />
+          <IonLabel>About</IonLabel>
+        </IonTabButton>
       </IonTabBar>
     </IonTabs>
   </IonPage>

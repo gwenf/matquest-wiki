@@ -45,38 +45,38 @@ Ordered checklist to a shippable v1. Work top to bottom. After each task:
 
 ## Phase 2 — Navigation shell
 
-- [ ] 2.1 Router with 4 tabs + nested detail routes
-- [ ] 2.2 `TabsShell.vue` with bottom tab bar and icons
-- [ ] 2.3 App bootstrap: hydrate stores before mount
+- [x] 2.1 Router with 4 tabs + nested detail routes
+- [x] 2.2 `TabsShell.vue` with bottom tab bar and icons
+- [x] 2.3 App bootstrap: hydrate stores before mount
 
 ## Phase 3 — Search tab
 
-- [ ] 3.1 `SearchView.vue` — searchbar + results list
-- [ ] 3.2 `ContentCard.vue` — one row, works for move and drill
-- [ ] 3.3 `FilterSheet.vue` — modal with all filter groups
-- [ ] 3.4 Active-filter chips + clear-all
-- [ ] 3.5 Empty states (no results, no query)
+- [x] 3.1 `SearchView.vue` — searchbar + results list
+- [x] 3.2 `ContentCard.vue` — one row, works for move and drill
+- [x] 3.3 `FilterSheet.vue` — modal with all filter groups
+- [x] 3.4 Active-filter chips + clear-all
+- [x] 3.5 Empty states (no results, no query)
 
 ## Phase 4 — Detail pages
 
-- [ ] 4.1 `MoveDetailView.vue` — description, key details, mistakes, related
-- [ ] 4.2 `DrillDetailView.vue` — steps, meta, related moves, add-to-routine
-- [ ] 4.3 Favorite toggle in detail headers
-- [ ] 4.4 Related-move navigation between detail pages
+- [x] 4.1 `MoveDetailView.vue` — description, key details, mistakes, related
+- [x] 4.2 `DrillDetailView.vue` — steps, meta, related moves, add-to-routine
+- [x] 4.3 Favorite toggle in detail headers
+- [x] 4.4 Related-move navigation between detail pages
 
 ## Phase 5 — Routines
 
-- [ ] 5.1 `RoutinesView.vue` — list, create, delete
-- [ ] 5.2 `RoutineDetailView.vue` — ordered drills, rename, delete
-- [ ] 5.3 Drag-to-reorder via `ion-reorder-group`
-- [ ] 5.4 `AddDrillsModal.vue` — pick drills to append
-- [ ] 5.5 Routine summary (total duration, drill count)
+- [x] 5.1 `RoutinesView.vue` — list, create, delete
+- [x] 5.2 `RoutineDetailView.vue` — ordered drills, rename, delete
+- [x] 5.3 Drag-to-reorder via `ion-reorder-group`
+- [x] 5.4 `AddDrillsModal.vue` — pick drills to append
+- [x] 5.5 Routine summary (total duration, drill count)
 
 ## Phase 6 — Favorites + About
 
-- [ ] 6.1 `FavoritesView.vue` — segmented moves/drills, empty state
-- [ ] 6.2 `AboutView.vue` — theme override, content credits, disclaimer
-- [ ] 6.3 Buy-me-a-coffee link via `@capacitor/browser`
+- [x] 6.1 `FavoritesView.vue` — segmented moves/drills, empty state
+- [x] 6.2 `AboutView.vue` — theme override, content credits, disclaimer
+- [x] 6.3 Buy-me-a-coffee link via `@capacitor/browser`
 
 ## Phase 7 — Ship
 
