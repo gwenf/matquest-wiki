@@ -184,6 +184,7 @@ html.md {
   --ion-tab-bar-border-color: #CDD3D9;
   --ion-overlay-background-color: #FFFFFF;
   --ion-placeholder-color: #565D65;
+  --ion-backdrop-color: #101214;
 
   /* Step ramp — dividers, disabled states, ripples */
   --ion-color-step-50: #E7E8EA;
@@ -269,6 +270,7 @@ html.md {
   --app-track: #E8EAED;
   --app-track-active: #FFFFFF;
   --app-tab-focus: #F2F3F5;
+  --app-knob: #FFFFFF;
 }
 
 /* ----------------------------------------------------------------- dark ---
@@ -358,6 +360,7 @@ html.ion-palette-dark.md {
   --ion-tab-bar-border-color: #2A2E33;
   --ion-overlay-background-color: #202327;
   --ion-placeholder-color: #9BA3AB;
+  --ion-backdrop-color: #0A0B0D;
 
   /* Step ramp — dividers, disabled states, ripples */
   --ion-color-step-50: #191A1C;
@@ -443,6 +446,7 @@ html.ion-palette-dark.md {
   --app-track: #202327;
   --app-track-active: #3A3F45;
   --app-tab-focus: #202327;
+  --app-knob: #F0F2F4;
 }
 
 /* --------------------------------------------------------------- global --- */
@@ -515,12 +519,20 @@ ion-item {
   --detail-icon-opacity: 0.28;
 }
 
-ion-modal {
+/* Ionic re-scopes the modal's grounds in dark mode with a two-class selector
+   (.ion-palette-dark.ios ion-modal). A plain ion-modal rule loses that cascade,
+   and the sheet then paints step-100 over step-150: a lighter "page" than its
+   own "cards", the hierarchy inverted. These selectors are written to outrank
+   it rather than to read nicely. */
+ion-modal,
+html.ion-palette-dark.ios ion-modal,
+html.ion-palette-dark.md ion-modal {
   --border-radius: var(--app-radius-lg);
   --box-shadow: var(--app-shadow-overlay);
   --background: var(--app-bg);
   --ion-background-color: var(--app-bg);
   --ion-toolbar-background: var(--app-surface);
+  --ion-toolbar-border-color: var(--app-border);
   --ion-item-background: var(--app-surface);
 }
 
@@ -565,6 +577,8 @@ ion-tab-bar {
 ion-toggle {
   --track-background: var(--app-track);
   --track-background-checked: var(--ion-color-primary);
+  --handle-background: var(--app-knob);
+  --handle-background-checked: var(--app-knob);
 }
 
 /* Ionic's stock focus ring is a soft blur; this direction wants an edge. */

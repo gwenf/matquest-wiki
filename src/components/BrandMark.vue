@@ -20,6 +20,7 @@ withDefaults(defineProps<{ size?: number; muted?: boolean }>(), {
     :width="size"
     :height="size"
     viewBox="0 0 64 64"
+    fill="none"
     role="img"
     aria-label="Mat Notes"
   >

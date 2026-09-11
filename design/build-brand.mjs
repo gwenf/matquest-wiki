@@ -180,6 +180,36 @@ ${d.light.ramp
   The tightest shipped pairing is ${r2(d.light.primary, d.light.bg)}:1
   (\`primary\` on the light page). Nothing is allowed below 4.5.
 
+### Proving the palette actually reaches the screen
+
+Contrast maths says the palette is *correct*. It says nothing about whether the
+palette is what the browser *paints*. Those are different claims, and the second
+one is the one that breaks.
+
+Ionic scopes its dark palette with two-class selectors
+(\`.ion-palette-dark.ios\`, \`.ion-palette-dark.md\`, and separately
+\`.ion-palette-dark.ios ion-modal\`). Any override written with lower
+specificity loses silently: the build passes, the types check, the tests pass,
+and the app paints Ionic's stock greys — including **pure-black list rows** —
+while looking approximately right in a thumbnail.
+
+\`npm run design:audit\` renders all ${20} screens in both modes and checks three
+layers, because each catches what the one above it cannot:
+
+| Layer | What it reads | What only it can catch |
+| --- | --- | --- |
+| **A** | \`getComputedStyle(<html>)\` custom properties, plus the painted background of the page, list row, toolbar and tab bar | A lost cascade at the variable level — the failure above |
+| **B** | Every computed background / text / border colour on screen, walking **into every shadow root** | A component internal that hardcodes a colour instead of reading a variable; layer A cannot see it, because the variable is set correctly and simply never consulted |
+| **C** | A histogram of the rendered bitmap; anything covering >0.3% must be a theme colour or a blend of two | Compositing, translucency, and anything painted outside the element tree |
+
+The Ionic stock colours that layer B treats as leak markers are **parsed out of
+Ionic's own stylesheets**, not typed into a list, so they cannot go stale on an
+Ionic upgrade.
+
+The check is verified against a negative control: reverting the dark block to a
+single-class selector reproduces \`--ion-item-background: #000000\`, black list
+rows, and 326 failures. A check that has never failed proves nothing.
+
 ---
 
 ## 3. Type
@@ -343,6 +373,7 @@ mat, not by general practice.
 | Command | Produces |
 | --- | --- |
 | \`npm run design:check\` | Contrast audit. Fails on any pairing below its floor. |
+| \`npm run design:audit\` | Renders every screen in both modes and proves the palette is what actually paints. Fails on a lost cascade or a stock-colour leak. |
 | \`npm run design:theme\` | \`src/theme/variables.css\`, \`src/theme/fonts/\`, the \`index.html\` boot block. |
 | \`npm run design:directions\` | \`design/directions.html\` — all three directions, side by side. |
 | \`npm run design:assets\` | App icon, adaptive pair, splashes, favicon, logos, store icons, feature graphic. Verifies the alpha/dimension constraints that get builds rejected. |

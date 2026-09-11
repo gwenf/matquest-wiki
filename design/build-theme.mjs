@@ -86,6 +86,10 @@ function block(m, isDark) {
   lines.push(`  --ion-tab-bar-border-color: ${m.border};`)
   lines.push(`  --ion-overlay-background-color: ${m.elevated};`)
   lines.push(`  --ion-placeholder-color: ${m.textDim};`)
+  // Ionic's scrim defaults to a bare #000. It is the largest single painted
+  // area behind a sheet, so it gets a palette colour like everything else:
+  // whichever end of this mode's ramp is the darkest thing in it.
+  lines.push(`  --ion-backdrop-color: ${isDark ? m.ramp[0] : m.ramp[9]};`)
   lines.push('')
 
   lines.push('  /* Step ramp — dividers, disabled states, ripples */')
@@ -112,6 +116,10 @@ function block(m, isDark) {
   lines.push(`  --app-track: ${isDark ? m.ramp[3] : m.ramp[3]};`)
   lines.push(`  --app-track-active: ${isDark ? m.ramp[5] : m.ramp[0]};`)
   lines.push(`  --app-tab-focus: ${isDark ? m.ramp[3] : m.ramp[2]};`)
+  // The toggle knob and the modal scrim are the two elements that want the
+  // extreme of the ramp rather than a surface: the knob is the lightest thing
+  // in either mode, the scrim the darkest.
+  lines.push(`  --app-knob: ${isDark ? m.ramp[9] : m.ramp[0]};`)
 
   return lines.join('\n')
 }
@@ -264,12 +272,20 @@ ion-item {
   --detail-icon-opacity: 0.28;
 }
 
-ion-modal {
+/* Ionic re-scopes the modal's grounds in dark mode with a two-class selector
+   (.ion-palette-dark.ios ion-modal). A plain ion-modal rule loses that cascade,
+   and the sheet then paints step-100 over step-150: a lighter "page" than its
+   own "cards", the hierarchy inverted. These selectors are written to outrank
+   it rather than to read nicely. */
+ion-modal,
+html.ion-palette-dark.ios ion-modal,
+html.ion-palette-dark.md ion-modal {
   --border-radius: var(--app-radius-lg);
   --box-shadow: var(--app-shadow-overlay);
   --background: var(--app-bg);
   --ion-background-color: var(--app-bg);
   --ion-toolbar-background: var(--app-surface);
+  --ion-toolbar-border-color: var(--app-border);
   --ion-item-background: var(--app-surface);
 }
 
@@ -314,6 +330,8 @@ ion-tab-bar {
 ion-toggle {
   --track-background: var(--app-track);
   --track-background-checked: var(--ion-color-primary);
+  --handle-background: var(--app-knob);
+  --handle-background-checked: var(--app-knob);
 }
 
 /* Ionic's stock focus ring is a soft blur; this direction wants an edge. */

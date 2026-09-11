@@ -22,9 +22,10 @@
     "store:screens": "npm run build:web && node design/shoot.mjs store",
     "design:assets": "node design/build-assets.mjs",
     "design:icons": "npx capacitor-assets generate --iconBackgroundColor \"#1C1F23\" --iconBackgroundColorDark \"#1C1F23\" --splashBackgroundColor \"#F2F3F5\" --splashBackgroundColorDark \"#0E0F11\"",
-    "design:all": "npm run design:check && npm run design:theme && npm run design:directions && npm run design:assets && npm run design:brand && npm run store:listing",
+    "design:all": "npm run design:check && npm run design:theme && npm run design:directions && npm run design:assets && npm run design:brand && npm run store:listing && npm run design:audit",
     "store:listing": "node design/build-listing.mjs",
-    "design:brand": "node design/build-brand.mjs"
+    "design:brand": "node design/build-brand.mjs",
+    "design:audit": "npm run build:web && node design/audit-palette.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",

@@ -38,6 +38,8 @@ Design system (see `design/BRAND.md`):
 
 ```bash
 npm run design:check      # WCAG audit over every palette pairing. Fails on a miss.
+npm run design:audit      # renders every screen in both modes and proves the
+                          # palette is what actually paints. See below.
 npm run design:theme      # regenerate src/theme/variables.css + fonts + boot block
 npm run design:assets     # icons, splashes, logos, store art (verifies alpha/dims)
 npm run design:icons      # @capacitor/assets -> ios/ and android/
@@ -116,9 +118,18 @@ class-based dark palette). The settings store owns the choice:
 component — use `useTheme()`.
 
 Dark rules are emitted under `html.ion-palette-dark, html.ion-palette-dark.ios,
-html.ion-palette-dark.md` on purpose: Ionic's own dark palette uses two-class
-selectors, so a single-class override silently loses and you get stock Ionic
-greys (including pure-black list rows) instead of the palette.
+html.ion-palette-dark.md` on purpose, and the modal rule under
+`html.ion-palette-dark.ios ion-modal, html.ion-palette-dark.md ion-modal`:
+Ionic's own dark palette uses two-class selectors, so a single-class override
+silently loses and you get stock Ionic greys (including pure-black list rows)
+instead of the palette.
+
+**A passing build proves nothing about which stylesheet won.** `npm run build`,
+`npm run typecheck` and `npm test` all pass with the palette entirely
+overridden. After any change to `variables.css`, the generator, or an Ionic
+version bump, run `npm run design:audit` — it renders all 20 screens in both
+modes and checks resolved custom properties, every computed colour across the
+DOM *and shadow roots*, and a histogram of the actual bitmap.
 
 **No hardcoded colours in components — tokens only.** Use `--ion-color-*` or the
 `--app-*` aliases. The only literal hex outside `variables.css` is the boot
