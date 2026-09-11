@@ -81,8 +81,8 @@ Ordered checklist to a shippable v1. Work top to bottom. After each task:
 ## Phase 7 — Ship
 
 - [x] 7.1 App icons + splash placeholders, app name/ids set
-- [ ] 7.2 Full test pass, `npm run build` clean
+- [x] 7.2 Full test pass, `npm run build` clean
 - [x] 7.3 Android: real Gradle build produces app-debug.apk. iOS: project generated,
        `pod install` blocked by Xcode absence (see SUMMARY)
 - [x] 7.4 Audit: every component under 200 lines, no `any`
-- [ ] 7.5 Write `SUMMARY.md`
+- [x] 7.5 Write `SUMMARY.md`
