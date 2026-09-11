@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sample-shrimp-length-of-mat",
+    "name": "Shrimp the length of the mat",
+    "drillType": "solo-movement",
+    "focusArea": "Hip movement",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 4,
+    "description": "The single most-drilled movement in jiu-jitsu. Shrimping down the mat builds the hip mechanics that every bottom escape depends on.",
+    "steps": [
+      "Start at one end of the mat lying on your back, knees bent, feet flat.",
+      "Turn onto one shoulder, frame your hands as if against an opponent's hip and neck.",
+      "Push off the mat with your bottom foot and drive your hips away from where an opponent would be.",
+      "Reset flat, switch to the other side, and repeat down the length of the mat.",
+      "Move deliberately rather than fast — the goal is the hip displacement, not the reps."
+    ],
+    "relatedMoves": ["shrimp-escape", "elbow-knee-escape", "side-control-escape"]
+  },
+  {
+    "id": "sample-armbar-reps-from-guard",
+    "name": "Armbar from guard — 20 reps a side",
+    "drillType": "rep",
+    "focusArea": "Submission entry",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "Straight repetition on the armbar entry from closed guard, with a compliant partner, to make the angle and the leg swing automatic.",
+    "steps": [
+      "Partner kneels in your closed guard with normal posture, offering light resistance only.",
+      "Break their posture, establish your grip on the target arm, and create your angle.",
+      "Swing the leg over the head and finish to the point of extension — no pressure at the end.",
+      "Reset your partner to the starting posture and repeat.",
+      "Do 20 reps on one side, then 20 on the other."
+    ],
+    "relatedMoves": ["armbar-from-guard", "armbar", "closed-guard", "pendulum-sweep"]
+  },
+  {
+    "id": "sample-guard-retention-flow",
+    "name": "Guard retention flow",
+    "drillType": "flow",
+    "focusArea": "Guard retention",
+    "category": "guard",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "Your partner passes at about half speed and never commits to the pin. You keep recovering. No winner — the point is continuous movement.",
+    "steps": [
+      "Partner starts standing in your open guard and begins passing at roughly 50% speed.",
+      "Recover your guard continuously using frames, hip movement, and leg repositioning.",
+      "If your partner passes, they immediately release and reset to standing.",
+      "Neither person is trying to win. Keep the movement unbroken for the full round.",
+      "Swap roles and repeat."
+    ],
+    "relatedMoves": ["guard-retention", "open-guard", "shrimp-escape", "granby-roll", "torreando-pass"]
+  },
+  {
+    "id": "sample-armbar-triangle-omoplata-chain",
+    "name": "Armbar to triangle to omoplata",
+    "drillType": "chain",
+    "focusArea": "Attack chaining",
+    "category": "submissions",
+    "position": "closed-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 8,
+    "description": "The classic closed guard attack triangle. Each defence your partner gives you opens the next attack, which is how these three are meant to be used.",
+    "steps": [
+      "From closed guard, break posture and attack the armbar.",
+      "Partner defends by pulling the arm out and stacking — transition to the triangle.",
+      "Partner defends the triangle by posturing and pulling the trapped arm free — transition to the omoplata.",
+      "Reset to closed guard and repeat the full chain.",
+      "Partner should defend at a consistent, moderate level so the chain keeps flowing."
+    ],
+    "relatedMoves": ["armbar-from-guard", "triangle-choke", "omoplata", "closed-guard"]
+  },
+  {
+    "id": "sample-side-control-positional",
+    "name": "Side control — escape or hold",
+    "drillType": "positional-sparring",
+    "focusArea": "Pin escapes",
+    "category": "escapes",
+    "position": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 10,
+    "description": "Live rounds starting in side control. Bottom player wins by recovering guard or getting to turtle; top player wins by holding for the full round.",
+    "steps": [
+      "Top player establishes side control with a crossface and far-side underhook.",
+      "Start live. Bottom player works to recover guard or turn out to turtle.",
+      "If the bottom player escapes, reset to the same starting position.",
+      "Run 3-minute rounds, then swap top and bottom.",
+      "Top player: no submissions for the first few rounds, so the focus stays on the pin."
+    ],
+    "relatedMoves": ["side-control", "side-control-escape", "shrimp-escape", "crossface", "turtle"]
+  },
+  {
+    "id": "sample-warmup-breakfall-circuit",
+    "name": "Breakfall and roll circuit",
+    "drillType": "warm-up",
+    "focusArea": "Falling safely",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "durationMinutes": 6,
+    "description": "A warm-up that doubles as injury prevention. Knowing how to land is what makes takedown training sustainable.",
+    "steps": [
+      "Start with back breakfalls from seated, slapping the mat with both arms at 45 degrees.",
+      "Progress to back breakfalls from squatting, then from standing.",
+      "Add forward rolls over the shoulder — never over the head — down the mat and back.",
+      "Finish with side breakfalls on both sides.",
+      "Keep the chin tucked throughout. Quality over speed."
+    ],
+    "relatedMoves": ["granby-roll", "technical-stand-up", "osoto-gari"]
+  },
+  {
+    "id": "sample-guard-passing-positional",
+    "name": "Pass or sweep",
+    "drillType": "positional-sparring",
+    "focusArea": "Guard passing",
+    "category": "passing",
+    "position": "open-guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "durationMinutes": 12,
+    "description": "The most useful positional round in jiu-jitsu. Top player passes, bottom player sweeps or submits. Resets constantly, so both people get many repetitions of the same decision.",
+    "steps": [
+      "Bottom player sits in open guard, top player kneels or stands at passing range.",
+      "Start live. Top wins by establishing side control or mount for three seconds.",
+      "Bottom wins by sweeping to a top position or securing a submission.",
+      "Reset immediately on either outcome — do not continue past the win condition.",
+      "Run 4-minute rounds and swap."
+    ],
+    "relatedMoves": ["guard-passing", "open-guard", "torreando-pass", "knee-slice-pass", "tripod-sweep"]
+  },
+  {
+    "id": "sample-snapdown-to-back-chain",
+    "name": "Snap down to the back",
+    "drillType": "chain",
+    "focusArea": "Front headlock attacks",
+    "category": "takedowns",
+    "position": "standing",
+    "difficulty": "intermediate",
+    "giNoGi": "no-gi",
+    "durationMinutes": 8,
+    "description": "Links the snap down, the front headlock, and the go-behind into one continuous sequence. This is the most common no-gi route from a hand fight to back control.",
+    "steps": [
+      "Start in a standing hand fight at collar-tie range.",
+      "Snap your partner down sharply and step back as you pull.",
+      "Secure the front headlock with a chin strap and control of the near arm.",
+      "Circle to the side of the controlled arm and take the back as they try to stand.",
+      "Reset to standing and repeat. Partner gives realistic but non-resisting reactions."
+    ],
+    "relatedMoves": ["snap-down", "front-headlock", "back-control", "turtle", "guillotine-choke"]
+  }
+]

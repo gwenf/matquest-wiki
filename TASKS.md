@@ -18,7 +18,7 @@ Ordered checklist to a shippable v1. Work top to bottom. After each task:
 - [x] 0.9 Author moves: submissions — chokes (`data/moves/submissions-chokes.json`)
 - [x] 0.10 Author moves: submissions — legs (`data/moves/submissions-legs.json`)
 - [x] 0.11 Verify ≥120 moves, all 8 categories covered, all cross-refs resolve
-- [ ] 0.12 **Write 8 sample drills to `data/drills-sample.json`** 👈 **REVIEW ME**
+- [x] 0.12 **Write 8 sample drills to `data/drills-sample.json`** 👈 **REVIEW ME**
 - [ ] 0.13 Author drills: warm-ups + solo movement
 - [ ] 0.14 Author drills: rep drills
 - [ ] 0.15 Author drills: chain drills
