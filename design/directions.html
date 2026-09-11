@@ -1,0 +1,1707 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mat Notes — three directions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:'IBM Plex Sans';font-weight:400;font-style:normal;font-display:block;src:url('fonts/ibm-plex-sans-400.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:600;font-style:normal;font-display:block;src:url('fonts/ibm-plex-sans-600.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:700;font-style:normal;font-display:block;src:url('fonts/ibm-plex-sans-700.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:400;font-style:normal;font-display:block;src:url('fonts/ibm-plex-mono-400.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:600;font-style:normal;font-display:block;src:url('fonts/ibm-plex-mono-600.woff2') format('woff2')}
+@font-face{font-family:'Source Serif 4';font-weight:600;font-style:normal;font-display:block;src:url('fonts/source-serif-4-600.woff2') format('woff2')}
+@font-face{font-family:'Source Serif 4';font-weight:700;font-style:normal;font-display:block;src:url('fonts/source-serif-4-700.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;font-display:block;src:url('fonts/source-sans-3-400.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;font-display:block;src:url('fonts/source-sans-3-600.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-style:normal;font-display:block;src:url('fonts/inter-400.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-style:normal;font-display:block;src:url('fonts/inter-500.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-style:normal;font-display:block;src:url('fonts/inter-600.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;font-style:normal;font-display:block;src:url('fonts/inter-700.woff2') format('woff2')}
+
+:root{
+  --page:#0E0F11; --panel:#17191C; --line:#2A2E33; --ink:#F0F2F4; --dim:#9BA3AB;
+  --ui:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--ui);
+     -webkit-font-smoothing:antialiased;font-size:14px;line-height:1.5}
+code{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.85em}
+
+.wrap{max-width:1640px;margin:0 auto;padding:0 28px 96px}
+
+header.top{padding:64px 0 40px;border-bottom:1px solid var(--line);margin-bottom:8px}
+header.top h1{font-size:40px;font-weight:700;letter-spacing:-.035em;margin:0 0 12px}
+header.top p{max-width:72ch;color:var(--dim);margin:0 0 8px;font-size:15px}
+header.top .meta{margin-top:22px;display:flex;gap:26px;flex-wrap:wrap;font-size:12px;color:var(--dim)}
+header.top .meta b{color:var(--ink);font-weight:600}
+
+.band{padding:44px 0;border-bottom:1px solid var(--line)}
+.band-head{margin-bottom:22px}
+.band-head h2{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+              color:var(--dim);margin:0 0 6px}
+.band-head p{margin:0;color:var(--dim);font-size:13px;max-width:80ch}
+.band-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.cell{min-width:0}
+.cell-tag{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+          color:var(--dim);margin-bottom:10px}
+
+/* premise */
+.premise{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px}
+.premise h3{margin:0 0 2px;font-size:24px;font-weight:700;letter-spacing:-.02em}
+.premise .tag{color:var(--dim);font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin-bottom:12px}
+.premise p{margin:0;color:var(--dim);font-size:13.5px;line-height:1.65}
+
+/* identity */
+.ident-strip{display:flex;align-items:flex-end;gap:18px;padding:16px 18px;min-height:104px}
+.ident-strip:first-child{border-radius:6px 6px 0 0}
+.mk{display:inline-flex;align-items:flex-end}
+.ident-icons{display:flex;gap:12px;margin-top:14px}
+.ident-icons figure{margin:0;text-align:center}
+.appicon{width:84px;height:84px;border-radius:19px;border:1px solid;display:flex;
+         align-items:center;justify-content:center}
+.ident-icons figcaption{font-size:10.5px;color:var(--dim);margin-top:6px}
+
+/* lockups */
+.lockups{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.lock{padding:22px 18px;display:flex;flex-direction:column;gap:22px}
+.lock-h{display:flex;align-items:center;gap:10px}
+.lock-word{font-size:23px;font-weight:700;white-space:nowrap}
+.lock-word.sm{font-size:19px}
+.lock-v{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.lock-sub{font-size:11px;letter-spacing:.02em}
+
+/* palette */
+.pal{border:1px solid;border-radius:6px;padding:16px}
+.pal-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px}
+.sw{display:flex;gap:9px;align-items:center;min-width:0}
+.sw-chip{width:30px;height:30px;border-radius:4px;flex:none;box-shadow:inset 0 0 0 1px rgba(128,128,128,.35)}
+.sw-meta{min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.sw-meta b{font-size:11.5px;font-weight:600}
+.sw-meta code{font-size:10px;opacity:.72}
+.sw-ratio{font-size:9.5px;opacity:.6;letter-spacing:.03em}
+.pal-ramp-label{font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:16px 0 7px}
+.ramp{display:grid;grid-template-columns:repeat(10,1fr);height:40px;border-radius:4px;overflow:hidden;
+      box-shadow:inset 0 0 0 1px rgba(128,128,128,.3)}
+.ramp-cell{display:flex;align-items:flex-end;justify-content:center;padding-bottom:3px}
+.ramp-cell span{font-size:8.5px;color:rgba(128,128,128,.95);font-family:'IBM Plex Mono',monospace}
+
+/* type */
+.ty{border:1px solid;border-radius:6px;padding:18px}
+.ty-row{display:flex;gap:14px;align-items:baseline;padding:7px 0;border-bottom:1px dashed rgba(128,128,128,.22)}
+.ty-spec{flex:none;width:112px;display:flex;flex-direction:column;opacity:.62;line-height:1.3}
+.ty-spec code{font-size:10.5px;font-weight:600}
+.ty-spec span{font-size:9.5px;font-family:'IBM Plex Mono',monospace}
+.ty-sample{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ty-para{margin:16px 0 0;font-size:14px;line-height:1.62}
+.ty-lic{margin:14px 0 0;font-size:10px;opacity:.55;font-family:'IBM Plex Mono',monospace;line-height:1.5}
+
+/* system */
+.sys{border:1px solid;border-radius:6px;padding:18px}
+.sys-label{font-size:10px;letter-spacing:.09em;text-transform:uppercase;opacity:.6;margin:14px 0 9px}
+.sys-label:first-child{margin-top:0}
+.sys-row{display:flex;gap:14px;align-items:flex-end}
+.sys-row figure{margin:0;text-align:center}
+.sys-row figcaption{font-size:9.5px;opacity:.6;margin-top:5px;line-height:1.3}
+.rad{width:44px;height:44px;border:1px solid}
+.spc{height:26px;border-radius:1px}
+.sys-row.spacing figure{display:flex;flex-direction:column;align-items:center}
+.elev{width:82px;height:44px}
+.sys-note{margin:16px 0 0;font-size:11.5px;line-height:1.55}
+
+/* phone */
+.phone{width:100%;max-width:392px;margin:0 auto;aspect-ratio:9/19.5;border-radius:30px;overflow:hidden;
+       display:flex;flex-direction:column;position:relative;
+       box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.5)}
+.p-status{display:flex;justify-content:space-between;align-items:center;padding:13px 22px 6px;
+          font-size:13px;font-weight:600;flex:none}
+.p-status-r{display:flex;gap:5px;align-items:center}
+.p-head{flex:none;padding:4px 16px 12px}
+.p-head-top{display:flex;justify-content:space-between;align-items:center;height:40px}
+.p-title{font-size:19px;font-weight:700}
+.p-filter{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;
+          padding:4px 9px;letter-spacing:.04em}
+.p-search{display:flex;align-items:center;gap:8px;height:38px;padding:0 11px;margin-top:2px;font-size:14px}
+.p-caret{width:1.5px;height:17px;margin-left:-5px;opacity:.9}
+.p-body{flex:1;min-height:0;overflow:hidden}
+.p-chips{display:flex;gap:5px;flex-wrap:wrap;padding:11px 16px 0}
+.p-chip{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;padding:3px 8px;line-height:1.5}
+.p-count{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:14px 16px 8px}
+.p-list{width:100%}
+.p-row{display:flex;align-items:center;gap:10px;padding:11px 16px;min-height:58px}
+.p-row:last-child{border-bottom:none!important}
+.p-row-main{flex:1;min-width:0}
+.p-name{font-size:15px;font-weight:600;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-meta{font-size:11.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-row-end{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.p-badge{font-size:9px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 6px;white-space:nowrap}
+.p-diff{font-size:8.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.p-tabbar{flex:none;display:flex;padding:7px 0 22px}
+.p-tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9.5px;font-weight:600;letter-spacing:.02em}
+
+@media (max-width:1180px){.band-grid{grid-template-columns:1fr;gap:40px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>Three directions</h1>
+  <p>One app, three complete visual systems. Every colour below is authored in
+     <code>design/tokens.mjs</code> and every pairing is proven against WCAG AA by
+     <code>design/check-contrast.mjs</code> — the ratio printed under each swatch is
+     measured, not asserted. Light and dark are designed separately: the dark palettes
+     are not inversions.</p>
+  <p>Rows are aligned so you can compare one layer at a time. The screens at the bottom
+     are the real search results for the query <code>triangle</code>, with real content
+     from <code>src/data</code>.</p>
+  <div class="meta">
+    <span><b>3</b> directions</span>
+    <span><b>2</b> modes each</span>
+    <span><b>120</b> contrast pairings checked</span>
+    <span><b>0</b> runtime network calls — all fonts self-hosted</span>
+  </div>
+</header>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Premise</h2><p>What each direction is arguing for.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div>
+  <div class="premise"><h3>Blueprint</h3><div class="tag">Drafting table</div><p>A technical drawing of the sport. Ink-blue on warm drafting paper, monospaced metadata, hairline rules instead of shadows, and corners tight enough to look measured. The page reads as a specification, not a feed.</p></div></div><div class="cell"><div class="cell-tag">Field Guide</div>
+  <div class="premise"><h3>Field Guide</h3><div class="tag">Naturalist plate</div><p>The Peterson guide for grappling. Cream stock, forest ink, a serif for names and a humanist sans for everything else. Warmer and slower than the others — the feel of a book you keep in your gym bag rather than an app you close.</p></div></div><div class="cell"><div class="cell-tag">Instrument</div>
+  <div class="premise"><h3>Instrument</h3><div class="tag">Measuring tool</div><p>Built like a piece of lab equipment. A neutral graphite chassis with exactly one signal colour — amber — spent only where it means something. Flat planes, 2px corners, tabular numerals. Nothing on screen is decorative.</p></div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Mark</h2><p>Rendered at 20, 28, 44 and 72&thinsp;px on both grounds. The 20&thinsp;px row is the tab bar and the favicon — if it fails there it fails.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="ident">
+    <div class="ident-strip" style="background:#F7F6F2"><span class="mk" style="width:20px;height:20px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span><span class="mk" style="width:28px;height:28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span><span class="mk" style="width:44px;height:44px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span><span class="mk" style="width:72px;height:72px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span></div>
+    <div class="ident-strip" style="background:#11161C"><span class="mk" style="width:20px;height:20px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#9EABB9"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span><span class="mk" style="width:28px;height:28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#9EABB9"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span><span class="mk" style="width:44px;height:44px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#9EABB9"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span><span class="mk" style="width:72px;height:72px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#9EABB9"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span></div>
+    <div class="ident-icons">
+      <figure><div class="appicon" style="background:#FFFFFF;border-color:#DCD9D0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></div><figcaption>icon · light</figcaption></figure>
+      <figure><div class="appicon" style="background:#222B35;border-color:#2C3742">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#9EABB9"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></div><figcaption>icon · dark</figcaption></figure>
+      <figure><div class="appicon" style="background:#1F4B8E;border-color:#1F4B8E">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#FFFFFF"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#FFFFFF"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></div><figcaption>icon · reversed</figcaption></figure>
+    </div>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="ident">
+    <div class="ident-strip" style="background:#FBF7EF"><span class="mk" style="width:20px;height:20px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></span><span class="mk" style="width:28px;height:28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></span><span class="mk" style="width:44px;height:44px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></span><span class="mk" style="width:72px;height:72px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></span></div>
+    <div class="ident-strip" style="background:#161913"><span class="mk" style="width:20px;height:20px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#ABA895"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></span><span class="mk" style="width:28px;height:28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#ABA895"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></span><span class="mk" style="width:44px;height:44px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#ABA895"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></span><span class="mk" style="width:72px;height:72px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#ABA895"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></span></div>
+    <div class="ident-icons">
+      <figure><div class="appicon" style="background:#FFFDF8;border-color:#E2DAC8">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></div><figcaption>icon · light</figcaption></figure>
+      <figure><div class="appicon" style="background:#282D22;border-color:#343A2C">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#ABA895"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></div><figcaption>icon · dark</figcaption></figure>
+      <figure><div class="appicon" style="background:#2C5E4A;border-color:#2C5E4A">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#FFFFFF"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#FFFFFF"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#FFFFFF"/>
+    </g>
+  </svg></div><figcaption>icon · reversed</figcaption></figure>
+    </div>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="ident">
+    <div class="ident-strip" style="background:#F2F3F5"><span class="mk" style="width:20px;height:20px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></span><span class="mk" style="width:28px;height:28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></span><span class="mk" style="width:44px;height:44px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></span><span class="mk" style="width:72px;height:72px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></span></div>
+    <div class="ident-strip" style="background:#0E0F11"><span class="mk" style="width:20px;height:20px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#9BA3AB" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></span><span class="mk" style="width:28px;height:28px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#9BA3AB" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></span><span class="mk" style="width:44px;height:44px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#9BA3AB" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></span><span class="mk" style="width:72px;height:72px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#9BA3AB" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></span></div>
+    <div class="ident-icons">
+      <figure><div class="appicon" style="background:#FFFFFF;border-color:#CDD3D9">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></div><figcaption>icon · light</figcaption></figure>
+      <figure><div class="appicon" style="background:#202327;border-color:#2A2E33">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#9BA3AB" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></div><figcaption>icon · dark</figcaption></figure>
+      <figure><div class="appicon" style="background:#A8521C;border-color:#A8521C">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="60" height="60" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#FFFFFF"/>
+  </svg></div><figcaption>icon · reversed</figcaption></figure>
+    </div>
+  </div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Wordmark and lockup</h2><p>Horizontal lockup for headers, stacked lockup for the splash and store listing.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="lockups">
+    <div class="lock" style="background:#F7F6F2;color:#151C24">
+      <div class="lock-h">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span>
+        <span class="lock-word" style="font-family:'IBM Plex Sans';letter-spacing:-0.02em">Mat&#8202;Notes</span>
+      </div>
+      <div class="lock-v">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#151C24"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#1F4B8E"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span>
+        <span class="lock-word sm" style="font-family:'IBM Plex Sans';letter-spacing:-0.02em">Mat&#8202;Notes</span>
+        <span class="lock-sub" style="color:#4F5A66;font-family:'IBM Plex Sans'">Technique &amp; drill reference</span>
+      </div>
+    </div>
+    <div class="lock" style="background:#11161C;color:#E6EAF0">
+      <div class="lock-h">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#E6EAF0"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span>
+        <span class="lock-word" style="font-family:'IBM Plex Sans';letter-spacing:-0.02em">Mat&#8202;Notes</span>
+      </div>
+      <div class="lock-v">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <path d="M42 15 H56 V56 H8 V15 H22" fill="none" stroke="#E6EAF0"
+          stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M32 5 L50 44 H14 Z" fill="none" stroke="#8FBCF2"
+          stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </svg></span>
+        <span class="lock-word sm" style="font-family:'IBM Plex Sans';letter-spacing:-0.02em">Mat&#8202;Notes</span>
+        <span class="lock-sub" style="color:#9EABB9;font-family:'IBM Plex Sans'">Technique &amp; drill reference</span>
+      </div>
+    </div></div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="lockups">
+    <div class="lock" style="background:#FBF7EF;color:#22201A">
+      <div class="lock-h">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></span>
+        <span class="lock-word" style="font-family:'Source Serif 4';letter-spacing:-0.005em">Mat&#8202;Notes</span>
+      </div>
+      <div class="lock-v">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#22201A"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#2C5E4A"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#2C5E4A"/>
+    </g>
+  </svg></span>
+        <span class="lock-word sm" style="font-family:'Source Serif 4';letter-spacing:-0.005em">Mat&#8202;Notes</span>
+        <span class="lock-sub" style="color:#5B5647;font-family:'Source Sans 3'">Technique &amp; drill reference</span>
+      </div>
+    </div>
+    <div class="lock" style="background:#161913;color:#EDE7D8">
+      <div class="lock-h">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#EDE7D8"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></span>
+        <span class="lock-word" style="font-family:'Source Serif 4';letter-spacing:-0.005em">Mat&#8202;Notes</span>
+      </div>
+      <div class="lock-v">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M13 12 C13 33 51 31 51 52" stroke="#EDE7D8"/>
+      <path d="M51 12 C51 24 43.5 29 37.5 31" stroke="#93CDAC"/>
+      <path d="M26.5 33 C20.5 35 13 40 13 52" stroke="#93CDAC"/>
+    </g>
+  </svg></span>
+        <span class="lock-word sm" style="font-family:'Source Serif 4';letter-spacing:-0.005em">Mat&#8202;Notes</span>
+        <span class="lock-sub" style="color:#ABA895;font-family:'Source Sans 3'">Technique &amp; drill reference</span>
+      </div>
+    </div></div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="lockups">
+    <div class="lock" style="background:#F2F3F5;color:#101214">
+      <div class="lock-h">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></span>
+        <span class="lock-word" style="font-family:'Inter';letter-spacing:-0.03em">Mat&#8202;Notes</span>
+      </div>
+      <div class="lock-v">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#101214" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#A8521C"/>
+  </svg></span>
+        <span class="lock-word sm" style="font-family:'Inter';letter-spacing:-0.03em">Mat&#8202;Notes</span>
+        <span class="lock-sub" style="color:#565D65;font-family:'Inter'">Technique &amp; drill reference</span>
+      </div>
+    </div>
+    <div class="lock" style="background:#0E0F11;color:#F0F2F4">
+      <div class="lock-h">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#F0F2F4" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></span>
+        <span class="lock-word" style="font-family:'Inter';letter-spacing:-0.03em">Mat&#8202;Notes</span>
+      </div>
+      <div class="lock-v">
+        <span class="lock-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Mat Notes">
+    <g fill="none" stroke="#F0F2F4" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M23 9 H9 V55 H23"/>
+      <path d="M41 9 H55 V55 H41"/>
+    </g>
+    <rect x="28" y="18" width="8" height="28" fill="#F2A03F"/>
+  </svg></span>
+        <span class="lock-word sm" style="font-family:'Inter';letter-spacing:-0.03em">Mat&#8202;Notes</span>
+        <span class="lock-sub" style="color:#9BA3AB;font-family:'Inter'">Technique &amp; drill reference</span>
+      </div>
+    </div></div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Palette — light</h2><p>Contrast ratios are against the mode background for grounds and text, and against the card surface for accents.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="pal light" style="background:#F7F6F2;color:#151C24;border-color:#DCD9D0">
+    <div class="pal-grid">
+      <div class="sw">
+    <div class="sw-chip" style="background:#F7F6F2"></div>
+    <div class="sw-meta"><b>bg</b><code>#F7F6F2</code><span class="sw-ratio">15.87:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#FFFFFF"></div>
+    <div class="sw-meta"><b>surface</b><code>#FFFFFF</code><span class="sw-ratio">17.16:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#FFFFFF"></div>
+    <div class="sw-meta"><b>elevated</b><code>#FFFFFF</code><span class="sw-ratio">17.16:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#151C24"></div>
+    <div class="sw-meta"><b>text</b><code>#151C24</code><span class="sw-ratio">15.87:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#4F5A66"></div>
+    <div class="sw-meta"><b>text dim</b><code>#4F5A66</code><span class="sw-ratio">6.50:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#DCD9D0"></div>
+    <div class="sw-meta"><b>border</b><code>#DCD9D0</code><span class="sw-ratio">1.31:1 &mdash;</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#1F4B8E"></div>
+    <div class="sw-meta"><b>primary</b><code>#1F4B8E</code><span class="sw-ratio">8.55:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#1F5F6E"></div>
+    <div class="sw-meta"><b>secondary</b><code>#1F5F6E</code><span class="sw-ratio">7.19:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#4A5568"></div>
+    <div class="sw-meta"><b>tertiary</b><code>#4A5568</code><span class="sw-ratio">7.53:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#1B6343"></div>
+    <div class="sw-meta"><b>success</b><code>#1B6343</code><span class="sw-ratio">7.21:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#7A4E00"></div>
+    <div class="sw-meta"><b>warning</b><code>#7A4E00</code><span class="sw-ratio">7.20:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#A3232B"></div>
+    <div class="sw-meta"><b>danger</b><code>#A3232B</code><span class="sw-ratio">7.41:1 AA</span></div>
+  </div>
+    </div>
+    <div class="pal-ramp-label">Neutral ramp — n0 ground to n9 ink</div>
+    <div class="ramp"><div class="ramp-cell" style="background:#FFFFFF" title="n0 #FFFFFF"><span>0</span></div><div class="ramp-cell" style="background:#F7F6F2" title="n1 #F7F6F2"><span>1</span></div><div class="ramp-cell" style="background:#EFEDE7" title="n2 #EFEDE7"><span>2</span></div><div class="ramp-cell" style="background:#E3E0D8" title="n3 #E3E0D8"><span>3</span></div><div class="ramp-cell" style="background:#DCD9D0" title="n4 #DCD9D0"><span>4</span></div><div class="ramp-cell" style="background:#AEABA1" title="n5 #AEABA1"><span>5</span></div><div class="ramp-cell" style="background:#7B8490" title="n6 #7B8490"><span>6</span></div><div class="ramp-cell" style="background:#4F5A66" title="n7 #4F5A66"><span>7</span></div><div class="ramp-cell" style="background:#2B3540" title="n8 #2B3540"><span>8</span></div><div class="ramp-cell" style="background:#151C24" title="n9 #151C24"><span>9</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="pal light" style="background:#FBF7EF;color:#22201A;border-color:#E2DAC8">
+    <div class="pal-grid">
+      <div class="sw">
+    <div class="sw-chip" style="background:#FBF7EF"></div>
+    <div class="sw-meta"><b>bg</b><code>#FBF7EF</code><span class="sw-ratio">15.24:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#FFFDF8"></div>
+    <div class="sw-meta"><b>surface</b><code>#FFFDF8</code><span class="sw-ratio">16.02:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#FFFDF8"></div>
+    <div class="sw-meta"><b>elevated</b><code>#FFFDF8</code><span class="sw-ratio">16.02:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#22201A"></div>
+    <div class="sw-meta"><b>text</b><code>#22201A</code><span class="sw-ratio">15.24:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#5B5647"></div>
+    <div class="sw-meta"><b>text dim</b><code>#5B5647</code><span class="sw-ratio">6.85:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#E2DAC8"></div>
+    <div class="sw-meta"><b>border</b><code>#E2DAC8</code><span class="sw-ratio">1.30:1 &mdash;</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#2C5E4A"></div>
+    <div class="sw-meta"><b>primary</b><code>#2C5E4A</code><span class="sw-ratio">7.36:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#7A5A0E"></div>
+    <div class="sw-meta"><b>secondary</b><code>#7A5A0E</code><span class="sw-ratio">6.27:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#8F4527"></div>
+    <div class="sw-meta"><b>tertiary</b><code>#8F4527</code><span class="sw-ratio">6.78:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#2A6337"></div>
+    <div class="sw-meta"><b>success</b><code>#2A6337</code><span class="sw-ratio">7.03:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#7A5200"></div>
+    <div class="sw-meta"><b>warning</b><code>#7A5200</code><span class="sw-ratio">6.81:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#9B2E21"></div>
+    <div class="sw-meta"><b>danger</b><code>#9B2E21</code><span class="sw-ratio">7.36:1 AA</span></div>
+  </div>
+    </div>
+    <div class="pal-ramp-label">Neutral ramp — n0 ground to n9 ink</div>
+    <div class="ramp"><div class="ramp-cell" style="background:#FFFDF8" title="n0 #FFFDF8"><span>0</span></div><div class="ramp-cell" style="background:#FBF7EF" title="n1 #FBF7EF"><span>1</span></div><div class="ramp-cell" style="background:#F4EEE0" title="n2 #F4EEE0"><span>2</span></div><div class="ramp-cell" style="background:#EAE2CF" title="n3 #EAE2CF"><span>3</span></div><div class="ramp-cell" style="background:#E2DAC8" title="n4 #E2DAC8"><span>4</span></div><div class="ramp-cell" style="background:#C2B9A2" title="n5 #C2B9A2"><span>5</span></div><div class="ramp-cell" style="background:#938C79" title="n6 #938C79"><span>6</span></div><div class="ramp-cell" style="background:#5B5647" title="n7 #5B5647"><span>7</span></div><div class="ramp-cell" style="background:#3B3729" title="n8 #3B3729"><span>8</span></div><div class="ramp-cell" style="background:#22201A" title="n9 #22201A"><span>9</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="pal light" style="background:#F2F3F5;color:#101214;border-color:#CDD3D9">
+    <div class="pal-grid">
+      <div class="sw">
+    <div class="sw-chip" style="background:#F2F3F5"></div>
+    <div class="sw-meta"><b>bg</b><code>#F2F3F5</code><span class="sw-ratio">16.91:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#FFFFFF"></div>
+    <div class="sw-meta"><b>surface</b><code>#FFFFFF</code><span class="sw-ratio">18.77:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#FFFFFF"></div>
+    <div class="sw-meta"><b>elevated</b><code>#FFFFFF</code><span class="sw-ratio">18.77:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#101214"></div>
+    <div class="sw-meta"><b>text</b><code>#101214</code><span class="sw-ratio">16.91:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#565D65"></div>
+    <div class="sw-meta"><b>text dim</b><code>#565D65</code><span class="sw-ratio">6.01:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#CDD3D9"></div>
+    <div class="sw-meta"><b>border</b><code>#CDD3D9</code><span class="sw-ratio">1.36:1 &mdash;</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#A8521C"></div>
+    <div class="sw-meta"><b>primary</b><code>#A8521C</code><span class="sw-ratio">5.40:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#2A5C8A"></div>
+    <div class="sw-meta"><b>secondary</b><code>#2A5C8A</code><span class="sw-ratio">7.01:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#3D444C"></div>
+    <div class="sw-meta"><b>tertiary</b><code>#3D444C</code><span class="sw-ratio">9.86:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#1F6B45"></div>
+    <div class="sw-meta"><b>success</b><code>#1F6B45</code><span class="sw-ratio">6.47:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#7D5200"></div>
+    <div class="sw-meta"><b>warning</b><code>#7D5200</code><span class="sw-ratio">6.82:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#B32318"></div>
+    <div class="sw-meta"><b>danger</b><code>#B32318</code><span class="sw-ratio">6.62:1 AA</span></div>
+  </div>
+    </div>
+    <div class="pal-ramp-label">Neutral ramp — n0 ground to n9 ink</div>
+    <div class="ramp"><div class="ramp-cell" style="background:#FFFFFF" title="n0 #FFFFFF"><span>0</span></div><div class="ramp-cell" style="background:#F7F8F9" title="n1 #F7F8F9"><span>1</span></div><div class="ramp-cell" style="background:#F2F3F5" title="n2 #F2F3F5"><span>2</span></div><div class="ramp-cell" style="background:#E8EAED" title="n3 #E8EAED"><span>3</span></div><div class="ramp-cell" style="background:#CDD3D9" title="n4 #CDD3D9"><span>4</span></div><div class="ramp-cell" style="background:#AAB2BA" title="n5 #AAB2BA"><span>5</span></div><div class="ramp-cell" style="background:#848C94" title="n6 #848C94"><span>6</span></div><div class="ramp-cell" style="background:#565D65" title="n7 #565D65"><span>7</span></div><div class="ramp-cell" style="background:#2E343A" title="n8 #2E343A"><span>8</span></div><div class="ramp-cell" style="background:#101214" title="n9 #101214"><span>9</span></div></div>
+  </div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Palette — dark</h2><p>Authored independently. Accents are re-chosen for an emissive surface, not lightened versions of the light ones.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="pal dark" style="background:#11161C;color:#E6EAF0;border-color:#2C3742">
+    <div class="pal-grid">
+      <div class="sw">
+    <div class="sw-chip" style="background:#11161C"></div>
+    <div class="sw-meta"><b>bg</b><code>#11161C</code><span class="sw-ratio">15.05:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#1A2129"></div>
+    <div class="sw-meta"><b>surface</b><code>#1A2129</code><span class="sw-ratio">13.45:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#222B35"></div>
+    <div class="sw-meta"><b>elevated</b><code>#222B35</code><span class="sw-ratio">11.87:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#E6EAF0"></div>
+    <div class="sw-meta"><b>text</b><code>#E6EAF0</code><span class="sw-ratio">15.05:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#9EABB9"></div>
+    <div class="sw-meta"><b>text dim</b><code>#9EABB9</code><span class="sw-ratio">7.77:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#2C3742"></div>
+    <div class="sw-meta"><b>border</b><code>#2C3742</code><span class="sw-ratio">1.50:1 &mdash;</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#8FBCF2"></div>
+    <div class="sw-meta"><b>primary</b><code>#8FBCF2</code><span class="sw-ratio">8.23:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#6FC5D4"></div>
+    <div class="sw-meta"><b>secondary</b><code>#6FC5D4</code><span class="sw-ratio">8.21:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#AAB8C7"></div>
+    <div class="sw-meta"><b>tertiary</b><code>#AAB8C7</code><span class="sw-ratio">8.03:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#63CD99"></div>
+    <div class="sw-meta"><b>success</b><code>#63CD99</code><span class="sw-ratio">8.29:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#E3B35C"></div>
+    <div class="sw-meta"><b>warning</b><code>#E3B35C</code><span class="sw-ratio">8.40:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#F28F94"></div>
+    <div class="sw-meta"><b>danger</b><code>#F28F94</code><span class="sw-ratio">7.06:1 AA</span></div>
+  </div>
+    </div>
+    <div class="pal-ramp-label">Neutral ramp — n0 ground to n9 ink</div>
+    <div class="ramp"><div class="ramp-cell" style="background:#0C1015" title="n0 #0C1015"><span>0</span></div><div class="ramp-cell" style="background:#11161C" title="n1 #11161C"><span>1</span></div><div class="ramp-cell" style="background:#1A2129" title="n2 #1A2129"><span>2</span></div><div class="ramp-cell" style="background:#222B35" title="n3 #222B35"><span>3</span></div><div class="ramp-cell" style="background:#2C3742" title="n4 #2C3742"><span>4</span></div><div class="ramp-cell" style="background:#3B4854" title="n5 #3B4854"><span>5</span></div><div class="ramp-cell" style="background:#5A6875" title="n6 #5A6875"><span>6</span></div><div class="ramp-cell" style="background:#7E8D9C" title="n7 #7E8D9C"><span>7</span></div><div class="ramp-cell" style="background:#9EABB9" title="n8 #9EABB9"><span>8</span></div><div class="ramp-cell" style="background:#E6EAF0" title="n9 #E6EAF0"><span>9</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="pal dark" style="background:#161913;color:#EDE7D8;border-color:#343A2C">
+    <div class="pal-grid">
+      <div class="sw">
+    <div class="sw-chip" style="background:#161913"></div>
+    <div class="sw-meta"><b>bg</b><code>#161913</code><span class="sw-ratio">14.39:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#1E221A"></div>
+    <div class="sw-meta"><b>surface</b><code>#1E221A</code><span class="sw-ratio">13.11:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#282D22"></div>
+    <div class="sw-meta"><b>elevated</b><code>#282D22</code><span class="sw-ratio">11.43:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#EDE7D8"></div>
+    <div class="sw-meta"><b>text</b><code>#EDE7D8</code><span class="sw-ratio">14.39:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#ABA895"></div>
+    <div class="sw-meta"><b>text dim</b><code>#ABA895</code><span class="sw-ratio">7.41:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#343A2C"></div>
+    <div class="sw-meta"><b>border</b><code>#343A2C</code><span class="sw-ratio">1.51:1 &mdash;</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#93CDAC"></div>
+    <div class="sw-meta"><b>primary</b><code>#93CDAC</code><span class="sw-ratio">8.91:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#DCBD6D"></div>
+    <div class="sw-meta"><b>secondary</b><code>#DCBD6D</code><span class="sw-ratio">8.89:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#E79F80"></div>
+    <div class="sw-meta"><b>tertiary</b><code>#E79F80</code><span class="sw-ratio">7.44:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#7ECC91"></div>
+    <div class="sw-meta"><b>success</b><code>#7ECC91</code><span class="sw-ratio">8.42:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#E3BC63"></div>
+    <div class="sw-meta"><b>warning</b><code>#E3BC63</code><span class="sw-ratio">8.96:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#F09585"></div>
+    <div class="sw-meta"><b>danger</b><code>#F09585</code><span class="sw-ratio">7.19:1 AA</span></div>
+  </div>
+    </div>
+    <div class="pal-ramp-label">Neutral ramp — n0 ground to n9 ink</div>
+    <div class="ramp"><div class="ramp-cell" style="background:#0F1210" title="n0 #0F1210"><span>0</span></div><div class="ramp-cell" style="background:#161913" title="n1 #161913"><span>1</span></div><div class="ramp-cell" style="background:#1E221A" title="n2 #1E221A"><span>2</span></div><div class="ramp-cell" style="background:#282D22" title="n3 #282D22"><span>3</span></div><div class="ramp-cell" style="background:#343A2C" title="n4 #343A2C"><span>4</span></div><div class="ramp-cell" style="background:#48503D" title="n5 #48503D"><span>5</span></div><div class="ramp-cell" style="background:#6A7260" title="n6 #6A7260"><span>6</span></div><div class="ramp-cell" style="background:#8E9481" title="n7 #8E9481"><span>7</span></div><div class="ramp-cell" style="background:#ABA895" title="n8 #ABA895"><span>8</span></div><div class="ramp-cell" style="background:#EDE7D8" title="n9 #EDE7D8"><span>9</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="pal dark" style="background:#0E0F11;color:#F0F2F4;border-color:#2A2E33">
+    <div class="pal-grid">
+      <div class="sw">
+    <div class="sw-chip" style="background:#0E0F11"></div>
+    <div class="sw-meta"><b>bg</b><code>#0E0F11</code><span class="sw-ratio">17.09:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#17191C"></div>
+    <div class="sw-meta"><b>surface</b><code>#17191C</code><span class="sw-ratio">15.69:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#202327"></div>
+    <div class="sw-meta"><b>elevated</b><code>#202327</code><span class="sw-ratio">14.06:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#F0F2F4"></div>
+    <div class="sw-meta"><b>text</b><code>#F0F2F4</code><span class="sw-ratio">17.09:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#9BA3AB"></div>
+    <div class="sw-meta"><b>text dim</b><code>#9BA3AB</code><span class="sw-ratio">7.51:1 AA</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#2A2E33"></div>
+    <div class="sw-meta"><b>border</b><code>#2A2E33</code><span class="sw-ratio">1.40:1 &mdash;</span></div>
+  </div>
+      <div class="sw">
+    <div class="sw-chip" style="background:#F2A03F"></div>
+    <div class="sw-meta"><b>primary</b><code>#F2A03F</code><span class="sw-ratio">8.28:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#7FB6E8"></div>
+    <div class="sw-meta"><b>secondary</b><code>#7FB6E8</code><span class="sw-ratio">8.19:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#B2BAC2"></div>
+    <div class="sw-meta"><b>tertiary</b><code>#B2BAC2</code><span class="sw-ratio">8.97:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#59C892"></div>
+    <div class="sw-meta"><b>success</b><code>#59C892</code><span class="sw-ratio">8.47:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#E5B44F"></div>
+    <div class="sw-meta"><b>warning</b><code>#E5B44F</code><span class="sw-ratio">9.20:1 AA</span></div>
+  </div><div class="sw">
+    <div class="sw-chip" style="background:#F58A7E"></div>
+    <div class="sw-meta"><b>danger</b><code>#F58A7E</code><span class="sw-ratio">7.40:1 AA</span></div>
+  </div>
+    </div>
+    <div class="pal-ramp-label">Neutral ramp — n0 ground to n9 ink</div>
+    <div class="ramp"><div class="ramp-cell" style="background:#0A0B0D" title="n0 #0A0B0D"><span>0</span></div><div class="ramp-cell" style="background:#0E0F11" title="n1 #0E0F11"><span>1</span></div><div class="ramp-cell" style="background:#17191C" title="n2 #17191C"><span>2</span></div><div class="ramp-cell" style="background:#202327" title="n3 #202327"><span>3</span></div><div class="ramp-cell" style="background:#2A2E33" title="n4 #2A2E33"><span>4</span></div><div class="ramp-cell" style="background:#3A3F45" title="n5 #3A3F45"><span>5</span></div><div class="ramp-cell" style="background:#565C63" title="n6 #565C63"><span>6</span></div><div class="ramp-cell" style="background:#798088" title="n7 #798088"><span>7</span></div><div class="ramp-cell" style="background:#9BA3AB" title="n8 #9BA3AB"><span>8</span></div><div class="ramp-cell" style="background:#F0F2F4" title="n9 #F0F2F4"><span>9</span></div></div>
+  </div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Type</h2><p>Scale in px/line-height · weight · tracking. All faces self-hosted woff2 — no CDN request at runtime.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="ty" style="background:#FFFFFF;color:#151C24;border-color:#DCD9D0">
+    <div class="ty-row">
+        <div class="ty-spec"><code>display</code><span>30/35 · 700 · -0.02em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Sans';font-size:30px;font-weight:700;letter-spacing:-0.02em;line-height:1.15;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>title</code><span>24/29 · 700 · -0.015em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Sans';font-size:24px;font-weight:700;letter-spacing:-0.015em;line-height:1.2;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>heading</code><span>20/25 · 600 · -0.01em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Sans';font-size:20px;font-weight:600;letter-spacing:-0.01em;line-height:1.25;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>subhead</code><span>17/23 · 600 · -0.005em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Sans';font-size:17px;font-weight:600;letter-spacing:-0.005em;line-height:1.35;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>body</code><span>15/23 · 400 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Sans';font-size:15px;font-weight:400;letter-spacing:0em;line-height:1.55;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>small</code><span>13/20 · 400 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Sans';font-size:13px;font-weight:400;letter-spacing:0em;line-height:1.5;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>label</code><span>11/15 · 600 · +0.08em</span></div>
+        <div class="ty-sample" style="font-family:'IBM Plex Mono';font-size:11px;font-weight:600;letter-spacing:0.08em;line-height:1.35;text-transform:uppercase">Half guard · 12 drills</div>
+      </div>
+    <p class="ty-para" style="font-family:'IBM Plex Sans';color:#4F5A66">
+      Keep the knee shield across their hip and the underhook side elbow tight. If the
+      shield flattens you lose the frame and they chest-to-chest you — recover the
+      angle before you try to attack.
+    </p>
+    <p class="ty-lic">IBM Plex Sans + IBM Plex Mono — SIL Open Font License 1.1 (self-hosted woff2)</p>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="ty" style="background:#FFFDF8;color:#22201A;border-color:#E2DAC8">
+    <div class="ty-row">
+        <div class="ty-spec"><code>display</code><span>32/37 · 700 · -0.01em</span></div>
+        <div class="ty-sample" style="font-family:'Source Serif 4';font-size:32px;font-weight:700;letter-spacing:-0.01em;line-height:1.15;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>title</code><span>26/31 · 700 · -0.01em</span></div>
+        <div class="ty-sample" style="font-family:'Source Serif 4';font-size:26px;font-weight:700;letter-spacing:-0.01em;line-height:1.2;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>heading</code><span>21/27 · 600 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'Source Serif 4';font-size:21px;font-weight:600;letter-spacing:0em;line-height:1.3;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>subhead</code><span>17/24 · 600 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'Source Sans 3';font-size:17px;font-weight:600;letter-spacing:0em;line-height:1.4;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>body</code><span>16/26 · 400 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'Source Sans 3';font-size:16px;font-weight:400;letter-spacing:0em;line-height:1.6;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>small</code><span>14/21 · 400 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'Source Sans 3';font-size:14px;font-weight:400;letter-spacing:0em;line-height:1.5;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>label</code><span>12/16 · 600 · +0.06em</span></div>
+        <div class="ty-sample" style="font-family:'Source Sans 3';font-size:12px;font-weight:600;letter-spacing:0.06em;line-height:1.35;text-transform:uppercase">Half guard · 12 drills</div>
+      </div>
+    <p class="ty-para" style="font-family:'Source Sans 3';color:#5B5647">
+      Keep the knee shield across their hip and the underhook side elbow tight. If the
+      shield flattens you lose the frame and they chest-to-chest you — recover the
+      angle before you try to attack.
+    </p>
+    <p class="ty-lic">Source Serif 4 + Source Sans 3 — SIL Open Font License 1.1 (self-hosted woff2)</p>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="ty" style="background:#FFFFFF;color:#101214;border-color:#CDD3D9">
+    <div class="ty-row">
+        <div class="ty-spec"><code>display</code><span>30/33 · 700 · -0.03em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:30px;font-weight:700;letter-spacing:-0.03em;line-height:1.1;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>title</code><span>23/28 · 700 · -0.025em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:23px;font-weight:700;letter-spacing:-0.025em;line-height:1.2;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>heading</code><span>19/25 · 600 · -0.02em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:19px;font-weight:600;letter-spacing:-0.02em;line-height:1.3;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>subhead</code><span>16/22 · 600 · -0.011em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:16px;font-weight:600;letter-spacing:-0.011em;line-height:1.4;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>body</code><span>15/23 · 400 · -0.006em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:15px;font-weight:400;letter-spacing:-0.006em;line-height:1.55;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>small</code><span>13/19 · 400 · 0em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:13px;font-weight:400;letter-spacing:0em;line-height:1.45;">Knee shield half guard</div>
+      </div><div class="ty-row">
+        <div class="ty-spec"><code>label</code><span>11/14 · 600 · +0.09em</span></div>
+        <div class="ty-sample" style="font-family:'Inter';font-size:11px;font-weight:600;letter-spacing:0.09em;line-height:1.3;text-transform:uppercase">Half guard · 12 drills</div>
+      </div>
+    <p class="ty-para" style="font-family:'Inter';color:#565D65">
+      Keep the knee shield across their hip and the underhook side elbow tight. If the
+      shield flattens you lose the frame and they chest-to-chest you — recover the
+      angle before you try to attack.
+    </p>
+    <p class="ty-lic">Inter — SIL Open Font License 1.1 (self-hosted woff2)</p>
+  </div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Spacing, radius, elevation</h2></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="sys" style="background:#FFFFFF;color:#151C24;border-color:#DCD9D0">
+    <div class="sys-label">Radius</div><div class="sys-row"><figure><div class="rad" style="border-radius:2px;background:#E3E0D8;border-color:#DCD9D0"></div><figcaption>xs<br><code>2px</code></figcaption></figure><figure><div class="rad" style="border-radius:3px;background:#E3E0D8;border-color:#DCD9D0"></div><figcaption>sm<br><code>3px</code></figcaption></figure><figure><div class="rad" style="border-radius:5px;background:#E3E0D8;border-color:#DCD9D0"></div><figcaption>md<br><code>5px</code></figcaption></figure><figure><div class="rad" style="border-radius:8px;background:#E3E0D8;border-color:#DCD9D0"></div><figcaption>lg<br><code>8px</code></figcaption></figure><figure><div class="rad" style="border-radius:999px;background:#E3E0D8;border-color:#DCD9D0"></div><figcaption>pill<br><code>999px</code></figcaption></figure></div>
+    <div class="sys-label">Spacing &mdash; 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64</div><div class="sys-row spacing"><figure><div class="spc" style="width:4px;background:#1F4B8E"></div><figcaption>4</figcaption></figure><figure><div class="spc" style="width:8px;background:#1F4B8E"></div><figcaption>8</figcaption></figure><figure><div class="spc" style="width:12px;background:#1F4B8E"></div><figcaption>12</figcaption></figure><figure><div class="spc" style="width:16px;background:#1F4B8E"></div><figcaption>16</figcaption></figure><figure><div class="spc" style="width:24px;background:#1F4B8E"></div><figcaption>24</figcaption></figure><figure><div class="spc" style="width:32px;background:#1F4B8E"></div><figcaption>32</figcaption></figure><figure><div class="spc" style="width:48px;background:#1F4B8E"></div><figcaption>48</figcaption></figure><figure><div class="spc" style="width:64px;background:#1F4B8E"></div><figcaption>64</figcaption></figure></div>
+    <div class="sys-label">Elevation</div>
+    <div class="sys-row">
+      <figure><div class="elev" style="background:#FFFFFF;border:1px solid #DCD9D0;box-shadow:none;border-radius:5px"></div><figcaption>raised</figcaption></figure>
+      <figure><div class="elev" style="background:#FFFFFF;border:1px solid #DCD9D0;box-shadow:0 8px 28px rgba(12, 20, 30, 0.18);border-radius:8px"></div><figcaption>overlay</figcaption></figure>
+    </div>
+    <p class="sys-note" style="color:#4F5A66">Rules, not shadows. Separation comes from 1px borders; only overlays lift.</p>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="sys" style="background:#FFFDF8;color:#22201A;border-color:#E2DAC8">
+    <div class="sys-label">Radius</div><div class="sys-row"><figure><div class="rad" style="border-radius:4px;background:#EAE2CF;border-color:#E2DAC8"></div><figcaption>xs<br><code>4px</code></figcaption></figure><figure><div class="rad" style="border-radius:8px;background:#EAE2CF;border-color:#E2DAC8"></div><figcaption>sm<br><code>8px</code></figcaption></figure><figure><div class="rad" style="border-radius:12px;background:#EAE2CF;border-color:#E2DAC8"></div><figcaption>md<br><code>12px</code></figcaption></figure><figure><div class="rad" style="border-radius:16px;background:#EAE2CF;border-color:#E2DAC8"></div><figcaption>lg<br><code>16px</code></figcaption></figure><figure><div class="rad" style="border-radius:999px;background:#EAE2CF;border-color:#E2DAC8"></div><figcaption>pill<br><code>999px</code></figcaption></figure></div>
+    <div class="sys-label">Spacing &mdash; 4 / 8 / 12 / 20 / 28 / 40 / 56 / 72</div><div class="sys-row spacing"><figure><div class="spc" style="width:4px;background:#2C5E4A"></div><figcaption>4</figcaption></figure><figure><div class="spc" style="width:8px;background:#2C5E4A"></div><figcaption>8</figcaption></figure><figure><div class="spc" style="width:12px;background:#2C5E4A"></div><figcaption>12</figcaption></figure><figure><div class="spc" style="width:20px;background:#2C5E4A"></div><figcaption>20</figcaption></figure><figure><div class="spc" style="width:28px;background:#2C5E4A"></div><figcaption>28</figcaption></figure><figure><div class="spc" style="width:40px;background:#2C5E4A"></div><figcaption>40</figcaption></figure><figure><div class="spc" style="width:56px;background:#2C5E4A"></div><figcaption>56</figcaption></figure><figure><div class="spc" style="width:72px;background:#2C5E4A"></div><figcaption>72</figcaption></figure></div>
+    <div class="sys-label">Elevation</div>
+    <div class="sys-row">
+      <figure><div class="elev" style="background:#FFFDF8;border:1px solid #E2DAC8;box-shadow:0 1px 2px rgba(58, 44, 18, 0.07), 0 6px 16px rgba(58, 44, 18, 0.06);border-radius:12px"></div><figcaption>raised</figcaption></figure>
+      <figure><div class="elev" style="background:#FFFDF8;border:1px solid #E2DAC8;box-shadow:0 12px 40px rgba(48, 38, 16, 0.22);border-radius:16px"></div><figcaption>overlay</figcaption></figure>
+    </div>
+    <p class="sys-note" style="color:#5B5647">Warm, low, paper-like. Two soft layers so cards sit on the page rather than float above it.</p>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="sys" style="background:#FFFFFF;color:#101214;border-color:#CDD3D9">
+    <div class="sys-label">Radius</div><div class="sys-row"><figure><div class="rad" style="border-radius:1px;background:#E8EAED;border-color:#CDD3D9"></div><figcaption>xs<br><code>1px</code></figcaption></figure><figure><div class="rad" style="border-radius:2px;background:#E8EAED;border-color:#CDD3D9"></div><figcaption>sm<br><code>2px</code></figcaption></figure><figure><div class="rad" style="border-radius:4px;background:#E8EAED;border-color:#CDD3D9"></div><figcaption>md<br><code>4px</code></figcaption></figure><figure><div class="rad" style="border-radius:6px;background:#E8EAED;border-color:#CDD3D9"></div><figcaption>lg<br><code>6px</code></figcaption></figure><figure><div class="rad" style="border-radius:2px;background:#E8EAED;border-color:#CDD3D9"></div><figcaption>pill<br><code>2px</code></figcaption></figure></div>
+    <div class="sys-label">Spacing &mdash; 4 / 8 / 12 / 16 / 24 / 32 / 40 / 56</div><div class="sys-row spacing"><figure><div class="spc" style="width:4px;background:#A8521C"></div><figcaption>4</figcaption></figure><figure><div class="spc" style="width:8px;background:#A8521C"></div><figcaption>8</figcaption></figure><figure><div class="spc" style="width:12px;background:#A8521C"></div><figcaption>12</figcaption></figure><figure><div class="spc" style="width:16px;background:#A8521C"></div><figcaption>16</figcaption></figure><figure><div class="spc" style="width:24px;background:#A8521C"></div><figcaption>24</figcaption></figure><figure><div class="spc" style="width:32px;background:#A8521C"></div><figcaption>32</figcaption></figure><figure><div class="spc" style="width:40px;background:#A8521C"></div><figcaption>40</figcaption></figure><figure><div class="spc" style="width:56px;background:#A8521C"></div><figcaption>56</figcaption></figure></div>
+    <div class="sys-label">Elevation</div>
+    <div class="sys-row">
+      <figure><div class="elev" style="background:#FFFFFF;border:1px solid #CDD3D9;box-shadow:none;border-radius:4px"></div><figcaption>raised</figcaption></figure>
+      <figure><div class="elev" style="background:#FFFFFF;border:1px solid #CDD3D9;box-shadow:0 0 0 1px rgba(16, 18, 20, 0.1), 0 16px 48px rgba(16, 18, 20, 0.2);border-radius:6px"></div><figcaption>overlay</figcaption></figure>
+    </div>
+    <p class="sys-note" style="color:#565D65">No shadows in the chassis. Depth is tone: bg → surface → elevated, each separated by a 1px border.</p>
+  </div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Search screen — light</h2><p>The screen that matters: someone between rounds looking something up fast.</p></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="phone" style="background:#F7F6F2;color:#151C24;--brd:#DCD9D0">
+    <div class="p-status" style="color:#151C24;font-family:'IBM Plex Sans'">
+      <span>9:41</span>
+      <span class="p-status-r">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+        <svg width="24" height="11" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="8" rx="1.7" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
+      </span>
+    </div>
+
+    <div class="p-head" style="background:#FFFFFF;border-bottom:1px solid #DCD9D0">
+      <div class="p-head-top">
+        <span class="p-title" style="font-family:'IBM Plex Sans';color:#151C24">Mat&#8202;Notes</span>
+        <span class="p-filter" style="color:#1F4B8E;font-family:'IBM Plex Mono';border:1px solid #1F4B8E;border-radius:3px">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>3</span>
+      </div>
+      <div class="p-search" style="background:#EFEDE7;border:1px solid #DCD9D0;border-radius:5px">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#4F5A66" stroke-width="1.9" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+        <span style="font-family:'IBM Plex Sans';color:#151C24">triangle</span>
+        <span class="p-caret" style="background:#1F4B8E"></span>
+      </div>
+    </div>
+
+    <div class="p-body">
+      <div class="p-chips"><span class="p-chip" style="border:1px solid #DCD9D0;color:#4F5A66;border-radius:999px;font-family:'IBM Plex Sans'">
+        Closed guard<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#4F5A66" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #DCD9D0;color:#4F5A66;border-radius:999px;font-family:'IBM Plex Sans'">
+        Submissions<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#4F5A66" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #DCD9D0;color:#4F5A66;border-radius:999px;font-family:'IBM Plex Sans'">
+        Fundamental<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#4F5A66" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span></div>
+      <div class="p-count" style="color:#4F5A66;font-family:'IBM Plex Mono'">13 results</div>
+      <div class="p-list" style="background:#FFFFFF;border-top:1px solid #DCD9D0;border-bottom:1px solid #DCD9D0;box-shadow:none"><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Triangle choke</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Submission</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Fundamental</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Arm triangle choke</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Mount · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Submission</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Body triangle</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Back control · Back</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Control</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Triangle entry reps</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F5F6E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Reps</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Armbar to triangle to omoplata</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F5F6E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Chain</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Omoplata</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Submission</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">S-mount</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Mount · Mount</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Position</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Advanced</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Spider guard</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Spider guard · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Position</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #DCD9D0">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#151C24">Saddle</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#4F5A66">Leg entanglement · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#1F4B8E;color:#FFFFFF;border-radius:2px;font-family:'IBM Plex Mono'">Position</span>
+        <span class="p-diff" style="color:#4F5A66;font-family:'IBM Plex Mono'">Advanced</span>
+      </div>
+    </div></div>
+    </div>
+
+    <div class="p-tabbar" style="background:#FFFFFF;border-top:1px solid #DCD9D0"><div class="p-tab" style="color:#1F4B8E;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7a5 5 0 1 0 7 7 5 5 0 0 0-7-7zM14.5 14.5L19 19"/></svg>
+        <span>Search</span></div><div class="p-tab" style="color:#4F5A66;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12M4 11h12M4 16h8"/></svg>
+        <span>Routines</span></div><div class="p-tab" style="color:#4F5A66;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h10v14l-5-3.5L6 18z"/></svg>
+        <span>Favorites</span></div><div class="p-tab" style="color:#4F5A66;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 9v5M10 6.5v.6"/></svg>
+        <span>About</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="phone" style="background:#FBF7EF;color:#22201A;--brd:#E2DAC8">
+    <div class="p-status" style="color:#22201A;font-family:'Source Sans 3'">
+      <span>9:41</span>
+      <span class="p-status-r">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+        <svg width="24" height="11" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="8" rx="1.7" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
+      </span>
+    </div>
+
+    <div class="p-head" style="background:#FFFDF8;border-bottom:1px solid #E2DAC8">
+      <div class="p-head-top">
+        <span class="p-title" style="font-family:'Source Serif 4';color:#22201A">Mat&#8202;Notes</span>
+        <span class="p-filter" style="color:#2C5E4A;font-family:'Source Sans 3';border:1px solid #2C5E4A;border-radius:8px">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>3</span>
+      </div>
+      <div class="p-search" style="background:#F4EEE0;border:1px solid #E2DAC8;border-radius:12px">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#5B5647" stroke-width="1.9" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+        <span style="font-family:'Source Sans 3';color:#22201A">triangle</span>
+        <span class="p-caret" style="background:#2C5E4A"></span>
+      </div>
+    </div>
+
+    <div class="p-body">
+      <div class="p-chips"><span class="p-chip" style="border:1px solid #E2DAC8;color:#5B5647;border-radius:999px;font-family:'Source Sans 3'">
+        Closed guard<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#5B5647" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #E2DAC8;color:#5B5647;border-radius:999px;font-family:'Source Sans 3'">
+        Submissions<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#5B5647" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #E2DAC8;color:#5B5647;border-radius:999px;font-family:'Source Sans 3'">
+        Fundamental<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#5B5647" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span></div>
+      <div class="p-count" style="color:#5B5647;font-family:'Source Sans 3'">13 results</div>
+      <div class="p-list" style="background:#FFFDF8;border-top:1px solid #E2DAC8;border-bottom:1px solid #E2DAC8;box-shadow:0 1px 2px rgba(58, 44, 18, 0.07), 0 6px 16px rgba(58, 44, 18, 0.06)"><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Triangle choke</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Submission</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Fundamental</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Arm triangle choke</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Mount · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Submission</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Body triangle</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Back control · Back</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Control</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Triangle entry reps</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#7A5A0E;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Reps</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Armbar to triangle to omoplata</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#7A5A0E;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Chain</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Omoplata</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Submission</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">S-mount</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Mount · Mount</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Position</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Advanced</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Spider guard</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Spider guard · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Position</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #E2DAC8">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#22201A">Saddle</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#5B5647">Leg entanglement · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2C5E4A;color:#FFFFFF;border-radius:4px;font-family:'Source Sans 3'">Position</span>
+        <span class="p-diff" style="color:#5B5647;font-family:'Source Sans 3'">Advanced</span>
+      </div>
+    </div></div>
+    </div>
+
+    <div class="p-tabbar" style="background:#FFFDF8;border-top:1px solid #E2DAC8"><div class="p-tab" style="color:#2C5E4A;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7a5 5 0 1 0 7 7 5 5 0 0 0-7-7zM14.5 14.5L19 19"/></svg>
+        <span>Search</span></div><div class="p-tab" style="color:#5B5647;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12M4 11h12M4 16h8"/></svg>
+        <span>Routines</span></div><div class="p-tab" style="color:#5B5647;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h10v14l-5-3.5L6 18z"/></svg>
+        <span>Favorites</span></div><div class="p-tab" style="color:#5B5647;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 9v5M10 6.5v.6"/></svg>
+        <span>About</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="phone" style="background:#F2F3F5;color:#101214;--brd:#CDD3D9">
+    <div class="p-status" style="color:#101214;font-family:'Inter'">
+      <span>9:41</span>
+      <span class="p-status-r">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+        <svg width="24" height="11" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="8" rx="1.7" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
+      </span>
+    </div>
+
+    <div class="p-head" style="background:#FFFFFF;border-bottom:1px solid #CDD3D9">
+      <div class="p-head-top">
+        <span class="p-title" style="font-family:'Inter';color:#101214">Mat&#8202;Notes</span>
+        <span class="p-filter" style="color:#A8521C;font-family:'Inter';border:1px solid #A8521C;border-radius:2px">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>3</span>
+      </div>
+      <div class="p-search" style="background:#F2F3F5;border:1px solid #CDD3D9;border-radius:4px">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#565D65" stroke-width="1.9" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+        <span style="font-family:'Inter';color:#101214">triangle</span>
+        <span class="p-caret" style="background:#A8521C"></span>
+      </div>
+    </div>
+
+    <div class="p-body">
+      <div class="p-chips"><span class="p-chip" style="border:1px solid #CDD3D9;color:#565D65;border-radius:2px;font-family:'Inter'">
+        Closed guard<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#565D65" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #CDD3D9;color:#565D65;border-radius:2px;font-family:'Inter'">
+        Submissions<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#565D65" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #CDD3D9;color:#565D65;border-radius:2px;font-family:'Inter'">
+        Fundamental<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#565D65" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span></div>
+      <div class="p-count" style="color:#565D65;font-family:'Inter'">13 results</div>
+      <div class="p-list" style="background:#FFFFFF;border-top:1px solid #CDD3D9;border-bottom:1px solid #CDD3D9;box-shadow:none"><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Triangle choke</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Submission</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Fundamental</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Arm triangle choke</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Mount · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Submission</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Body triangle</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Back control · Back</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Control</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Triangle entry reps</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2A5C8A;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Reps</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Armbar to triangle to omoplata</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#2A5C8A;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Chain</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Omoplata</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Submission</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">S-mount</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Mount · Mount</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Position</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Advanced</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Spider guard</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Spider guard · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Position</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #CDD3D9">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#101214">Saddle</div>
+        <div class="p-meta" style="font-family:'Inter';color:#565D65">Leg entanglement · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#A8521C;color:#FFFFFF;border-radius:1px;font-family:'Inter'">Position</span>
+        <span class="p-diff" style="color:#565D65;font-family:'Inter'">Advanced</span>
+      </div>
+    </div></div>
+    </div>
+
+    <div class="p-tabbar" style="background:#FFFFFF;border-top:1px solid #CDD3D9"><div class="p-tab" style="color:#A8521C;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7a5 5 0 1 0 7 7 5 5 0 0 0-7-7zM14.5 14.5L19 19"/></svg>
+        <span>Search</span></div><div class="p-tab" style="color:#565D65;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12M4 11h12M4 16h8"/></svg>
+        <span>Routines</span></div><div class="p-tab" style="color:#565D65;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h10v14l-5-3.5L6 18z"/></svg>
+        <span>Favorites</span></div><div class="p-tab" style="color:#565D65;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 9v5M10 6.5v.6"/></svg>
+        <span>About</span></div></div>
+  </div></div></div>
+  </section>
+
+
+  <section class="band ">
+    <div class="band-head"><h2>Search screen — dark</h2></div>
+    <div class="band-grid"><div class="cell"><div class="cell-tag">Blueprint</div><div class="phone" style="background:#11161C;color:#E6EAF0;--brd:#2C3742">
+    <div class="p-status" style="color:#E6EAF0;font-family:'IBM Plex Sans'">
+      <span>9:41</span>
+      <span class="p-status-r">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+        <svg width="24" height="11" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="8" rx="1.7" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
+      </span>
+    </div>
+
+    <div class="p-head" style="background:#1A2129;border-bottom:1px solid #2C3742">
+      <div class="p-head-top">
+        <span class="p-title" style="font-family:'IBM Plex Sans';color:#E6EAF0">Mat&#8202;Notes</span>
+        <span class="p-filter" style="color:#8FBCF2;font-family:'IBM Plex Mono';border:1px solid #8FBCF2;border-radius:3px">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>3</span>
+      </div>
+      <div class="p-search" style="background:#222B35;border:1px solid #2C3742;border-radius:5px">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#9EABB9" stroke-width="1.9" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+        <span style="font-family:'IBM Plex Sans';color:#E6EAF0">triangle</span>
+        <span class="p-caret" style="background:#8FBCF2"></span>
+      </div>
+    </div>
+
+    <div class="p-body">
+      <div class="p-chips"><span class="p-chip" style="border:1px solid #2C3742;color:#9EABB9;border-radius:999px;font-family:'IBM Plex Sans'">
+        Closed guard<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#9EABB9" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #2C3742;color:#9EABB9;border-radius:999px;font-family:'IBM Plex Sans'">
+        Submissions<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#9EABB9" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #2C3742;color:#9EABB9;border-radius:999px;font-family:'IBM Plex Sans'">
+        Fundamental<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#9EABB9" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span></div>
+      <div class="p-count" style="color:#9EABB9;font-family:'IBM Plex Mono'">13 results</div>
+      <div class="p-list" style="background:#1A2129;border-top:1px solid #2C3742;border-bottom:1px solid #2C3742;box-shadow:none"><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Triangle choke</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Submission</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Fundamental</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Arm triangle choke</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Mount · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Submission</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Body triangle</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Back control · Back</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Control</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Triangle entry reps</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#6FC5D4;color:#06181C;border-radius:2px;font-family:'IBM Plex Mono'">Reps</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Armbar to triangle to omoplata</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#6FC5D4;color:#06181C;border-radius:2px;font-family:'IBM Plex Mono'">Chain</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Omoplata</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Submission</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">S-mount</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Mount · Mount</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Position</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Advanced</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Spider guard</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Spider guard · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Position</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2C3742">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'IBM Plex Sans';color:#E6EAF0">Saddle</div>
+        <div class="p-meta" style="font-family:'IBM Plex Sans';color:#9EABB9">Leg entanglement · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#8FBCF2;color:#0B1520;border-radius:2px;font-family:'IBM Plex Mono'">Position</span>
+        <span class="p-diff" style="color:#9EABB9;font-family:'IBM Plex Mono'">Advanced</span>
+      </div>
+    </div></div>
+    </div>
+
+    <div class="p-tabbar" style="background:#1A2129;border-top:1px solid #2C3742"><div class="p-tab" style="color:#8FBCF2;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7a5 5 0 1 0 7 7 5 5 0 0 0-7-7zM14.5 14.5L19 19"/></svg>
+        <span>Search</span></div><div class="p-tab" style="color:#9EABB9;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12M4 11h12M4 16h8"/></svg>
+        <span>Routines</span></div><div class="p-tab" style="color:#9EABB9;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h10v14l-5-3.5L6 18z"/></svg>
+        <span>Favorites</span></div><div class="p-tab" style="color:#9EABB9;font-family:'IBM Plex Mono'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 9v5M10 6.5v.6"/></svg>
+        <span>About</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Field Guide</div><div class="phone" style="background:#161913;color:#EDE7D8;--brd:#343A2C">
+    <div class="p-status" style="color:#EDE7D8;font-family:'Source Sans 3'">
+      <span>9:41</span>
+      <span class="p-status-r">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+        <svg width="24" height="11" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="8" rx="1.7" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
+      </span>
+    </div>
+
+    <div class="p-head" style="background:#1E221A;border-bottom:1px solid #343A2C">
+      <div class="p-head-top">
+        <span class="p-title" style="font-family:'Source Serif 4';color:#EDE7D8">Mat&#8202;Notes</span>
+        <span class="p-filter" style="color:#93CDAC;font-family:'Source Sans 3';border:1px solid #93CDAC;border-radius:8px">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>3</span>
+      </div>
+      <div class="p-search" style="background:#282D22;border:1px solid #343A2C;border-radius:12px">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#ABA895" stroke-width="1.9" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+        <span style="font-family:'Source Sans 3';color:#EDE7D8">triangle</span>
+        <span class="p-caret" style="background:#93CDAC"></span>
+      </div>
+    </div>
+
+    <div class="p-body">
+      <div class="p-chips"><span class="p-chip" style="border:1px solid #343A2C;color:#ABA895;border-radius:999px;font-family:'Source Sans 3'">
+        Closed guard<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#ABA895" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #343A2C;color:#ABA895;border-radius:999px;font-family:'Source Sans 3'">
+        Submissions<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#ABA895" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #343A2C;color:#ABA895;border-radius:999px;font-family:'Source Sans 3'">
+        Fundamental<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#ABA895" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span></div>
+      <div class="p-count" style="color:#ABA895;font-family:'Source Sans 3'">13 results</div>
+      <div class="p-list" style="background:#1E221A;border-top:1px solid #343A2C;border-bottom:1px solid #343A2C;box-shadow:none"><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Triangle choke</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Submission</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Fundamental</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Arm triangle choke</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Mount · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Submission</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Body triangle</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Back control · Back</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Control</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Triangle entry reps</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#DCBD6D;color:#1C1503;border-radius:4px;font-family:'Source Sans 3'">Reps</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Armbar to triangle to omoplata</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#DCBD6D;color:#1C1503;border-radius:4px;font-family:'Source Sans 3'">Chain</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Omoplata</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Submission</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">S-mount</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Mount · Mount</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Position</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Advanced</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Spider guard</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Spider guard · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Position</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #343A2C">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Source Serif 4';color:#EDE7D8">Saddle</div>
+        <div class="p-meta" style="font-family:'Source Sans 3';color:#ABA895">Leg entanglement · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#93CDAC;color:#07190F;border-radius:4px;font-family:'Source Sans 3'">Position</span>
+        <span class="p-diff" style="color:#ABA895;font-family:'Source Sans 3'">Advanced</span>
+      </div>
+    </div></div>
+    </div>
+
+    <div class="p-tabbar" style="background:#1E221A;border-top:1px solid #343A2C"><div class="p-tab" style="color:#93CDAC;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7a5 5 0 1 0 7 7 5 5 0 0 0-7-7zM14.5 14.5L19 19"/></svg>
+        <span>Search</span></div><div class="p-tab" style="color:#ABA895;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12M4 11h12M4 16h8"/></svg>
+        <span>Routines</span></div><div class="p-tab" style="color:#ABA895;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h10v14l-5-3.5L6 18z"/></svg>
+        <span>Favorites</span></div><div class="p-tab" style="color:#ABA895;font-family:'Source Sans 3'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 9v5M10 6.5v.6"/></svg>
+        <span>About</span></div></div>
+  </div></div><div class="cell"><div class="cell-tag">Instrument</div><div class="phone" style="background:#0E0F11;color:#F0F2F4;--brd:#2A2E33">
+    <div class="p-status" style="color:#F0F2F4;font-family:'Inter'">
+      <span>9:41</span>
+      <span class="p-status-r">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+        <svg width="24" height="11" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="8" rx="1.7" fill="currentColor"/><path d="M23.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
+      </span>
+    </div>
+
+    <div class="p-head" style="background:#17191C;border-bottom:1px solid #2A2E33">
+      <div class="p-head-top">
+        <span class="p-title" style="font-family:'Inter';color:#F0F2F4">Mat&#8202;Notes</span>
+        <span class="p-filter" style="color:#F2A03F;font-family:'Inter';border:1px solid #F2A03F;border-radius:2px">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>3</span>
+      </div>
+      <div class="p-search" style="background:#202327;border:1px solid #2A2E33;border-radius:4px">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#9BA3AB" stroke-width="1.9" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+        <span style="font-family:'Inter';color:#F0F2F4">triangle</span>
+        <span class="p-caret" style="background:#F2A03F"></span>
+      </div>
+    </div>
+
+    <div class="p-body">
+      <div class="p-chips"><span class="p-chip" style="border:1px solid #2A2E33;color:#9BA3AB;border-radius:2px;font-family:'Inter'">
+        Closed guard<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#9BA3AB" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #2A2E33;color:#9BA3AB;border-radius:2px;font-family:'Inter'">
+        Submissions<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#9BA3AB" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="p-chip" style="border:1px solid #2A2E33;color:#9BA3AB;border-radius:2px;font-family:'Inter'">
+        Fundamental<svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="#9BA3AB" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg></span></div>
+      <div class="p-count" style="color:#9BA3AB;font-family:'Inter'">13 results</div>
+      <div class="p-list" style="background:#17191C;border-top:1px solid #2A2E33;border-bottom:1px solid #2A2E33;box-shadow:none"><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Triangle choke</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Submission</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Fundamental</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Arm triangle choke</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Mount · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Submission</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Body triangle</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Back control · Back</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Control</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Triangle entry reps</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#7FB6E8;color:#05141F;border-radius:1px;font-family:'Inter'">Reps</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Armbar to triangle to omoplata</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Closed guard · Submissions · 8 min</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#7FB6E8;color:#05141F;border-radius:1px;font-family:'Inter'">Chain</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Omoplata</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Closed guard · Submissions</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Submission</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">S-mount</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Mount · Mount</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Position</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Advanced</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Spider guard</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Spider guard · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Position</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Intermediate</span>
+      </div>
+    </div><div class="p-row" style="border-bottom:1px solid #2A2E33">
+      <div class="p-row-main">
+        <div class="p-name" style="font-family:'Inter';color:#F0F2F4">Saddle</div>
+        <div class="p-meta" style="font-family:'Inter';color:#9BA3AB">Leg entanglement · Guard</div>
+      </div>
+      <div class="p-row-end">
+        <span class="p-badge" style="background:#F2A03F;color:#1C1000;border-radius:1px;font-family:'Inter'">Position</span>
+        <span class="p-diff" style="color:#9BA3AB;font-family:'Inter'">Advanced</span>
+      </div>
+    </div></div>
+    </div>
+
+    <div class="p-tabbar" style="background:#17191C;border-top:1px solid #2A2E33"><div class="p-tab" style="color:#F2A03F;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7a5 5 0 1 0 7 7 5 5 0 0 0-7-7zM14.5 14.5L19 19"/></svg>
+        <span>Search</span></div><div class="p-tab" style="color:#9BA3AB;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12M4 11h12M4 16h8"/></svg>
+        <span>Routines</span></div><div class="p-tab" style="color:#9BA3AB;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h10v14l-5-3.5L6 18z"/></svg>
+        <span>Favorites</span></div><div class="p-tab" style="color:#9BA3AB;font-family:'Inter'">
+        <svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 9v5M10 6.5v.6"/></svg>
+        <span>About</span></div></div>
+  </div></div></div>
+  </section>
+
+</div>
+</body>
+</html>

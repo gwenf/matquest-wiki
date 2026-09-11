@@ -13,7 +13,9 @@
     "typecheck": "vue-tsc --noEmit",
     "sync": "npm run build && cap sync",
     "data:build": "node scripts/build-data.mjs",
-    "data:check": "node scripts/build-data.mjs --check"
+    "data:check": "node scripts/build-data.mjs --check",
+    "design:check": "node design/check-contrast.mjs",
+    "design:directions": "node design/build-directions.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
@@ -33,10 +35,13 @@
     "vue-router": "^4.5.0"
   },
   "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
     "@capacitor/cli": "^6.2.0",
     "@vitejs/plugin-vue": "^5.2.1",
     "@vue/test-utils": "^2.4.6",
     "jsdom": "^25.0.1",
+    "playwright": "^1.63.0",
+    "sharp": "^0.35.4",
     "typescript": "^5.7.2",
     "vite": "^5.4.11",
     "vitest": "^2.1.8",

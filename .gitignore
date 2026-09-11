@@ -23,3 +23,6 @@ android/.idea/
 
 # Generated native assets are reproducible via @capacitor/assets
 assets/
+
+# Playwright browser downloads are not vendored
+/design/.cache
