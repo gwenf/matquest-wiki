@@ -1,0 +1,3850 @@
+[
+  {
+    "id": 1,
+    "slug": "tomoe-nage",
+    "name": "Tomoe nage",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A sacrifice throw where you fall backward while pulling your opponent over your head. You grab your opponent's belt or lapel and use your leg to sweep them over as you fall. This technique is effective when your opponent is pushing forward aggressively.",
+    "image_url": "/wiki-images/tomoe-nage.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Tomoe nage, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sacrifice throw where you fall backward while pulling your opponent over your head. You grab your opponent's belt or lapel and use your leg to sweep them over as you fall. This technique is effective when your opponent",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Tomoe Nage - Sacrifice Throw",
+        "url": "",
+        "description": "Basic tomoe nage technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Tomoe Nage for BJJ",
+        "url": "",
+        "description": "Tomoe nage applications in Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "sumi-gaeshi",
+    "name": "Sumi gaeshi",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A corner throw where you use your leg to sweep your opponent's leg while pulling them in the opposite direction. You step behind their leg and use your hip to lift and throw them over. This is particularly effective when your opponent is off-balance.",
+    "image_url": "/wiki-images/sumi-gaeshi.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Sumi gaeshi, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A corner throw where you use your leg to sweep your opponent's leg while pulling them in the opposite direction. You step behind their leg and use your hip to lift and throw them over. This is particularly effective when",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Sumi Gaeshi - Corner Throw",
+        "url": "",
+        "description": "Sumi gaeshi technique breakdown and timing"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Sumi Gaeshi Setup",
+        "url": "",
+        "description": "How to set up sumi gaeshi in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "osotogari",
+    "name": "Osotogari",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A major outer reap throw where you sweep your opponent's leg from the outside while pulling them backward. You step in close, hook your leg behind their leg, and use your hip and upper body to throw them. This is one of the most fundamental judo throws.",
+    "image_url": "/wiki-images/osotogari.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Osotogari, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A major outer reap throw where you sweep your opponent's leg from the outside while pulling them backward. You step in close, hook your leg behind their leg, and use your hip and upper body to throw them. This is one of ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Osotogari - Major Outer Reap",
+        "url": "",
+        "description": "Osotogari fundamentals and common mistakes"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Osotogari for BJJ",
+        "url": "",
+        "description": "Osotogari applications in Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "uchi-gari",
+    "name": "Ōuchi gari",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A major inner reap throw where you sweep your opponent's leg from the inside while pulling them backward. You step in and use your leg to hook and sweep their leg from the inside. This throw works well when your opponent is stepping forward.",
+    "image_url": "/wiki-images/uchi-gari.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ōuchi gari, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A major inner reap throw where you sweep your opponent's leg from the inside while pulling them backward. You step in and use your leg to hook and sweep their leg from the inside. This throw works well when your opponent",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ouchi Gari - Major Inner Reap",
+        "url": "",
+        "description": "Ouchi gari technique and timing"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ouchi Gari Setup",
+        "url": "",
+        "description": "How to set up ouchi gari in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "tani-otoshi",
+    "name": "Tani otoshi",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A valley drop throw where you drop to one knee while pulling your opponent over your leg. You step behind your opponent and drop down, using your leg as a barrier while pulling them over. This is effective as a counter to forward attacks.",
+    "image_url": "/wiki-images/tani-otoshi.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Tani otoshi, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A valley drop throw where you drop to one knee while pulling your opponent over your leg. You step behind your opponent and drop down, using your leg as a barrier while pulling them over. This is effective as a counter t",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Tani Otoshi - Valley Drop",
+        "url": "",
+        "description": "Tani otoshi technique and counter applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Tani Otoshi Counter",
+        "url": "",
+        "description": "Using tani otoshi as a counter in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "seoi-nage",
+    "name": "Seoi nage",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A shoulder throw where you load your opponent onto your back and throw them over your shoulder. You turn your back to your opponent, pull them onto your back, and use your hips and legs to throw them over. This is one of the most powerful judo throws.",
+    "image_url": "/wiki-images/seoi-nage.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Seoi nage, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A shoulder throw where you load your opponent onto your back and throw them over your shoulder. You turn your back to your opponent, pull them onto your back, and use your hips and legs to throw them over. This is one of",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Seoi Nage - Shoulder Throw",
+        "url": "",
+        "description": "Seoi nage fundamentals and variations"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Seoi Nage for BJJ",
+        "url": "",
+        "description": "Seoi nage applications in Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "guard-pulling",
+    "name": "Guard pulling",
+    "type": "guard pull",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A technique where you intentionally sit down and pull your opponent into your guard rather than attempting a takedown. This is common in BJJ competition when you want to avoid standing exchanges and go directly to ground work. You grab your opponent's sleeves or collar and sit down while pulling them forward.",
+    "image_url": "/wiki-images/guard-pulling.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Guard pulling, showing guard pull in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A technique where you intentionally sit down and pull your opponent into your guard rather than attempting a takedown. This is common in BJJ competition when you want to avoid standing exchanges and go directly to ground",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Guard Pulling Techniques",
+        "url": "",
+        "description": "How to pull guard effectively in BJJ"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Guard Pull Strategy",
+        "url": "",
+        "description": "When and how to pull guard in competition"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "double-leg",
+    "name": "Double leg",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A fundamental wrestling takedown where you shoot in and grab both of your opponent's legs, then drive forward to take them down. You level change, shoot in with your head up, wrap both arms around their legs, and drive through them. This is one of the most basic and effective takedowns.",
+    "image_url": "/wiki-images/double-leg.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Double leg, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A fundamental wrestling takedown where you shoot in and grab both of your opponent's legs, then drive forward to take them down. You level change, shoot in with your head up, wrap both arms around their legs, and drive t",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Double Leg Takedown",
+        "url": "",
+        "description": "Double leg takedown fundamentals"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Double Leg for BJJ",
+        "url": "",
+        "description": "Double leg takedown in Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "single-leg",
+    "name": "Single leg",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A wrestling takedown where you grab one of your opponent's legs and drive forward to take them down. You shoot in, grab one leg with both hands, and drive through them. This is often easier to set up than a double leg and can be very effective.",
+    "image_url": "/wiki-images/single-leg.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Single leg, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A wrestling takedown where you grab one of your opponent's legs and drive forward to take them down. You shoot in, grab one leg with both hands, and drive through them. This is often easier to set up than a double leg an",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Single Leg Takedown",
+        "url": "",
+        "description": "Single leg takedown technique and setups"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Single Leg Variations",
+        "url": "",
+        "description": "Different single leg takedown variations for BJJ"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "ankle-picks",
+    "name": "Ankle picks",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A takedown where you grab your opponent's ankle and pull it up while pushing them backward. You reach down, grab their ankle, and use your upper body to push them over. This is effective when your opponent is off-balance or when you can't get in for a leg attack.",
+    "image_url": "/wiki-images/ankle-picks.png",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ankle picks, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A takedown where you grab your opponent's ankle and pull it up while pushing them backward. You reach down, grab their ankle, and use your upper body to push them over. This is effective when your opponent is off-balance",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ankle Pick Takedown",
+        "url": "",
+        "description": "Ankle pick technique and timing"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ankle Pick Setup",
+        "url": "",
+        "description": "How to set up ankle picks in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "knee-tap",
+    "name": "Knee tap",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A takedown where you push down on your opponent's knee while pulling them forward. You reach down and push on their knee while using your other hand to pull them forward. This is effective when your opponent is in a low stance or when you can't get in for a leg attack.",
+    "image_url": "/wiki-images/knee-tap.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Knee tap, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A takedown where you push down on your opponent's knee while pulling them forward. You reach down and push on their knee while using your other hand to pull them forward. This is effective when your opponent is in a low ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Knee Tap Takedown",
+        "url": "",
+        "description": "Knee tap technique and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Knee Tap Setup",
+        "url": "",
+        "description": "Knee tap takedown in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "high-crotch",
+    "name": "High crotch",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A wrestling takedown where you reach under your opponent's arm and grab their leg high on the thigh. You duck under their arm, reach around their waist, and grab their leg high up. Then you drive forward and lift to take them down.",
+    "image_url": "/wiki-images/high-crotch.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of High crotch, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A wrestling takedown where you reach under your opponent's arm and grab their leg high on the thigh. You duck under their arm, reach around their waist, and grab their leg high up. Then you drive forward and lift to take",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "High Crotch Takedown",
+        "url": "",
+        "description": "High crotch technique and setups"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "High Crotch for BJJ",
+        "url": "",
+        "description": "High crotch takedown in Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "fireman-s-carry",
+    "name": "Fireman's carry",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A takedown where you lift your opponent onto your shoulders and throw them over. You duck under their arm, lift them up onto your shoulders, and then throw them over your head. This requires significant strength but can be very effective.",
+    "image_url": "/wiki-images/fireman-s-carry.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Fireman's carry, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A takedown where you lift your opponent onto your shoulders and throw them over. You duck under their arm, lift them up onto your shoulders, and then throw them over your head. This requires significant strength but can ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Fireman's Carry",
+        "url": "",
+        "description": "Fireman's carry technique and strength requirements"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Fireman's Carry Setup",
+        "url": "",
+        "description": "Fireman's carry in BJJ applications"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "triangle-choke-front",
+    "name": "Triangle choke (front)",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you trap your opponent's head and one arm between your legs while squeezing to cut off blood flow. You wrap your legs around their neck and arm, lock your ankles, and squeeze. This is one of the most fundamental BJJ submissions.",
+    "image_url": "/wiki-images/triangle-choke-front.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Triangle choke (front), showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you trap your opponent's head and one arm between your legs while squeezing to cut off blood flow. You wrap your legs around their neck and arm, lock your ankles, and squeeze. This is one of the most fundam",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Triangle Choke from Guard",
+        "url": "",
+        "description": "Basic triangle choke technique from closed guard"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Triangle Choke Fundamentals",
+        "url": "",
+        "description": "Triangle choke basics and common mistakes"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "triangle-choke-side",
+    "name": "Triangle choke (side)",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A variation of the triangle choke applied from side control or when your opponent is to your side. You position your legs to trap their head and arm from the side, then lock your ankles and squeeze. This requires different positioning than the front triangle.",
+    "image_url": "/wiki-images/triangle-choke-side.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Triangle choke (side), showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A variation of the triangle choke applied from side control or when your opponent is to your side. You position your legs to trap their head and arm from the side, then lock your ankles and squeeze. This requires differe",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Side Triangle Choke",
+        "url": "",
+        "description": "Triangle choke from side control position"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Side Triangle Setup",
+        "url": "",
+        "description": "How to set up side triangle choke"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "triangle-choke-back",
+    "name": "Triangle choke (back)",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A triangle choke applied when you're behind your opponent. You wrap your legs around their head and arm from behind, lock your ankles, and squeeze. This is often set up from back control or when your opponent is facing away from you.",
+    "image_url": "/wiki-images/triangle-choke-back.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Triangle choke (back), showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A triangle choke applied when you're behind your opponent. You wrap your legs around their head and arm from behind, lock your ankles, and squeeze. This is often set up from back control or when your opponent is facing a",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Back Triangle Choke",
+        "url": "",
+        "description": "Triangle choke from back control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Back Triangle Setup",
+        "url": "",
+        "description": "Setting up triangle choke from behind"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "arm-triangle-choke",
+    "name": "Arm triangle choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you trap your opponent's head and arm between your arm and body, then squeeze to cut off blood flow. You wrap your arm around their neck, trap their arm, and squeeze with your body. This is very effective from side control or mount.",
+    "image_url": "/wiki-images/arm-triangle-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Arm triangle choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you trap your opponent's head and arm between your arm and body, then squeeze to cut off blood flow. You wrap your arm around their neck, trap their arm, and squeeze with your body. This is very effective f",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Arm Triangle Choke",
+        "url": "",
+        "description": "Arm triangle choke technique from side control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Arm Triangle Setup",
+        "url": "",
+        "description": "How to set up arm triangle choke"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "gogoplata",
+    "name": "Gogoplata",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An advanced choke where you use your shin to choke your opponent. You place your shin across their neck and use your other leg to apply pressure. This is a very difficult technique that requires extreme flexibility and precise positioning.",
+    "image_url": "/wiki-images/gogoplata.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Gogoplata, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An advanced choke where you use your shin to choke your opponent. You place your shin across their neck and use your other leg to apply pressure. This is a very difficult technique that requires extreme flexibility and p",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Gogoplata Technique",
+        "url": "",
+        "description": "Gogoplata choke technique and flexibility requirements"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Gogoplata Setup",
+        "url": "",
+        "description": "How to set up gogoplata from guard"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "north-south-choke",
+    "name": "North south choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke applied from the north-south position where you use your arms to compress your opponent's neck. You position yourself perpendicular to your opponent and use your arms to create pressure on their neck. This is very effective when you have good control.",
+    "image_url": "/wiki-images/north-south-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of North south choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke applied from the north-south position where you use your arms to compress your opponent's neck. You position yourself perpendicular to your opponent and use your arms to create pressure on their neck. This is ver",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "North South Choke",
+        "url": "",
+        "description": "North south choke technique and positioning"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "North South Setup",
+        "url": "",
+        "description": "How to set up north south choke"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "anaconda-choke",
+    "name": "Anaconda choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you wrap your arm around your opponent's neck and arm, then use your other arm to apply pressure. You create a figure-four with your arms around their neck and squeeze. This is often set up from front headlock position.",
+    "image_url": "/wiki-images/anaconda-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Anaconda choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you wrap your arm around your opponent's neck and arm, then use your other arm to apply pressure. You create a figure-four with your arms around their neck and squeeze. This is often set up from front headl",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Anaconda Choke",
+        "url": "",
+        "description": "Anaconda choke technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Anaconda Setup",
+        "url": "",
+        "description": "Anaconda choke from front headlock"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "darce-choke",
+    "name": "Darce choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke similar to the anaconda but with opposite arm positioning. You wrap your arm around your opponent's neck and arm, then use your other arm to apply pressure. This is often set up from front headlock or when your opponent is turtled.",
+    "image_url": "/wiki-images/darce-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Darce choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke similar to the anaconda but with opposite arm positioning. You wrap your arm around your opponent's neck and arm, then use your other arm to apply pressure. This is often set up from front headlock or when your o",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Darce Choke",
+        "url": "",
+        "description": "Darce choke technique and variations"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Darce Setup",
+        "url": "",
+        "description": "How to set up darce choke"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "guillotine-choke",
+    "name": "Guillotine choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you wrap your arm around your opponent's neck and squeeze. You can apply this from various positions including standing, guard, or when your opponent is shooting in. It's one of the most fundamental chokes in BJJ.",
+    "image_url": "/wiki-images/guillotine-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Guillotine choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you wrap your arm around your opponent's neck and squeeze. You can apply this from various positions including standing, guard, or when your opponent is shooting in. It's one of the most fundamental chokes ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Guillotine Choke",
+        "url": "",
+        "description": "Guillotine choke fundamentals and variations"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Guillotine Setup",
+        "url": "",
+        "description": "Guillotine choke from different positions"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "sode-guruma-jime-ezequiel-choke",
+    "name": "Sode guruma jime (Ezequiel choke)",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your sleeves to apply pressure to your opponent's neck. You grab your own sleeve and use it to create pressure on their neck. This is often applied from mount or side control and is very effective with a gi.",
+    "image_url": "/wiki-images/sode-guruma-jime-ezequiel-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Sode guruma jime (Ezequiel choke), showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your sleeves to apply pressure to your opponent's neck. You grab your own sleeve and use it to create pressure on their neck. This is often applied from mount or side control and is very effective w",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ezequiel Choke",
+        "url": "",
+        "description": "Ezequiel choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ezequiel Setup",
+        "url": "",
+        "description": "How to set up Ezequiel choke from mount"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "rear-naked-choke-mata-le-o-hadaka-jime",
+    "name": "Rear naked choke (Mata Leão / Hadaka Jime)",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke applied from behind your opponent where you wrap your arm around their neck and squeeze. You position yourself behind them, wrap your arm around their neck, and use your other arm to apply pressure. This is one of the most effective chokes in BJJ.",
+    "image_url": "/wiki-images/rear-naked-choke-mata-le-o-hadaka-jime.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Rear naked choke (Mata Leão / Hadaka Jime), showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke applied from behind your opponent where you wrap your arm around their neck and squeeze. You position yourself behind them, wrap your arm around their neck, and use your other arm to apply pressure. This is one o",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Rear Naked Choke",
+        "url": "",
+        "description": "Rear naked choke technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Mata Leão Setup",
+        "url": "",
+        "description": "How to set up rear naked choke from back control"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "armbar",
+    "name": "Armbar",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A joint lock where you hyperextend your opponent's elbow by placing it between your legs and applying pressure. You control their arm, place their elbow against your hip, and use your legs and body to apply pressure. This is one of the most fundamental submissions in BJJ.",
+    "image_url": "/wiki-images/armbar.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Armbar, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A joint lock where you hyperextend your opponent's elbow by placing it between your legs and applying pressure. You control their arm, place their elbow against your hip, and use your legs and body to apply pressure. Thi",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Armbar from Guard",
+        "url": "",
+        "description": "Basic armbar technique from closed guard"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Armbar Fundamentals",
+        "url": "",
+        "description": "Armbar basics and common mistakes"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "straight-armlock",
+    "name": "Straight armlock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A joint lock that hyperextends the elbow joint by applying pressure in the opposite direction of the joint's natural movement. You control your opponent's arm and use leverage to apply pressure to their elbow. This is similar to an armbar but can be applied from different positions.",
+    "image_url": "/wiki-images/straight-armlock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Straight armlock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A joint lock that hyperextends the elbow joint by applying pressure in the opposite direction of the joint's natural movement. You control your opponent's arm and use leverage to apply pressure to their elbow. This is si",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Straight Armlock",
+        "url": "",
+        "description": "Straight armlock technique and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Straight Armlock Setup",
+        "url": "",
+        "description": "How to set up straight armlock"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "arm-crush",
+    "name": "Arm crush",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A joint lock where you apply pressure to your opponent's arm using your body weight and positioning. You trap their arm and use your body to apply crushing pressure. This can be very painful and effective when applied correctly.",
+    "image_url": "/wiki-images/arm-crush.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Arm crush, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A joint lock where you apply pressure to your opponent's arm using your body weight and positioning. You trap their arm and use your body to apply crushing pressure. This can be very painful and effective when applied co",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Arm Crush Technique",
+        "url": "",
+        "description": "Arm crush technique and pressure application"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Arm Crush Setup",
+        "url": "",
+        "description": "How to set up arm crush submissions"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "bicep-slicer",
+    "name": "Bicep slicer",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A joint lock where you apply pressure to your opponent's bicep using your legs or body. You trap their arm and use leverage to apply pressure to their bicep muscle. This can be very painful and is often used as a transition to other submissions.",
+    "image_url": "/wiki-images/bicep-slicer.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Bicep slicer, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A joint lock where you apply pressure to your opponent's bicep using your legs or body. You trap their arm and use leverage to apply pressure to their bicep muscle. This can be very painful and is often used as a transit",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Bicep Slicer",
+        "url": "",
+        "description": "Bicep slicer technique and legality"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Bicep Slicer Setup",
+        "url": "",
+        "description": "How to set up bicep slicer submissions"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "americana-ude-garami",
+    "name": "Americana (Ude garami)",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A shoulder lock where you control your opponent's arm and apply pressure to their shoulder joint. You grab their wrist, pull it across their body, and use your other arm to apply pressure. This is very effective from side control or mount.",
+    "image_url": "/wiki-images/americana-ude-garami.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Americana (Ude garami), showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A shoulder lock where you control your opponent's arm and apply pressure to their shoulder joint. You grab their wrist, pull it across their body, and use your other arm to apply pressure. This is very effective from sid",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Americana Technique",
+        "url": "",
+        "description": "Americana shoulder lock from side control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Americana Setup",
+        "url": "",
+        "description": "How to set up Americana from mount"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "mir-lock",
+    "name": "Mir Lock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A shoulder lock similar to the Americana but with different arm positioning. You control your opponent's arm and apply pressure to their shoulder joint using a different angle. This is named after Frank Mir who popularized the technique.",
+    "image_url": "/wiki-images/mir-lock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Mir Lock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A shoulder lock similar to the Americana but with different arm positioning. You control your opponent's arm and apply pressure to their shoulder joint using a different angle. This is named after Frank Mir who populariz",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Mir Lock Technique",
+        "url": "",
+        "description": "Mir Lock shoulder lock technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Mir Lock Setup",
+        "url": "",
+        "description": "How to set up Mir Lock submissions"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "kimura-gyaku-ude-garami",
+    "name": "Kimura (Gyaku ude garami)",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A shoulder lock where you control your opponent's arm and apply pressure to their shoulder joint. You grab their wrist, pull it behind their back, and use your other arm to apply pressure. This is one of the most effective shoulder locks in BJJ.",
+    "image_url": "/wiki-images/kimura-gyaku-ude-garami.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Kimura (Gyaku ude garami), showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A shoulder lock where you control your opponent's arm and apply pressure to their shoulder joint. You grab their wrist, pull it behind their back, and use your other arm to apply pressure. This is one of the most effecti",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Kimura Technique",
+        "url": "",
+        "description": "Kimura shoulder lock fundamentals"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Kimura Setup",
+        "url": "",
+        "description": "How to set up Kimura from various positions"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "omoplata",
+    "name": "Omoplata",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A shoulder lock where you use your leg to apply pressure to your opponent's shoulder. You control their arm, place your leg over their shoulder, and use your body weight to apply pressure. This is often set up from guard and can be very effective.",
+    "image_url": "/wiki-images/omoplata.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Omoplata, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A shoulder lock where you use your leg to apply pressure to your opponent's shoulder. You control their arm, place your leg over their shoulder, and use your body weight to apply pressure. This is often set up from guard",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Omoplata Technique",
+        "url": "",
+        "description": "Omoplata shoulder lock from guard"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Omoplata Setup",
+        "url": "",
+        "description": "How to set up omoplata from closed guard"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "wrist-lock",
+    "name": "Wrist lock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A joint lock that applies pressure to your opponent's wrist joint. You control their wrist and apply pressure in the opposite direction of the joint's natural movement. This can be very painful and is often used as a transition to other submissions.",
+    "image_url": "/wiki-images/wrist-lock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Wrist lock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A joint lock that applies pressure to your opponent's wrist joint. You control their wrist and apply pressure in the opposite direction of the joint's natural movement. This can be very painful and is often used as a tra",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Wrist Lock Technique",
+        "url": "",
+        "description": "Wrist lock technique and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Wrist Lock Setup",
+        "url": "",
+        "description": "How to set up wrist lock submissions"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "straight-ankle-lock",
+    "name": "Straight ankle lock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg lock that applies pressure to your opponent's ankle joint. You control their leg and apply pressure to their ankle using your arms and body. This is one of the most fundamental leg locks in BJJ and is legal in most competitions.",
+    "image_url": "/wiki-images/straight-ankle-lock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Straight ankle lock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg lock that applies pressure to your opponent's ankle joint. You control their leg and apply pressure to their ankle using your arms and body. This is one of the most fundamental leg locks in BJJ and is legal in most",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Straight Ankle Lock",
+        "url": "",
+        "description": "Straight ankle lock technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ankle Lock Fundamentals",
+        "url": "",
+        "description": "Ankle lock basics and common mistakes"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "heel-hook",
+    "name": "Heel hook",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg lock that applies pressure to your opponent's heel and ankle. You control their leg and use your arms to apply pressure to their heel. This is a very dangerous technique that can cause serious injury and is often restricted in competitions.",
+    "image_url": "/wiki-images/heel-hook.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Heel hook, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg lock that applies pressure to your opponent's heel and ankle. You control their leg and use your arms to apply pressure to their heel. This is a very dangerous technique that can cause serious injury and is often r",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Heel Hook Technique",
+        "url": "",
+        "description": "Heel hook technique and safety considerations"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Heel Hook Setup",
+        "url": "",
+        "description": "How to set up heel hook submissions safely"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "toe-hold",
+    "name": "Toe hold",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg lock that applies pressure to your opponent's foot and ankle. You control their foot and apply pressure to their toes and ankle. This can be very painful and is often used as a transition to other leg locks.",
+    "image_url": "/wiki-images/toe-hold.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Toe hold, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg lock that applies pressure to your opponent's foot and ankle. You control their foot and apply pressure to their toes and ankle. This can be very painful and is often used as a transition to other leg locks.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Toe Hold Technique",
+        "url": "",
+        "description": "Toe hold leg lock technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Toe Hold Setup",
+        "url": "",
+        "description": "How to set up toe hold submissions"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "kneebar",
+    "name": "Kneebar",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg lock that applies pressure to your opponent's knee joint. You control their leg and use your body to apply pressure to their knee. This is a very effective leg lock that can be applied from various positions.",
+    "image_url": "/wiki-images/kneebar.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Kneebar, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg lock that applies pressure to your opponent's knee joint. You control their leg and use your body to apply pressure to their knee. This is a very effective leg lock that can be applied from various positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Kneebar Technique",
+        "url": "",
+        "description": "Kneebar leg lock technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Kneebar Setup",
+        "url": "",
+        "description": "How to set up kneebar submissions"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "electric-chair-crotch-ripper",
+    "name": "Electric chair (Crotch ripper)",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg lock that applies pressure to your opponent's groin and inner thigh. You control their leg and use your body to apply pressure to their inner thigh. This can be very painful and is often used as a transition to other submissions.",
+    "image_url": "/wiki-images/electric-chair-crotch-ripper.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Electric chair (Crotch ripper), showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg lock that applies pressure to your opponent's groin and inner thigh. You control their leg and use your body to apply pressure to their inner thigh. This can be very painful and is often used as a transition to oth",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Electric Chair Technique",
+        "url": "",
+        "description": "Electric chair leg lock technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Electric Chair Setup",
+        "url": "",
+        "description": "How to set up electric chair submissions"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "can-opener-fisherman-s-crank",
+    "name": "Can opener (Fisherman's crank)",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A neck crank that applies pressure to your opponent's neck and spine. You control their head and apply pressure to their neck. This can be very dangerous and is often restricted in competitions due to the risk of injury.",
+    "image_url": "/wiki-images/can-opener-fisherman-s-crank.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Can opener (Fisherman's crank), showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A neck crank that applies pressure to your opponent's neck and spine. You control their head and apply pressure to their neck. This can be very dangerous and is often restricted in competitions due to the risk of injury.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Can Opener Technique",
+        "url": "",
+        "description": "Can opener neck crank technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Can Opener Setup",
+        "url": "",
+        "description": "How to set up can opener submissions"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "twister-wrestler-s-guillotine",
+    "name": "Twister (wrestler's guillotine)",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "Both",
+    "description": "A spine lock that applies pressure to your opponent's spine and neck. You control their body and apply pressure to their spine. This is a very dangerous technique that can cause serious injury and is often restricted in competitions.",
+    "image_url": "/wiki-images/twister-wrestler-s-guillotine.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Twister (wrestler's guillotine), showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A spine lock that applies pressure to your opponent's spine and neck. You control their body and apply pressure to their spine. This is a very dangerous technique that can cause serious injury and is often restricted in ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Twister Technique",
+        "url": "",
+        "description": "Twister spine lock technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Twister Setup",
+        "url": "",
+        "description": "How to set up twister submissions"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "slug": "boston-crab",
+    "name": "Boston crab",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "",
+    "origin": "",
+    "description": "A spine lock that applies pressure to your opponent's lower back and spine. You control their legs and apply pressure to their lower back. This is often used in professional wrestling but can be effective in BJJ as well.",
+    "image_url": "/wiki-images/boston-crab.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Boston crab, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A spine lock that applies pressure to your opponent's lower back and spine. You control their legs and apply pressure to their lower back. This is often used in professional wrestling but can be effective in BJJ as well.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Boston Crab Technique",
+        "url": "",
+        "description": "Boston crab spine lock technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Boston Crab Setup",
+        "url": "",
+        "description": "How to set up Boston crab submissions"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "slug": "spine-lock",
+    "name": "Spine lock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "",
+    "origin": "",
+    "description": "A joint lock that applies pressure to your opponent's spine. You control their body and apply pressure to their spine. This can be very dangerous and is often restricted in competitions due to the risk of serious injury.",
+    "image_url": "/wiki-images/spine-lock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Spine lock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A joint lock that applies pressure to your opponent's spine. You control their body and apply pressure to their spine. This can be very dangerous and is often restricted in competitions due to the risk of serious injury.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Spine Lock Technique",
+        "url": "",
+        "description": "Spine lock technique and safety"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Spine Lock Setup",
+        "url": "",
+        "description": "How to set up spine lock submissions safely"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "hip-bump-sweep",
+    "name": "Hip bump sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your hip to bump your opponent and sweep them over. You grab their collar, bridge your hips up, and use your legs to sweep them to the side. This is one of the most fundamental sweeps in BJJ.",
+    "image_url": "/wiki-images/hip-bump-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Hip bump sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your hip to bump your opponent and sweep them over. You grab their collar, bridge your hips up, and use your legs to sweep them to the side. This is one of the most fundamental swe",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Hip Bump Sweep",
+        "url": "",
+        "description": "Hip bump sweep from closed guard"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Hip Bump Setup",
+        "url": "",
+        "description": "How to set up hip bump sweep"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "slug": "scissor-sweep",
+    "name": "Scissor sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs in a scissoring motion to sweep your opponent. You place one leg across their body and use the other to sweep their legs out from under them. This is very effective when your opponent is trying to pass your guard.",
+    "image_url": "/wiki-images/scissor-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Scissor sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs in a scissoring motion to sweep your opponent. You place one leg across their body and use the other to sweep their legs out from under them. This is very effective when ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Scissor Sweep",
+        "url": "",
+        "description": "Scissor sweep technique from closed guard"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Scissor Sweep Setup",
+        "url": "",
+        "description": "How to set up scissor sweep"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "flower-sweep",
+    "name": "Flower sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a circular motion. You grab their sleeve, place your foot on their hip, and use your other leg to sweep them over. This is named for the flower-like motion of the sweep.",
+    "image_url": "/wiki-images/flower-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Flower sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a circular motion. You grab their sleeve, place your foot on their hip, and use your other leg to sweep them over. This is named for the flower-",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Flower Sweep",
+        "url": "",
+        "description": "Flower sweep technique and timing"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Flower Sweep Setup",
+        "url": "",
+        "description": "How to set up flower sweep"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "slug": "lumberjack-sweep",
+    "name": "Lumberjack sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to chop down your opponent like a lumberjack chopping a tree. You grab their collar, place your foot on their hip, and use your other leg to sweep them over. This is effective when your opponent is standing in your guard.",
+    "image_url": "/wiki-images/lumberjack-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Lumberjack sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to chop down your opponent like a lumberjack chopping a tree. You grab their collar, place your foot on their hip, and use your other leg to sweep them over. This is effe",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Lumberjack Sweep",
+        "url": "",
+        "description": "Lumberjack sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Lumberjack Setup",
+        "url": "",
+        "description": "How to set up lumberjack sweep"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "slug": "waiter-muscle-sweep",
+    "name": "Waiter/Muscle sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your arms to muscle your opponent over. You grab their collar and sleeve, then use your upper body strength to sweep them. This is effective when you have a strong grip and your opponent is off-balance.",
+    "image_url": "/wiki-images/waiter-muscle-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Waiter/Muscle sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your arms to muscle your opponent over. You grab their collar and sleeve, then use your upper body strength to sweep them. This is effective when you have a strong grip and your op",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Waiter Sweep",
+        "url": "",
+        "description": "Waiter/muscle sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Muscle Sweep Setup",
+        "url": "",
+        "description": "How to set up muscle sweep"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "balloon-sweep-helicopter-armbar",
+    "name": "Balloon sweep (helicopter armbar)",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard that can transition into an armbar. You grab your opponent's sleeve, place your foot on their hip, and use your other leg to sweep them over while maintaining control of their arm. This can lead directly to an armbar submission.",
+    "image_url": "/wiki-images/balloon-sweep-helicopter-armbar.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Balloon sweep (helicopter armbar), showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard that can transition into an armbar. You grab your opponent's sleeve, place your foot on their hip, and use your other leg to sweep them over while maintaining control of their arm. This can lead",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Balloon Sweep",
+        "url": "",
+        "description": "Balloon sweep and helicopter armbar"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Balloon Sweep Setup",
+        "url": "",
+        "description": "How to set up balloon sweep"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "slug": "100-sweep",
+    "name": "100% sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use both legs to sweep your opponent. You grab their collar and sleeve, then use both legs to sweep them over. This is called 100% because you use all your limbs in the sweep.",
+    "image_url": "/wiki-images/100-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of 100% sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use both legs to sweep your opponent. You grab their collar and sleeve, then use both legs to sweep them over. This is called 100% because you use all your limbs in the sweep.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "100% Sweep",
+        "url": "",
+        "description": "100% sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "100% Sweep Setup",
+        "url": "",
+        "description": "How to set up 100% sweep"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "omoplata-sweep",
+    "name": "Omoplata sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard that can transition into an omoplata submission. You grab your opponent's sleeve, place your foot on their hip, and use your other leg to sweep them while maintaining control of their arm. This can lead directly to an omoplata submission.",
+    "image_url": "/wiki-images/omoplata-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Omoplata sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard that can transition into an omoplata submission. You grab your opponent's sleeve, place your foot on their hip, and use your other leg to sweep them while maintaining control of their arm. This ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Omoplata Sweep",
+        "url": "",
+        "description": "Omoplata sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Omoplata Sweep Setup",
+        "url": "",
+        "description": "How to set up omoplata sweep"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "old-school-sweep",
+    "name": "Old school sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a traditional manner. You grab their collar and sleeve, then use your legs to sweep them over. This is called old school because it's one of the original sweeps in BJJ.",
+    "image_url": "/wiki-images/old-school-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Old school sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a traditional manner. You grab their collar and sleeve, then use your legs to sweep them over. This is called old school because it's one of the",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Old School Sweep",
+        "url": "",
+        "description": "Old school sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Old School Setup",
+        "url": "",
+        "description": "How to set up old school sweep"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "john-wayne-sweep",
+    "name": "John Wayne sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a dramatic fashion. You grab their collar and sleeve, then use your legs to sweep them over. This is named after John Wayne because of the dramatic nature of the sweep.",
+    "image_url": "/wiki-images/john-wayne-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of John Wayne sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a dramatic fashion. You grab their collar and sleeve, then use your legs to sweep them over. This is named after John Wayne because of the drama",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "John Wayne Sweep",
+        "url": "",
+        "description": "John Wayne sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "John Wayne Setup",
+        "url": "",
+        "description": "How to set up John Wayne sweep"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "pendulum-sweep",
+    "name": "Pendulum sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a pendulum-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying to pass your guard.",
+    "image_url": "/wiki-images/pendulum-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Pendulum sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a pendulum-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Pendulum Sweep",
+        "url": "",
+        "description": "Pendulum sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Pendulum Setup",
+        "url": "",
+        "description": "How to set up pendulum sweep"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "foot-grab-sweep",
+    "name": "Foot grab sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you grab your opponent's foot and use it to sweep them. You grab their ankle, then use your legs to sweep them over. This is effective when your opponent is standing in your guard.",
+    "image_url": "/wiki-images/foot-grab-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Foot grab sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you grab your opponent's foot and use it to sweep them. You grab their ankle, then use your legs to sweep them over. This is effective when your opponent is standing in your guard.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Foot Grab Sweep",
+        "url": "",
+        "description": "Foot grab sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Foot Grab Setup",
+        "url": "",
+        "description": "How to set up foot grab sweep"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "butterfly-sweep",
+    "name": "Butterfly sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from butterfly guard where you use your legs to sweep your opponent. You place your feet in their hips, grab their sleeves, and use your legs to sweep them over. This is one of the most effective sweeps from butterfly guard.",
+    "image_url": "/wiki-images/butterfly-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Butterfly sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from butterfly guard where you use your legs to sweep your opponent. You place your feet in their hips, grab their sleeves, and use your legs to sweep them over. This is one of the most effective sweeps from butt",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Butterfly Sweep",
+        "url": "",
+        "description": "Butterfly sweep from butterfly guard"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Butterfly Sweep Setup",
+        "url": "",
+        "description": "How to set up butterfly sweep"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "de-la-riva-sweep",
+    "name": "De La Riva sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from De La Riva guard where you use your legs to sweep your opponent. You hook your leg around their leg, grab their sleeve, and use your legs to sweep them over. This is one of the most effective sweeps from De La Riva guard.",
+    "image_url": "/wiki-images/de-la-riva-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of De La Riva sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from De La Riva guard where you use your legs to sweep your opponent. You hook your leg around their leg, grab their sleeve, and use your legs to sweep them over. This is one of the most effective sweeps from De ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "De La Riva Sweep",
+        "url": "",
+        "description": "De La Riva sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "De La Riva Setup",
+        "url": "",
+        "description": "How to set up De La Riva sweep"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "heel-grab-sweep",
+    "name": "Heel grab sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you grab your opponent's heel and use it to sweep them. You grab their heel, then use your legs to sweep them over. This is effective when your opponent is standing in your guard.",
+    "image_url": "/wiki-images/heel-grab-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Heel grab sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you grab your opponent's heel and use it to sweep them. You grab their heel, then use your legs to sweep them over. This is effective when your opponent is standing in your guard.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Heel Grab Sweep",
+        "url": "",
+        "description": "Heel grab sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Heel Grab Setup",
+        "url": "",
+        "description": "How to set up heel grab sweep"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "balloon-sweep",
+    "name": "Balloon sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a balloon-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying to pass your guard.",
+    "image_url": "/wiki-images/balloon-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Balloon sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a balloon-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying t",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Balloon Sweep",
+        "url": "",
+        "description": "Balloon sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Balloon Setup",
+        "url": "",
+        "description": "How to set up balloon sweep"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "tripod-sweep",
+    "name": "Tripod sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a tripod-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying to pass your guard.",
+    "image_url": "/wiki-images/tripod-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Tripod sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a tripod-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying to",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Tripod Sweep",
+        "url": "",
+        "description": "Tripod sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Tripod Setup",
+        "url": "",
+        "description": "How to set up tripod sweep"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "tomahawk-sweep",
+    "name": "Tomahawk sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "A sweep from closed guard where you use your legs to sweep your opponent in a tomahawk-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying to pass your guard.",
+    "image_url": "/wiki-images/tomahawk-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Tomahawk sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A sweep from closed guard where you use your legs to sweep your opponent in a tomahawk-like motion. You grab their collar and sleeve, then use your legs to sweep them over. This is effective when your opponent is trying ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Tomahawk Sweep",
+        "url": "",
+        "description": "Tomahawk sweep technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Tomahawk Setup",
+        "url": "",
+        "description": "How to set up tomahawk sweep"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "closed-guard",
+    "name": "Closed guard",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A fundamental guard position where you wrap your legs around your opponent's waist and lock your ankles together. This is one of the most basic and effective guard positions in BJJ, providing control and numerous submission and sweep opportunities.",
+    "image_url": "/wiki-images/closed-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Closed guard, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A fundamental guard position where you wrap your legs around your opponent's waist and lock your ankles together. This is one of the most basic and effective guard positions in BJJ, providing control and numerous submiss",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Closed Guard Basics",
+        "url": "",
+        "description": "Closed guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Closed Guard Setup",
+        "url": "",
+        "description": "How to establish and maintain closed guard"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "half-guard",
+    "name": "Half guard",
+    "type": "position",
+    "category": "position",
+    "advantage": "defensive",
+    "origin": "BJJ",
+    "description": "A guard position where you control one of your opponent's legs between your legs. This is often used as a defensive position when your opponent is trying to pass your guard, and it offers opportunities for sweeps and submissions.",
+    "image_url": "/wiki-images/half-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Half guard, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A guard position where you control one of your opponent's legs between your legs. This is often used as a defensive position when your opponent is trying to pass your guard, and it offers opportunities for sweeps and sub",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Half Guard Basics",
+        "url": "",
+        "description": "Half guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Half Guard Setup",
+        "url": "",
+        "description": "How to establish and use half guard"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "slug": "open-guard",
+    "name": "Open guard",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A guard position where your legs are not locked around your opponent. This includes various guard variations like butterfly guard, spider guard, and De La Riva guard. Open guard offers more mobility and attacking options than closed guard.",
+    "image_url": "/wiki-images/open-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Open guard, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A guard position where your legs are not locked around your opponent. This includes various guard variations like butterfly guard, spider guard, and De La Riva guard. Open guard offers more mobility and attacking options",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Open Guard Basics",
+        "url": "",
+        "description": "Open guard fundamentals and variations"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Open Guard Setup",
+        "url": "",
+        "description": "How to establish and use open guard"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "slug": "butterfly-guard",
+    "name": "Butterfly guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An open guard position where you place your feet in your opponent's hips and use your legs to control them. This guard is excellent for sweeps and transitions, and it's very effective for both gi and no-gi BJJ.",
+    "image_url": "/wiki-images/butterfly-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Butterfly guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An open guard position where you place your feet in your opponent's hips and use your legs to control them. This guard is excellent for sweeps and transitions, and it's very effective for both gi and no-gi BJJ.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Butterfly Guard Basics",
+        "url": "",
+        "description": "Butterfly guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Butterfly Guard Setup",
+        "url": "",
+        "description": "How to establish and use butterfly guard"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "spider-guard",
+    "name": "Spider guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An open guard position where you control your opponent's sleeves and place your feet on their biceps. This guard is very effective for controlling your opponent and setting up sweeps and submissions, especially in gi BJJ.",
+    "image_url": "/wiki-images/spider-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Spider guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An open guard position where you control your opponent's sleeves and place your feet on their biceps. This guard is very effective for controlling your opponent and setting up sweeps and submissions, especially in gi BJJ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Spider Guard Basics",
+        "url": "",
+        "description": "Spider guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Spider Guard Setup",
+        "url": "",
+        "description": "How to establish and use spider guard"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "squid-guard",
+    "name": "Squid guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "",
+    "origin": "BJJ",
+    "description": "An open guard position where you use your legs to control your opponent in a squid-like manner. This guard is effective for controlling your opponent and setting up sweeps and submissions.",
+    "image_url": "/wiki-images/squid-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Squid guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An open guard position where you use your legs to control your opponent in a squid-like manner. This guard is effective for controlling your opponent and setting up sweeps and submissions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Squid Guard Basics",
+        "url": "",
+        "description": "Squid guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Squid Guard Setup",
+        "url": "",
+        "description": "How to establish and use squid guard"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "slug": "lasso-guard",
+    "name": "Lasso guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An open guard position where you wrap your leg around your opponent's arm like a lasso. This guard is very effective for controlling your opponent and setting up sweeps and submissions, especially in gi BJJ.",
+    "image_url": "/wiki-images/lasso-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Lasso guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An open guard position where you wrap your leg around your opponent's arm like a lasso. This guard is very effective for controlling your opponent and setting up sweeps and submissions, especially in gi BJJ.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Lasso Guard Basics",
+        "url": "",
+        "description": "Lasso guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Lasso Guard Setup",
+        "url": "",
+        "description": "How to establish and use lasso guard"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "lapel-guard",
+    "name": "Lapel guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An open guard position where you use your opponent's lapel to control them. This guard is very effective for controlling your opponent and setting up sweeps and submissions, especially in gi BJJ.",
+    "image_url": "/wiki-images/lapel-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Lapel guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An open guard position where you use your opponent's lapel to control them. This guard is very effective for controlling your opponent and setting up sweeps and submissions, especially in gi BJJ.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Lapel Guard Basics",
+        "url": "",
+        "description": "Lapel guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Lapel Guard Setup",
+        "url": "",
+        "description": "How to establish and use lapel guard"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "slug": "de-la-riva-guard",
+    "name": "De la Riva guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An open guard position where you hook your leg around your opponent's leg and use your other leg to control them. This guard is very effective for sweeps and transitions, and it's named after Ricardo De La Riva.",
+    "image_url": "/wiki-images/de-la-riva-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of De la Riva guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An open guard position where you hook your leg around your opponent's leg and use your other leg to control them. This guard is very effective for sweeps and transitions, and it's named after Ricardo De La Riva.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "De La Riva Guard Basics",
+        "url": "",
+        "description": "De La Riva guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "De La Riva Setup",
+        "url": "",
+        "description": "How to establish and use De La Riva guard"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "slug": "guard-passing",
+    "name": "Guard passing",
+    "type": "technique",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "The act of getting past your opponent's guard to achieve a more dominant position. Guard passing is a fundamental skill in BJJ and includes various techniques like knee slice, leg drag, and torreando pass.",
+    "image_url": "/wiki-images/guard-passing.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Guard passing, showing technique in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: The act of getting past your opponent's guard to achieve a more dominant position. Guard passing is a fundamental skill in BJJ and includes various techniques like knee slice, leg drag, and torreando pass.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Guard Passing Basics",
+        "url": "",
+        "description": "Guard passing fundamentals and techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Guard Passing Setup",
+        "url": "",
+        "description": "How to pass various guard positions"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "slug": "side-control",
+    "name": "Side control",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A dominant position where you are perpendicular to your opponent and controlling them from the side. This position offers excellent control and numerous submission opportunities, including armbars, kimuras, and chokes.",
+    "image_url": "/wiki-images/side-control.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Side control, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A dominant position where you are perpendicular to your opponent and controlling them from the side. This position offers excellent control and numerous submission opportunities, including armbars, kimuras, and chokes.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Side Control Basics",
+        "url": "",
+        "description": "Side control fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Side Control Setup",
+        "url": "",
+        "description": "How to establish and maintain side control"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "slug": "kesa-gatame-scarf-hold",
+    "name": "Kesa-gatame (scarf hold)",
+    "type": "side control",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A side control position where you wrap your arm around your opponent's head and neck like a scarf. This position offers excellent control and can be used to transition to other positions or apply submissions. It's a fundamental judo hold.",
+    "image_url": "/wiki-images/kesa-gatame-scarf-hold.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Kesa-gatame (scarf hold), showing side control in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A side control position where you wrap your arm around your opponent's head and neck like a scarf. This position offers excellent control and can be used to transition to other positions or apply submissions. It's a fund",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Kesa Gatame Basics",
+        "url": "",
+        "description": "Kesa gatame fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Scarf Hold Setup",
+        "url": "",
+        "description": "How to establish and use scarf hold"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "slug": "mount",
+    "name": "Mount",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A dominant position where you sit on your opponent's chest with your legs on either side of their body. This is one of the most dominant positions in BJJ and offers numerous submission opportunities including armbars, chokes, and strikes.",
+    "image_url": "/wiki-images/mount.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Mount, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A dominant position where you sit on your opponent's chest with your legs on either side of their body. This is one of the most dominant positions in BJJ and offers numerous submission opportunities including armbars, ch",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Mount Position Basics",
+        "url": "",
+        "description": "Mount position fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Mount Setup",
+        "url": "",
+        "description": "How to establish and maintain mount"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "back-mount",
+    "name": "Back mount",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A dominant position where you are behind your opponent with your legs wrapped around their waist. This is one of the most dangerous positions in BJJ and offers excellent opportunities for rear naked chokes and other submissions.",
+    "image_url": "/wiki-images/back-mount.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Back mount, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A dominant position where you are behind your opponent with your legs wrapped around their waist. This is one of the most dangerous positions in BJJ and offers excellent opportunities for rear naked chokes and other subm",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Back Mount Basics",
+        "url": "",
+        "description": "Back mount fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Back Mount Setup",
+        "url": "",
+        "description": "How to establish and maintain back mount"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "north-south",
+    "name": "North south",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A position where you are perpendicular to your opponent with your head near their hips. This position offers good control and opportunities for submissions like north-south chokes and transitions to other positions.",
+    "image_url": "/wiki-images/north-south.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of North south, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A position where you are perpendicular to your opponent with your head near their hips. This position offers good control and opportunities for submissions like north-south chokes and transitions to other positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "North South Position",
+        "url": "",
+        "description": "North south position fundamentals"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "North South Setup",
+        "url": "",
+        "description": "How to establish and use north south position"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "slug": "knee-on-belly",
+    "name": "Knee-on-belly",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A position where you place your knee on your opponent's belly while controlling them. This position offers good control and can be used to transition to mount or apply pressure. It's also known as knee-on-stomach or knee-on-chest.",
+    "image_url": "/wiki-images/knee-on-belly.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Knee-on-belly, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A position where you place your knee on your opponent's belly while controlling them. This position offers good control and can be used to transition to mount or apply pressure. It's also known as knee-on-stomach or knee",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Knee on Belly Basics",
+        "url": "",
+        "description": "Knee on belly position fundamentals"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Knee on Belly Setup",
+        "url": "",
+        "description": "How to establish and use knee on belly"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "slug": "s-mount",
+    "name": "S-mount",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A variation of mount where you position yourself in an S-shape on your opponent's chest. This position offers excellent control and numerous submission opportunities, especially armbars and chokes. It's named for the S-like shape your body makes.",
+    "image_url": "/wiki-images/s-mount.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of S-mount, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A variation of mount where you position yourself in an S-shape on your opponent's chest. This position offers excellent control and numerous submission opportunities, especially armbars and chokes. It's named for the S-l",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "S-Mount Position",
+        "url": "",
+        "description": "S-mount position fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "S-Mount Setup",
+        "url": "",
+        "description": "How to establish and use S-mount"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "slug": "50-50",
+    "name": "50-50",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg entanglement position where both competitors have equal control over each other's legs. This position is often used in leg lock situations and requires careful technique to gain an advantage. It's called 50-50 because both people have equal control.",
+    "image_url": "/wiki-images/50-50.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of 50-50, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg entanglement position where both competitors have equal control over each other's legs. This position is often used in leg lock situations and requires careful technique to gain an advantage. It's called 50-50 beca",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "50-50 Position",
+        "url": "",
+        "description": "50-50 position fundamentals and leg locks"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "50-50 Setup",
+        "url": "",
+        "description": "How to establish and use 50-50 position"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "ashi-garami-single-leg-x",
+    "name": "Ashi garami (single leg X)",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg entanglement position where you control one of your opponent's legs with your legs in an X-shape. This position is excellent for leg locks and transitions. It's also known as single leg X guard.",
+    "image_url": "/wiki-images/ashi-garami-single-leg-x.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ashi garami (single leg X), showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg entanglement position where you control one of your opponent's legs with your legs in an X-shape. This position is excellent for leg locks and transitions. It's also known as single leg X guard.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ashi Garami Position",
+        "url": "",
+        "description": "Ashi garami fundamentals and leg locks"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Single Leg X Setup",
+        "url": "",
+        "description": "How to establish and use single leg X"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "saddle-honey-hole-411-inside-sankaku",
+    "name": "Saddle (Honey Hole/411/Inside Sankaku)",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A leg entanglement position where you control your opponent's leg between your legs in a saddle-like position. This position is excellent for leg locks, especially heel hooks. It has multiple names including honey hole, 411, and inside sankaku.",
+    "image_url": "/wiki-images/saddle-honey-hole-411-inside-sankaku.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Saddle (Honey Hole/411/Inside Sankaku), showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A leg entanglement position where you control your opponent's leg between your legs in a saddle-like position. This position is excellent for leg locks, especially heel hooks. It has multiple names including honey hole, ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Saddle Position",
+        "url": "",
+        "description": "Saddle position fundamentals and leg locks"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Honey Hole Setup",
+        "url": "",
+        "description": "How to establish and use saddle position"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "slug": "russian-cowboy",
+    "name": "Russian cowboy",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A position where you control your opponent's leg with your legs in a cowboy-like position. This position is effective for leg locks and transitions. It's named for the cowboy-like appearance of the leg positioning.",
+    "image_url": "/wiki-images/russian-cowboy.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Russian cowboy, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A position where you control your opponent's leg with your legs in a cowboy-like position. This position is effective for leg locks and transitions. It's named for the cowboy-like appearance of the leg positioning.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Russian Cowboy Position",
+        "url": "",
+        "description": "Russian cowboy position fundamentals"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Russian Cowboy Setup",
+        "url": "",
+        "description": "How to establish and use Russian cowboy"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "slug": "bow-and-arrow-choke",
+    "name": "Bow and arrow choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's lapel to apply pressure to their neck while controlling their body. You grab their lapel, pull it across their neck, and use your body to apply pressure. This is very effective with a gi and is named for the bow and arrow-like motion.",
+    "image_url": "/wiki-images/bow-and-arrow-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Bow and arrow choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's lapel to apply pressure to their neck while controlling their body. You grab their lapel, pull it across their neck, and use your body to apply pressure. This is very effective with ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Bow and Arrow Choke",
+        "url": "",
+        "description": "Bow and arrow choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Bow and Arrow Setup",
+        "url": "",
+        "description": "How to set up bow and arrow choke"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "slug": "baseball-choke",
+    "name": "Baseball choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's lapel to apply pressure to their neck in a baseball-like motion. You grab their lapel with both hands and pull it across their neck. This is very effective with a gi and is named for the baseball-like motion.",
+    "image_url": "/wiki-images/baseball-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Baseball choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's lapel to apply pressure to their neck in a baseball-like motion. You grab their lapel with both hands and pull it across their neck. This is very effective with a gi and is named for",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Baseball Choke",
+        "url": "",
+        "description": "Baseball choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Baseball Choke Setup",
+        "url": "",
+        "description": "How to set up baseball choke"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "slug": "cross-choke",
+    "name": "Cross choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you cross your arms to apply pressure to your opponent's neck. You grab their collar with both hands and cross your arms to create pressure. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/cross-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Cross choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you cross your arms to apply pressure to your opponent's neck. You grab their collar with both hands and cross your arms to create pressure. This is very effective with a gi and can be applied from various ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Cross Choke",
+        "url": "",
+        "description": "Cross choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Cross Choke Setup",
+        "url": "",
+        "description": "How to set up cross choke"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "slug": "clock-choke",
+    "name": "Clock choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's lapel to apply pressure to their neck in a clock-like motion. You grab their lapel and use your body to apply pressure. This is very effective with a gi and is named for the clock-like motion.",
+    "image_url": "/wiki-images/clock-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Clock choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's lapel to apply pressure to their neck in a clock-like motion. You grab their lapel and use your body to apply pressure. This is very effective with a gi and is named for the clock-li",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Clock Choke",
+        "url": "",
+        "description": "Clock choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Clock Choke Setup",
+        "url": "",
+        "description": "How to set up clock choke"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "slug": "paper-cutter-choke",
+    "name": "Paper cutter choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's lapel to apply pressure to their neck in a paper cutter-like motion. You grab their lapel and use your body to apply pressure. This is very effective with a gi and is named for the paper cutter-like motion.",
+    "image_url": "/wiki-images/paper-cutter-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Paper cutter choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's lapel to apply pressure to their neck in a paper cutter-like motion. You grab their lapel and use your body to apply pressure. This is very effective with a gi and is named for the p",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Paper Cutter Choke",
+        "url": "",
+        "description": "Paper cutter choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Paper Cutter Setup",
+        "url": "",
+        "description": "How to set up paper cutter choke"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "slug": "loop-choke",
+    "name": "Loop choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's lapel to create a loop around their neck. You grab their lapel and create a loop that applies pressure to their neck. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/loop-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Loop choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's lapel to create a loop around their neck. You grab their lapel and create a loop that applies pressure to their neck. This is very effective with a gi and can be applied from various",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Loop Choke",
+        "url": "",
+        "description": "Loop choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Loop Choke Setup",
+        "url": "",
+        "description": "How to set up loop choke"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "slug": "collar-choke",
+    "name": "Collar choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's collar to apply pressure to their neck. You grab their collar and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/collar-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Collar choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's collar to apply pressure to their neck. You grab their collar and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Collar Choke",
+        "url": "",
+        "description": "Collar choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Collar Choke Setup",
+        "url": "",
+        "description": "How to set up collar choke"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "slug": "lapel-choke",
+    "name": "Lapel choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's lapel to apply pressure to their neck. You grab their lapel and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/lapel-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Lapel choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's lapel to apply pressure to their neck. You grab their lapel and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Lapel Choke",
+        "url": "",
+        "description": "Lapel choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Lapel Choke Setup",
+        "url": "",
+        "description": "How to set up lapel choke"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "slug": "sleeve-choke",
+    "name": "Sleeve choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's sleeve to apply pressure to their neck. You grab their sleeve and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/sleeve-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Sleeve choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's sleeve to apply pressure to their neck. You grab their sleeve and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Sleeve Choke",
+        "url": "",
+        "description": "Sleeve choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Sleeve Choke Setup",
+        "url": "",
+        "description": "How to set up sleeve choke"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "slug": "belt-choke",
+    "name": "Belt choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's belt to apply pressure to their neck. You grab their belt and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/belt-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Belt choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's belt to apply pressure to their neck. You grab their belt and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Belt Choke",
+        "url": "",
+        "description": "Belt choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Belt Choke Setup",
+        "url": "",
+        "description": "How to set up belt choke"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "slug": "pants-choke",
+    "name": "Pants choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A choke where you use your opponent's pants to apply pressure to their neck. You grab their pants and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "image_url": "/wiki-images/pants-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Pants choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A choke where you use your opponent's pants to apply pressure to their neck. You grab their pants and use your body to apply pressure. This is very effective with a gi and can be applied from various positions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Pants Choke",
+        "url": "",
+        "description": "Pants choke technique with gi"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Pants Choke Setup",
+        "url": "",
+        "description": "How to set up pants choke"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "slug": "gi-choke",
+    "name": "Gi choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A general term for chokes that use the gi (uniform) to apply pressure to the neck. This includes various chokes like collar chokes, lapel chokes, and sleeve chokes. Gi chokes are very effective and can be applied from various positions.",
+    "image_url": "/wiki-images/gi-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Gi choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A general term for chokes that use the gi (uniform) to apply pressure to the neck. This includes various chokes like collar chokes, lapel chokes, and sleeve chokes. Gi chokes are very effective and can be applied from va",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Gi Choke Basics",
+        "url": "",
+        "description": "Gi choke fundamentals and techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Gi Choke Setup",
+        "url": "",
+        "description": "How to set up various gi chokes"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "slug": "no-gi-choke",
+    "name": "No-gi choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A general term for chokes that don't use the gi (uniform) to apply pressure to the neck. This includes various chokes like rear naked chokes, guillotine chokes, and arm triangle chokes. No-gi chokes are effective in both gi and no-gi BJJ.",
+    "image_url": "/wiki-images/no-gi-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of No-gi choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A general term for chokes that don't use the gi (uniform) to apply pressure to the neck. This includes various chokes like rear naked chokes, guillotine chokes, and arm triangle chokes. No-gi chokes are effective in both",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "No-Gi Choke Basics",
+        "url": "",
+        "description": "No-gi choke fundamentals and techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "No-Gi Choke Setup",
+        "url": "",
+        "description": "How to set up various no-gi chokes"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "slug": "harai-goshi",
+    "name": "Harai goshi",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A major hip throw where you use your hip to throw your opponent over. You step in close, place your hip against their hip, and use your leg to sweep them over. This is one of the most powerful judo throws and is very effective in BJJ.",
+    "image_url": "/wiki-images/harai-goshi.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Harai goshi, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A major hip throw where you use your hip to throw your opponent over. You step in close, place your hip against their hip, and use your leg to sweep them over. This is one of the most powerful judo throws and is very eff",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Harai Goshi",
+        "url": "",
+        "description": "Harai goshi hip throw technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Harai Goshi Setup",
+        "url": "",
+        "description": "How to set up harai goshi in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "slug": "judo-throws",
+    "name": "Judo throws",
+    "type": "group",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A collection of throwing techniques from judo that are effective in BJJ. These include various hip throws, leg throws, and sacrifice throws that can be used to take your opponent down and gain a dominant position.",
+    "image_url": "/wiki-images/judo-throws.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Judo throws, showing group in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A collection of throwing techniques from judo that are effective in BJJ. These include various hip throws, leg throws, and sacrifice throws that can be used to take your opponent down and gain a dominant position.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Judo Throws for BJJ",
+        "url": "",
+        "description": "Judo throws adapted for Brazilian Jiu-Jitsu"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Judo Throws Setup",
+        "url": "",
+        "description": "How to set up judo throws in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "slug": "clinch-work",
+    "name": "Clinch work",
+    "type": "setups",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "The art of controlling your opponent in close quarters to set up takedowns and other techniques. Clinch work includes various grips, ties, and control positions that are essential for effective takedowns in both wrestling and BJJ.",
+    "image_url": "/wiki-images/clinch-work.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Clinch work, showing setups in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: The art of controlling your opponent in close quarters to set up takedowns and other techniques. Clinch work includes various grips, ties, and control positions that are essential for effective takedowns in both wrestlin",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Clinch Work Basics",
+        "url": "",
+        "description": "Clinch work fundamentals and techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Clinch Work Setup",
+        "url": "",
+        "description": "How to use clinch work for takedowns"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "slug": "transitions-from-guard-to-mount-or-back-mount",
+    "name": "Transitions from guard to mount or back mount",
+    "type": "transition",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "Various techniques for transitioning from guard positions to more dominant positions like mount or back mount. These transitions are essential for advancing your position and setting up submissions in BJJ.",
+    "image_url": "/wiki-images/transitions-from-guard-to-mount-or-back-mount.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Transitions from guard to mount or back mount, showing transition in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: Various techniques for transitioning from guard positions to more dominant positions like mount or back mount. These transitions are essential for advancing your position and setting up submissions in BJJ.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Guard Transitions",
+        "url": "",
+        "description": "Transitions from guard to mount and back mount"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Guard Transition Setup",
+        "url": "",
+        "description": "How to transition from guard to dominant positions"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "slug": "arm-drag",
+    "name": "Arm drag",
+    "type": "setup",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "Both",
+    "description": "A technique where you grab your opponent's arm and pull it across their body to set up takedowns or position changes. The arm drag is effective in both wrestling and BJJ and can be used to create openings for other techniques.",
+    "image_url": "/wiki-images/arm-drag.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Arm drag, showing setup in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A technique where you grab your opponent's arm and pull it across their body to set up takedowns or position changes. The arm drag is effective in both wrestling and BJJ and can be used to create openings for other techn",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Arm Drag Technique",
+        "url": "",
+        "description": "Arm drag fundamentals and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Arm Drag Setup",
+        "url": "",
+        "description": "How to set up arm drags in BJJ"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "slug": "berimbolo",
+    "name": "Berimbolo",
+    "type": "transition",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An advanced BJJ technique where you invert and roll to take your opponent's back. The berimbolo is a complex movement that requires flexibility and timing, and it's often used from De La Riva guard to transition to back control.",
+    "image_url": "/wiki-images/berimbolo.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Berimbolo, showing transition in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An advanced BJJ technique where you invert and roll to take your opponent's back. The berimbolo is a complex movement that requires flexibility and timing, and it's often used from De La Riva guard to transition to back ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Berimbolo Technique",
+        "url": "",
+        "description": "Berimbolo fundamentals and timing"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Berimbolo Setup",
+        "url": "",
+        "description": "How to set up berimbolo from De La Riva guard"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "slug": "worm-guard",
+    "name": "Worm guard",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "An advanced open guard position where you use your opponent's lapel to control them. The worm guard is a complex position that requires skill and timing, and it's often used to set up sweeps and submissions.",
+    "image_url": "/wiki-images/worm-guard.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Worm guard, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An advanced open guard position where you use your opponent's lapel to control them. The worm guard is a complex position that requires skill and timing, and it's often used to set up sweeps and submissions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Worm Guard Basics",
+        "url": "",
+        "description": "Worm guard fundamentals and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Worm Guard Setup",
+        "url": "",
+        "description": "How to establish and use worm guard"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "slug": "lapel-guard-techniques",
+    "name": "Lapel guard techniques",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "Various techniques for using your opponent's lapel to control them from open guard. Lapel guard techniques are very effective with a gi and can be used to set up sweeps, submissions, and transitions.",
+    "image_url": "/wiki-images/lapel-guard-techniques.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Lapel guard techniques, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: Various techniques for using your opponent's lapel to control them from open guard. Lapel guard techniques are very effective with a gi and can be used to set up sweeps, submissions, and transitions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Lapel Guard Techniques",
+        "url": "",
+        "description": "Lapel guard fundamentals and techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Lapel Guard Setup",
+        "url": "",
+        "description": "How to use lapel guard techniques"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "slug": "leg-drag-pass",
+    "name": "Leg drag pass",
+    "type": "pass",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A guard passing technique where you drag your leg across your opponent's leg to pass their guard. The leg drag pass is very effective and can be used to pass various guard positions and achieve side control.",
+    "image_url": "/wiki-images/leg-drag-pass.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Leg drag pass, showing pass in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A guard passing technique where you drag your leg across your opponent's leg to pass their guard. The leg drag pass is very effective and can be used to pass various guard positions and achieve side control.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Leg Drag Pass",
+        "url": "",
+        "description": "Leg drag pass technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Leg Drag Setup",
+        "url": "",
+        "description": "How to set up leg drag pass"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "slug": "sprawl",
+    "name": "Sprawl",
+    "type": "takedown defense",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Wrestling",
+    "description": "A defensive technique where you sprawl your legs back to defend against takedowns. The sprawl is essential for defending against single legs, double legs, and other takedown attempts. It's a fundamental skill in both wrestling and BJJ.",
+    "image_url": "/wiki-images/sprawl.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Sprawl, showing takedown defense in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A defensive technique where you sprawl your legs back to defend against takedowns. The sprawl is essential for defending against single legs, double legs, and other takedown attempts. It's a fundamental skill in both wre",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Sprawl Defense",
+        "url": "",
+        "description": "Sprawl technique and takedown defense"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Sprawl Setup",
+        "url": "",
+        "description": "How to use sprawl to defend takedowns"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "slug": "granby-roll",
+    "name": "Granby roll",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Wrestling",
+    "description": "An escape technique where you roll over your shoulder to escape from bottom position. The granby roll is effective for escaping from various positions and can be used to create scrambles and opportunities for reversals.",
+    "image_url": "/wiki-images/granby-roll.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Granby roll, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An escape technique where you roll over your shoulder to escape from bottom position. The granby roll is effective for escaping from various positions and can be used to create scrambles and opportunities for reversals.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Granby Roll",
+        "url": "",
+        "description": "Granby roll technique and escapes"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Granby Roll Setup",
+        "url": "",
+        "description": "How to use granby roll to escape"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "slug": "front-headlock",
+    "name": "Front headlock",
+    "type": "control",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A control position where you wrap your arm around your opponent's head from the front. The front headlock is effective for controlling your opponent and can be used to set up various takedowns and submissions.",
+    "image_url": "/wiki-images/front-headlock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Front headlock, showing control in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A control position where you wrap your arm around your opponent's head from the front. The front headlock is effective for controlling your opponent and can be used to set up various takedowns and submissions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Front Headlock",
+        "url": "",
+        "description": "Front headlock technique and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Front Headlock Setup",
+        "url": "",
+        "description": "How to establish and use front headlock"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "slug": "crossface",
+    "name": "Crossface",
+    "type": "control",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A control technique where you use your arm to apply pressure to your opponent's face. The crossface is effective for controlling your opponent and can be used to set up various positions and submissions.",
+    "image_url": "/wiki-images/crossface.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Crossface, showing control in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A control technique where you use your arm to apply pressure to your opponent's face. The crossface is effective for controlling your opponent and can be used to set up various positions and submissions.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Crossface Technique",
+        "url": "",
+        "description": "Crossface technique and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Crossface Setup",
+        "url": "",
+        "description": "How to use crossface for control"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "slug": "russian-tie",
+    "name": "Russian tie",
+    "type": "control",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A control position where you wrap your arm around your opponent's arm and use it to control them. The Russian tie is effective for controlling your opponent and can be used to set up various takedowns and position changes.",
+    "image_url": "/wiki-images/russian-tie.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Russian tie, showing control in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A control position where you wrap your arm around your opponent's arm and use it to control them. The Russian tie is effective for controlling your opponent and can be used to set up various takedowns and position change",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Russian Tie",
+        "url": "",
+        "description": "Russian tie technique and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Russian Tie Setup",
+        "url": "",
+        "description": "How to establish and use Russian tie"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "slug": "double-underhooks",
+    "name": "Double underhooks",
+    "type": "control",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A control position where you have both arms under your opponent's arms. Double underhooks are very effective for controlling your opponent and can be used to set up various takedowns and position changes.",
+    "image_url": "/wiki-images/double-underhooks.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Double underhooks, showing control in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A control position where you have both arms under your opponent's arms. Double underhooks are very effective for controlling your opponent and can be used to set up various takedowns and position changes.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Double Underhooks",
+        "url": "",
+        "description": "Double underhooks technique and control"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Double Underhooks Setup",
+        "url": "",
+        "description": "How to establish and use double underhooks"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "slug": "single-leg-defense",
+    "name": "Single-leg defense",
+    "type": "takedown defense",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Wrestling",
+    "description": "Defensive techniques for countering single leg takedown attempts. Single leg defense includes various methods to prevent your opponent from completing a single leg takedown, such as sprawling, whizzering, and countering.",
+    "image_url": "/wiki-images/single-leg-defense.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Single-leg defense, showing takedown defense in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: Defensive techniques for countering single leg takedown attempts. Single leg defense includes various methods to prevent your opponent from completing a single leg takedown, such as sprawling, whizzering, and countering.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Single Leg Defense",
+        "url": "",
+        "description": "Single leg defense techniques and counters"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Single Leg Defense Setup",
+        "url": "",
+        "description": "How to defend against single leg takedowns"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "slug": "snap-down",
+    "name": "Snap down",
+    "type": "control",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A control technique where you snap your opponent's head down to set up takedowns or position changes. The snap down is effective for creating openings and can be used to set up various techniques.",
+    "image_url": "/wiki-images/snap-down.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Snap down, showing control in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A control technique where you snap your opponent's head down to set up takedowns or position changes. The snap down is effective for creating openings and can be used to set up various techniques.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Snap Down Technique",
+        "url": "",
+        "description": "Snap down technique and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Snap Down Setup",
+        "url": "",
+        "description": "How to use snap down for control"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "slug": "funk-roll",
+    "name": "Funk roll",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Wrestling",
+    "description": "An escape technique where you roll to escape from bottom position. The funk roll is effective for escaping from various positions and can be used to create scrambles and opportunities for reversals.",
+    "image_url": "/wiki-images/funk-roll.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Funk roll, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An escape technique where you roll to escape from bottom position. The funk roll is effective for escaping from various positions and can be used to create scrambles and opportunities for reversals.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Funk Roll",
+        "url": "",
+        "description": "Funk roll technique and escapes"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Funk Roll Setup",
+        "url": "",
+        "description": "How to use funk roll to escape"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "slug": "duck-under",
+    "name": "Duck under",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A takedown technique where you duck under your opponent's arm to take them down. The duck under is effective for countering various attacks and can be used to set up other takedowns.",
+    "image_url": "/wiki-images/duck-under.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Duck under, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A takedown technique where you duck under your opponent's arm to take them down. The duck under is effective for countering various attacks and can be used to set up other takedowns.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Duck Under Takedown",
+        "url": "",
+        "description": "Duck under takedown technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Duck Under Setup",
+        "url": "",
+        "description": "How to set up duck under takedowns"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "slug": "front-headlock-series",
+    "name": "Front headlock series",
+    "type": "control",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A series of techniques from the front headlock position. The front headlock series includes various takedowns, submissions, and position changes that can be executed from the front headlock.",
+    "image_url": "/wiki-images/front-headlock-series.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Front headlock series, showing control in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A series of techniques from the front headlock position. The front headlock series includes various takedowns, submissions, and position changes that can be executed from the front headlock.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Front Headlock Series",
+        "url": "",
+        "description": "Front headlock series techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Front Headlock Series Setup",
+        "url": "",
+        "description": "How to use front headlock series"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "slug": "granby-defense",
+    "name": "Granby defense",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Wrestling",
+    "description": "Defensive techniques using the granby roll to escape from various positions. Granby defense is effective for escaping from bottom position and can be used to create scrambles and opportunities for reversals.",
+    "image_url": "/wiki-images/granby-defense.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Granby defense, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: Defensive techniques using the granby roll to escape from various positions. Granby defense is effective for escaping from bottom position and can be used to create scrambles and opportunities for reversals.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Granby Defense",
+        "url": "",
+        "description": "Granby defense techniques and escapes"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Granby Defense Setup",
+        "url": "",
+        "description": "How to use granby defense to escape"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "slug": "high-crotch-takedown",
+    "name": "High crotch takedown",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A wrestling takedown where you reach under your opponent's arm and grab their leg high on the thigh. You duck under their arm, reach around their waist, and grab their leg high up. Then you drive forward and lift to take them down.",
+    "image_url": "/wiki-images/high-crotch-takedown.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of High crotch takedown, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A wrestling takedown where you reach under your opponent's arm and grab their leg high on the thigh. You duck under their arm, reach around their waist, and grab their leg high up. Then you drive forward and lift to take",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "High Crotch Takedown",
+        "url": "",
+        "description": "High crotch takedown technique and setup"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "High Crotch Setup",
+        "url": "",
+        "description": "How to set up high crotch takedowns"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "slug": "ankle-pick",
+    "name": "Ankle pick",
+    "type": "wrestling takedown",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A takedown where you grab your opponent's ankle and pull it up while pushing them backward. You reach down, grab their ankle, and use your upper body to push them over. This is effective when your opponent is off-balance or when you can't get in for a leg attack.",
+    "image_url": "/wiki-images/ankle-pick.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ankle pick, showing wrestling takedown in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A takedown where you grab your opponent's ankle and pull it up while pushing them backward. You reach down, grab their ankle, and use your upper body to push them over. This is effective when your opponent is off-balance",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ankle Pick Takedown",
+        "url": "",
+        "description": "Ankle pick takedown technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ankle Pick Setup",
+        "url": "",
+        "description": "How to set up ankle pick takedowns"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "slug": "arm-drag-wrestling",
+    "name": "Arm drag (wrestling)",
+    "type": "control",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A wrestling technique where you grab your opponent's arm and pull it across their body to set up takedowns or position changes. The arm drag is effective in wrestling and can be used to create openings for other techniques.",
+    "image_url": "/wiki-images/arm-drag-wrestling.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Arm drag (wrestling), showing control in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A wrestling technique where you grab your opponent's arm and pull it across their body to set up takedowns or position changes. The arm drag is effective in wrestling and can be used to create openings for other techniqu",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Wrestling Arm Drag",
+        "url": "",
+        "description": "Wrestling arm drag technique and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Wrestling Arm Drag Setup",
+        "url": "",
+        "description": "How to set up wrestling arm drags"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "slug": "armbar-wrestling",
+    "name": "Armbar (wrestling)",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A wrestling joint lock that hyperextends the elbow joint by applying pressure in the opposite direction of the joint's natural movement. You control your opponent's arm and use leverage to apply pressure to their elbow.",
+    "image_url": "/wiki-images/armbar-wrestling.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Armbar (wrestling), showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A wrestling joint lock that hyperextends the elbow joint by applying pressure in the opposite direction of the joint's natural movement. You control your opponent's arm and use leverage to apply pressure to their elbow.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Wrestling Armbar",
+        "url": "",
+        "description": "Wrestling armbar technique and applications"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Wrestling Armbar Setup",
+        "url": "",
+        "description": "How to set up wrestling armbars"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "slug": "tilt-series-wrestling",
+    "name": "Tilt series (wrestling)",
+    "type": "control",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A series of wrestling techniques for tilting your opponent to gain control and score points. The tilt series includes various methods for controlling your opponent and can be used to set up other techniques.",
+    "image_url": "/wiki-images/tilt-series-wrestling.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Tilt series (wrestling), showing control in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A series of wrestling techniques for tilting your opponent to gain control and score points. The tilt series includes various methods for controlling your opponent and can be used to set up other techniques.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Wrestling Tilt Series",
+        "url": "",
+        "description": "Wrestling tilt series techniques"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Wrestling Tilt Series Setup",
+        "url": "",
+        "description": "How to use wrestling tilt series"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "slug": "sit-out-and-stand-up",
+    "name": "Sit out and stand up",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Wrestling",
+    "description": "An escape technique where you sit out from bottom position and then stand up to escape. The sit out and stand up is effective for escaping from various positions and can be used to create scrambles and opportunities for reversals.",
+    "image_url": "/wiki-images/sit-out-and-stand-up.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Sit out and stand up, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: An escape technique where you sit out from bottom position and then stand up to escape. The sit out and stand up is effective for escaping from various positions and can be used to create scrambles and opportunities for ",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Sit Out and Stand Up",
+        "url": "",
+        "description": "Sit out and stand up escape technique"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Sit Out and Stand Up Setup",
+        "url": "",
+        "description": "How to use sit out and stand up to escape"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "slug": "kuzure-kesa-gatame",
+    "name": "Kuzure kesa gatame",
+    "type": "side control",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A BJJ technique: Kuzure kesa gatame. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/kuzure-kesa-gatame.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Kuzure kesa gatame, showing side control in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Kuzure kesa gatame. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Kuzure kesa gatame Technique",
+        "url": "",
+        "description": "Learn Kuzure kesa gatame with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Kuzure kesa gatame for BJJ",
+        "url": "",
+        "description": "Kuzure kesa gatame technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "slug": "double-jump",
+    "name": "Double jump",
+    "type": "position",
+    "category": "position",
+    "advantage": "",
+    "origin": "",
+    "description": "A BJJ technique: Double jump. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/double-jump.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Double jump, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Double jump. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Double jump Technique",
+        "url": "",
+        "description": "Learn Double jump with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Double jump for BJJ",
+        "url": "",
+        "description": "Double jump technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "slug": "ushiro-ashi-garami",
+    "name": "Ushiro ashi garami",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Ushiro ashi garami. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/ushiro-ashi-garami.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ushiro ashi garami, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Ushiro ashi garami. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ushiro ashi garami Technique",
+        "url": "",
+        "description": "Learn Ushiro ashi garami with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ushiro ashi garami for BJJ",
+        "url": "",
+        "description": "Ushiro ashi garami technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "slug": "leg-knot-game-over-position",
+    "name": "Leg Knot/Game Over position",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Leg Knot/Game Over position. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/leg-knot-game-over-position.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Leg Knot/Game Over position, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Leg Knot/Game Over position. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Leg Knot/Game Over position Technique",
+        "url": "",
+        "description": "Learn Leg Knot/Game Over position with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Leg Knot/Game Over position for BJJ",
+        "url": "",
+        "description": "Leg Knot/Game Over position technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "slug": "russian-leg-lasso",
+    "name": "Russian leg lasso",
+    "type": "open guard",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "Wrestling",
+    "description": "A BJJ technique: Russian leg lasso. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/russian-leg-lasso.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Russian leg lasso, showing open guard in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Russian leg lasso. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Russian leg lasso Technique",
+        "url": "",
+        "description": "Learn Russian leg lasso with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Russian leg lasso for BJJ",
+        "url": "",
+        "description": "Russian leg lasso technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "slug": "full-mount",
+    "name": "Full mount",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Full mount. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/full-mount.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Full mount, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Full mount. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Full mount Technique",
+        "url": "",
+        "description": "Learn Full mount with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Full mount for BJJ",
+        "url": "",
+        "description": "Full mount technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "slug": "north-south-position",
+    "name": "North-South Position",
+    "type": "position",
+    "category": "position",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: North-South Position. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/north-south-position.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of North-South Position, showing position in position context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: North-South Position. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "North-South Position Technique",
+        "url": "",
+        "description": "Learn North-South Position with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "North-South Position for BJJ",
+        "url": "",
+        "description": "North-South Position technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "slug": "triangle-choke",
+    "name": "Triangle choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Triangle choke. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/triangle-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Triangle choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Triangle choke. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Triangle choke Technique",
+        "url": "",
+        "description": "Learn Triangle choke with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Triangle choke for BJJ",
+        "url": "",
+        "description": "Triangle choke technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "slug": "rear-naked-choke",
+    "name": "Rear naked choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Rear naked choke. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/rear-naked-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Rear naked choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Rear naked choke. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Rear naked choke Technique",
+        "url": "",
+        "description": "Learn Rear naked choke with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Rear naked choke for BJJ",
+        "url": "",
+        "description": "Rear naked choke technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "slug": "kimura",
+    "name": "Kimura",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Kimura. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/kimura.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Kimura, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Kimura. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Kimura Technique",
+        "url": "",
+        "description": "Learn Kimura with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Kimura for BJJ",
+        "url": "",
+        "description": "Kimura technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "slug": "americana",
+    "name": "Americana",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Americana. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/americana.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Americana, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Americana. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Americana Technique",
+        "url": "",
+        "description": "Learn Americana with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Americana for BJJ",
+        "url": "",
+        "description": "Americana technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "slug": "keylock",
+    "name": "Keylock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Keylock. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/keylock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Keylock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Keylock. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Keylock Technique",
+        "url": "",
+        "description": "Learn Keylock with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Keylock for BJJ",
+        "url": "",
+        "description": "Keylock technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "slug": "straight-armbar",
+    "name": "Straight armbar",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Straight armbar. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/straight-armbar.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Straight armbar, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Straight armbar. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Straight armbar Technique",
+        "url": "",
+        "description": "Learn Straight armbar with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Straight armbar for BJJ",
+        "url": "",
+        "description": "Straight armbar technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "slug": "ankle-lock",
+    "name": "Ankle lock",
+    "type": "joint lock",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Ankle lock. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/ankle-lock.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ankle lock, showing joint lock in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Ankle lock. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ankle lock Technique",
+        "url": "",
+        "description": "Learn Ankle lock with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ankle lock for BJJ",
+        "url": "",
+        "description": "Ankle lock technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "slug": "ezekiel-choke",
+    "name": "Ezekiel choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Ezekiel choke. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/ezekiel-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Ezekiel choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Ezekiel choke. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Ezekiel choke Technique",
+        "url": "",
+        "description": "Learn Ezekiel choke with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Ezekiel choke for BJJ",
+        "url": "",
+        "description": "Ezekiel choke technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "slug": "hook-sweep",
+    "name": "Hook sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Hook sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/hook-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Hook sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Hook sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Hook sweep Technique",
+        "url": "",
+        "description": "Learn Hook sweep with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Hook sweep for BJJ",
+        "url": "",
+        "description": "Hook sweep technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "slug": "elevator-sweep",
+    "name": "Elevator sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Elevator sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/elevator-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Elevator sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Elevator sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Elevator sweep Technique",
+        "url": "",
+        "description": "Learn Elevator sweep with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Elevator sweep for BJJ",
+        "url": "",
+        "description": "Elevator sweep technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "slug": "bridge-and-roll",
+    "name": "Bridge and roll",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Bridge and roll. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/bridge-and-roll.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Bridge and roll, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Bridge and roll. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Bridge and roll Technique",
+        "url": "",
+        "description": "Learn Bridge and roll with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Bridge and roll for BJJ",
+        "url": "",
+        "description": "Bridge and roll technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "slug": "x-guard-sweep",
+    "name": "X-guard sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: X-guard sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/x-guard-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of X-guard sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: X-guard sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "X-guard sweep Technique",
+        "url": "",
+        "description": "Learn X-guard sweep with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "X-guard sweep for BJJ",
+        "url": "",
+        "description": "X-guard sweep technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "slug": "inversion-sweep",
+    "name": "Inversion sweep",
+    "type": "sweep",
+    "category": "move",
+    "advantage": "dominant",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Inversion sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/inversion-sweep.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Inversion sweep, showing sweep in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Inversion sweep. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Inversion sweep Technique",
+        "url": "",
+        "description": "Learn Inversion sweep with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Inversion sweep for BJJ",
+        "url": "",
+        "description": "Inversion sweep technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "slug": "bridge-and-roll-escape",
+    "name": "Bridge and roll escape",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Bridge and roll escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/bridge-and-roll-escape.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Bridge and roll escape, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Bridge and roll escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Bridge and roll escape Technique",
+        "url": "",
+        "description": "Learn Bridge and roll escape with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Bridge and roll escape for BJJ",
+        "url": "",
+        "description": "Bridge and roll escape technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "slug": "shrimp-escape",
+    "name": "Shrimp escape",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Shrimp escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/shrimp-escape.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Shrimp escape, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Shrimp escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Shrimp escape Technique",
+        "url": "",
+        "description": "Learn Shrimp escape with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Shrimp escape for BJJ",
+        "url": "",
+        "description": "Shrimp escape technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "slug": "hip-escape-granby-roll",
+    "name": "Hip escape (Granby roll)",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "Both",
+    "description": "A BJJ technique: Hip escape (Granby roll). This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/hip-escape-granby-roll.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Hip escape (Granby roll), showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Hip escape (Granby roll). This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Hip escape (Granby roll) Technique",
+        "url": "",
+        "description": "Learn Hip escape (Granby roll) with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Hip escape (Granby roll) for BJJ",
+        "url": "",
+        "description": "Hip escape (Granby roll) technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "slug": "knee-slide-escape",
+    "name": "Knee slide escape",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Knee slide escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/knee-slide-escape.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Knee slide escape, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Knee slide escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Knee slide escape Technique",
+        "url": "",
+        "description": "Learn Knee slide escape with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Knee slide escape for BJJ",
+        "url": "",
+        "description": "Knee slide escape technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "slug": "upa-bridge-escape",
+    "name": "Upa (Bridge) escape",
+    "type": "escape",
+    "category": "move",
+    "advantage": "defensive",
+    "origin": "BJJ",
+    "description": "A BJJ technique: Upa (Bridge) escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/upa-bridge-escape.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Upa (Bridge) escape, showing escape in move context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Upa (Bridge) escape. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Upa (Bridge) escape Technique",
+        "url": "",
+        "description": "Learn Upa (Bridge) escape with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Upa (Bridge) escape for BJJ",
+        "url": "",
+        "description": "Upa (Bridge) escape technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "slug": "uchi-mata",
+    "name": "Uchi mata",
+    "type": "throw",
+    "category": "takedown",
+    "advantage": "dominant",
+    "origin": "Judo",
+    "description": "A BJJ technique: Uchi mata. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "image_url": "/wiki-images/uchi-mata.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Uchi mata, showing throw in takedown context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A BJJ technique: Uchi mata. This is a fundamental technique in Brazilian Jiu-Jitsu.",
+    "video_tutorials": [
+      {
+        "channel": "James Clingerman",
+        "title": "Uchi mata Technique",
+        "url": "",
+        "description": "Learn Uchi mata with James Clingerman"
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Uchi mata for BJJ",
+        "url": "",
+        "description": "Uchi mata technique for Brazilian Jiu-Jitsu"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "slug": "bulldog-choke",
+    "name": "Bulldog choke",
+    "type": "choke",
+    "category": "submission",
+    "advantage": "offensive",
+    "origin": "Catch wrestling",
+    "description": "A front headlock-style blood choke where you clamp the opponent's head and near arm while turning your hips to finish. It is typically available during scrambles, turtle transitions, or when the opponent drives into you from a seated or kneeling posture.",
+    "image_url": "/wiki-images/bulldog-choke.svg",
+    "image_prompt": "Illustrated Brazilian Jiu-Jitsu technique card of Bulldog choke, showing choke in submission context, clean instructional diagram style, no logos, no watermark, neutral mat background. Focus on pose and grips. Context: A front headlock-style blood choke where you clamp the opponent's head and near arm while turning your hips to finish. It is typically available during scrambles, turtle transitions, or when the opponent drives into you ",
+    "video_tutorials": [
+      {
+        "channel": "BJJ Fanatics",
+        "title": "Bulldog Choke Setup from Front Headlock",
+        "url": "",
+        "description": "Entry mechanics, shoulder pressure, and finish direction for a high-percentage bulldog choke."
+      },
+      {
+        "channel": "Chewjitsu",
+        "title": "Bulldog Choke Details for No-Gi",
+        "url": "",
+        "description": "Grip details, common counters, and how to maintain control during the finish."
+      }
+    ]
+  }
+]

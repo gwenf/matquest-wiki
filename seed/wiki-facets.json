@@ -1,0 +1,45 @@
+{
+  "total_moves": 148,
+  "types": {
+    "choke": 28,
+    "joint lock": 24,
+    "sweep": 23,
+    "position": 16,
+    "open guard": 11,
+    "escape": 9,
+    "wrestling takedown": 9,
+    "control": 8,
+    "throw": 8,
+    "side control": 2,
+    "takedown defense": 2,
+    "transition": 2,
+    "group": 1,
+    "guard pull": 1,
+    "pass": 1,
+    "setup": 1,
+    "setups": 1,
+    "technique": 1
+  },
+  "categories": {
+    "submission": 52,
+    "move": 43,
+    "position": 33,
+    "takedown": 20
+  },
+  "advantages": {
+    "dominant": 120,
+    "defensive": 12,
+    "offensive": 1
+  },
+  "origins": {
+    "BJJ": 103,
+    "Wrestling": 27,
+    "Judo": 11,
+    "Both": 3,
+    "Catch wrestling": 1
+  },
+  "moves_with_images": 148,
+  "moves_with_video_tutorials": 148,
+  "total_video_tutorials": 296,
+  "video_tutorials_with_url": 0
+}

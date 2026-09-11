@@ -1,0 +1,22 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.DS_Store
+coverage/
+
+# Capacitor / native build output
+ios/App/Pods/
+ios/App/App/public/
+ios/App/Podfile.lock
+android/app/src/main/assets/public/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
