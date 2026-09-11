@@ -1,0 +1,458 @@
+[
+  {
+    "id": "double-leg",
+    "name": "Double leg takedown",
+    "aliases": ["Double leg", "Morote gari", "Blast double"],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Shooting in on both of the opponent's legs, driving through with the shoulder and lifting or running them backward to put them on the mat. The most recognisable takedown in grappling.",
+    "keyDetails": [
+      "Change levels before you shoot — dropping the hips is what gets you under them.",
+      "Penetration step: the lead knee drives to the mat between their feet.",
+      "Head position on the inside or outside determines the finish; keep the head up either way.",
+      "The finish comes from driving forward and turning, not from pulling with the arms."
+    ],
+    "commonMistakes": [
+      "Shooting from too far away, which lets them sprawl easily.",
+      "Bending at the waist instead of changing levels with the legs.",
+      "Dropping the head, which invites a guillotine or a front headlock."
+    ],
+    "relatedMoves": ["single-leg", "sprawl", "high-crotch", "clinch-pummeling", "snap-down"]
+  },
+  {
+    "id": "single-leg",
+    "name": "Single leg takedown",
+    "aliases": ["Single leg", "Single"],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Attacking one of the opponent's legs, securing it against your body, and then finishing by running, tripping, or lifting them to the mat. Highly adaptable and available from many entries.",
+    "keyDetails": [
+      "Lock the leg tight against your chest with your head up and your back straight.",
+      "Keep your own hips underneath you; a bent-over single leg is easy to defend.",
+      "There are many finishes — running the pipe, the ankle pick finish, the inside trip.",
+      "Elevating the captured leg makes the opponent hop and removes their base."
+    ],
+    "commonMistakes": [
+      "Holding the leg out away from the body where it is easy to strip.",
+      "Standing bent over, which invites the whizzer and the front headlock.",
+      "Holding the leg without committing to a finish, letting them recover."
+    ],
+    "relatedMoves": ["double-leg", "high-crotch", "ankle-pick", "single-leg-defense", "sprawl"]
+  },
+  {
+    "id": "high-crotch",
+    "name": "High crotch",
+    "aliases": ["High-c", "High crotch takedown"],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "A shot that attacks the opponent's near leg high up on the thigh with the head on the inside, elevating them onto one leg before finishing to either side.",
+    "keyDetails": [
+      "The head goes to the inside, against their body, which is what separates it from a single leg.",
+      "Elevating the leg high takes their base away before you pick a finishing direction.",
+      "It transitions naturally into a double leg if they defend the initial attack.",
+      "Keeping your own posture upright makes the lift far easier."
+    ],
+    "commonMistakes": [
+      "Leaving the head on the outside, which turns it into a weaker single leg.",
+      "Failing to elevate, so they simply post the leg back down.",
+      "Shooting without a setup, which makes it easy to sprawl on."
+    ],
+    "relatedMoves": ["double-leg", "single-leg", "sprawl", "russian-tie"]
+  },
+  {
+    "id": "ankle-pick",
+    "name": "Ankle pick",
+    "aliases": ["Ankle picks"],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Reaching down to grab the opponent's ankle while simultaneously driving their upper body in the opposite direction, dropping them onto their back or side.",
+    "keyDetails": [
+      "The upper-body push and the ankle pull must happen at the same moment.",
+      "Time it when their weight is already loaded onto the leg you are picking.",
+      "A collar or head grip gives you the steering to make the opponent's weight shift.",
+      "Change levels rather than bending at the waist to reach the ankle."
+    ],
+    "commonMistakes": [
+      "Grabbing the ankle without moving their upper body, so they simply step out.",
+      "Picking a leg that has no weight on it.",
+      "Reaching down and exposing the neck to a front headlock."
+    ],
+    "relatedMoves": ["single-leg", "snap-down", "knee-tap", "double-leg"]
+  },
+  {
+    "id": "knee-tap",
+    "name": "Knee tap",
+    "aliases": ["Knee pick"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From the clinch with an underhook, driving the opponent sideways while reaching down to block or tap behind their far knee, folding them to the mat.",
+    "keyDetails": [
+      "The underhook drives them laterally while the hand blocks the knee from stepping.",
+      "It works with the direction they are already moving, not against it.",
+      "Keep your head up and your posture strong as you reach for the knee.",
+      "The tap is a block, not a pull — their own momentum does the work."
+    ],
+    "commonMistakes": [
+      "Reaching for the knee without first moving them off balance.",
+      "Dropping the head down as you reach, which exposes the neck.",
+      "Tapping the wrong knee, the one they are not weighted on."
+    ],
+    "relatedMoves": ["underhook", "ankle-pick", "clinch-pummeling", "double-leg"]
+  },
+  {
+    "id": "duck-under",
+    "name": "Duck under",
+    "aliases": [],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From a clinch or a tie-up, lifting the opponent's arm and ducking your head underneath it to move behind them and take their back or complete a takedown.",
+    "keyDetails": [
+      "Lift their elbow up and step your head under in one continuous motion.",
+      "Change levels slightly as you duck so you go under rather than around.",
+      "Finish by getting your hips behind theirs, not just your head.",
+      "It pairs naturally with the Russian tie, where the arm is already isolated."
+    ],
+    "commonMistakes": [
+      "Ducking without lifting the arm, so you run into their shoulder.",
+      "Standing up too early and arriving beside them rather than behind.",
+      "Ducking into the side where they still have a strong underhook."
+    ],
+    "relatedMoves": ["russian-tie", "arm-drag", "back-control", "clinch-pummeling"]
+  },
+  {
+    "id": "body-lock-takedown",
+    "name": "Body lock takedown",
+    "aliases": ["Body lock", "Bear hug takedown"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From double underhooks with the hands locked behind the opponent's back, walking them off balance and tripping or lifting them to the mat.",
+    "keyDetails": [
+      "Lock low around the hips so their hips cannot separate from yours.",
+      "Walk them backward or sideways to break their base before trying to finish.",
+      "A trip with the leg behind theirs makes the finish much easier than a pure lift.",
+      "Keep your head tight to their chest or shoulder to deny them a frame."
+    ],
+    "commonMistakes": [
+      "Locking too high, which they can sit down and break out of.",
+      "Trying to lift with the back instead of walking and tripping.",
+      "Leaving space between the hips, which gives them room to defend."
+    ],
+    "relatedMoves": ["double-underhooks", "clinch-pummeling", "underhook", "osoto-gari"]
+  },
+  {
+    "id": "osoto-gari",
+    "name": "Osoto gari",
+    "aliases": ["Major outer reap", "Osotogari"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A judo throw where you step alongside the opponent, load their weight onto one leg, and reap that leg out backward with your own while driving their upper body in the same direction.",
+    "keyDetails": [
+      "Off-balance the opponent backward onto the leg you intend to reap.",
+      "Step your supporting foot deep beside theirs before the reap.",
+      "The upper body drives backward as the leg sweeps — both halves must work together.",
+      "Head and chest pressure into their shoulder makes the throw much stronger."
+    ],
+    "commonMistakes": [
+      "Reaping a leg that has no weight on it.",
+      "Kicking the leg without driving the upper body backward.",
+      "Standing too upright and too far away to make contact with the hips."
+    ],
+    "relatedMoves": ["ouchi-gari", "body-lock-takedown", "clinch-pummeling", "uchi-mata"]
+  },
+  {
+    "id": "ouchi-gari",
+    "name": "Ouchi gari",
+    "aliases": ["Major inner reap", "Ōuchi gari"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A judo throw where you reap the opponent's inside leg with your own from the inside, driving them backward while their base leg is taken away.",
+    "keyDetails": [
+      "Load their weight onto the leg you intend to reap before you commit.",
+      "Your reaping leg hooks the inside of their thigh, not just the ankle.",
+      "Drive the upper body backward and diagonally as the leg sweeps.",
+      "It combines well with osoto gari as a left-right pair off the same grips."
+    ],
+    "commonMistakes": [
+      "Reaping without first breaking their balance backward.",
+      "Hooking too low on the leg, which has no lifting effect.",
+      "Losing the upper-body grip halfway through the throw."
+    ],
+    "relatedMoves": ["osoto-gari", "clinch-pummeling", "body-lock-takedown", "uchi-mata"]
+  },
+  {
+    "id": "uchi-mata",
+    "name": "Uchi mata",
+    "aliases": ["Inner thigh throw"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A judo throw where you turn in, load the opponent onto your hip and back, and lift one of their legs with the back of your thigh, rotating them over. One of judo's signature techniques.",
+    "keyDetails": [
+      "Turn in fully so your back is against their chest before you lift.",
+      "Break their balance forward first — the throw needs their weight coming toward you.",
+      "The lifting leg sweeps up between their thighs rather than kicking sideways.",
+      "It is very grip-dependent, which is why it is far more common in the gi."
+    ],
+    "commonMistakes": [
+      "Trying to lift before their balance is broken forward.",
+      "Turning in only halfway, leaving a gap between the bodies.",
+      "Relying on the leg kick alone without the upper-body rotation."
+    ],
+    "relatedMoves": ["harai-goshi", "seoi-nage", "osoto-gari", "clinch-pummeling"]
+  },
+  {
+    "id": "harai-goshi",
+    "name": "Harai goshi",
+    "aliases": ["Sweeping hip throw"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A judo hip throw where you turn in, load the opponent across your hip, and sweep their leg and hip away with the back of your own leg as you rotate them over.",
+    "keyDetails": [
+      "Break their balance forward and load their weight onto your hip.",
+      "Your sweeping leg brushes their thigh and hip, clearing their base as you turn.",
+      "The throw is a rotation; the leg sweep completes it rather than causing it.",
+      "Strong lapel and sleeve grips are what make the entry possible."
+    ],
+    "commonMistakes": [
+      "Sweeping the leg without first loading their weight on your hip.",
+      "Turning in without breaking their posture, so they simply step around.",
+      "Leaving space between your hip and theirs."
+    ],
+    "relatedMoves": ["uchi-mata", "seoi-nage", "osoto-gari"]
+  },
+  {
+    "id": "seoi-nage",
+    "name": "Seoi nage",
+    "aliases": ["Shoulder throw"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A judo throw where you turn your back to the opponent, load them across your shoulders and back, and throw them forward over the top. Commonly done from one knee in BJJ.",
+    "keyDetails": [
+      "Break their balance forward so their weight is already coming onto your back.",
+      "Turn in tight with no space between your back and their chest.",
+      "Get your hips lower than theirs before you rotate.",
+      "The drop version, entering on one or both knees, is more common in jiu-jitsu."
+    ],
+    "commonMistakes": [
+      "Turning in with the hips too high, so there is nothing to load them onto.",
+      "Leaving a gap between the bodies, which kills the throw.",
+      "Turning your back without control, which can give up the back if it fails."
+    ],
+    "relatedMoves": ["uchi-mata", "harai-goshi", "arm-drag", "clinch-pummeling"]
+  },
+  {
+    "id": "tomoe-nage",
+    "name": "Tomoe nage",
+    "aliases": ["Circle throw", "Sacrifice throw"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A sacrifice throw where you sit back underneath the opponent, place a foot on their hip or abdomen, and roll them over your head as you fall, following through to come up on top.",
+    "keyDetails": [
+      "It works against an opponent already driving forward into you.",
+      "Place the foot on the hip or lower abdomen, not high on the chest.",
+      "Pull them forward with the grips as you sit, then extend the leg.",
+      "Follow the roll to come up on top; otherwise you have simply given up position."
+    ],
+    "commonMistakes": [
+      "Attempting it against an opponent whose weight is back.",
+      "Sitting down without pulling them forward first.",
+      "Failing to follow through, ending underneath rather than on top."
+    ],
+    "relatedMoves": ["sumi-gaeshi", "guard-pull", "overhead-sweep", "clinch-pummeling"]
+  },
+  {
+    "id": "sumi-gaeshi",
+    "name": "Sumi gaeshi",
+    "aliases": ["Corner reversal", "Sumi-gaeshi"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A sacrifice throw from a body lock or underhook where you sit back and hook one of the opponent's legs from the inside, rolling them over your body and coming up on top.",
+    "keyDetails": [
+      "Secure an underhook or body lock before sitting back.",
+      "The hooking leg elevates their thigh from the inside as you fall.",
+      "Turn your body as you roll so you land on top rather than underneath.",
+      "It shares its mechanics with the butterfly sweep, just from standing."
+    ],
+    "commonMistakes": [
+      "Sitting back without an upper-body connection, which just pulls guard.",
+      "Hooking the leg but rolling straight backward instead of turning.",
+      "Attempting it from too far away."
+    ],
+    "relatedMoves": ["tomoe-nage", "butterfly-sweep", "underhook", "clinch-pummeling"]
+  },
+  {
+    "id": "fireman-carry",
+    "name": "Fireman's carry",
+    "aliases": ["Kata guruma", "Fireman carry"],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Dropping under the opponent while controlling one arm, loading them across your shoulders, and rolling them over to the mat.",
+    "keyDetails": [
+      "Control the arm firmly before changing levels — the arm is the steering wheel.",
+      "Drop your level deeply so you get fully underneath their centre of gravity.",
+      "The throw is a rotation across your shoulders, not a vertical lift.",
+      "It is often set up from a two-on-one or a collar tie."
+    ],
+    "commonMistakes": [
+      "Dropping under without controlling the arm, so they sprawl on you.",
+      "Not getting low enough, which turns it into a failed shot.",
+      "Trying to lift with the back rather than rolling them across."
+    ],
+    "relatedMoves": ["russian-tie", "double-leg", "arm-drag", "seoi-nage"]
+  },
+  {
+    "id": "snap-down",
+    "name": "Snap down",
+    "aliases": ["Snapdown", "Front headlock snap"],
+    "moveType": "takedown",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Pulling the opponent's head and shoulders sharply down toward the mat to break their posture, either to score directly, to get behind them, or to set up a front headlock.",
+    "keyDetails": [
+      "Snap down and toward you, at an angle, rather than straight to the floor.",
+      "Time it when the opponent is pushing forward into you.",
+      "Follow immediately — the snap creates a moment, and the moment closes fast.",
+      "It is the standard entry into the front headlock and all its attacks."
+    ],
+    "commonMistakes": [
+      "Snapping without following up, letting them simply re-posture.",
+      "Pulling straight down when their weight is already back.",
+      "Snapping with the arms only rather than stepping back as you pull."
+    ],
+    "relatedMoves": ["front-headlock", "guillotine-choke", "ankle-pick", "russian-tie", "double-leg"]
+  },
+  {
+    "id": "sprawl",
+    "name": "Sprawl",
+    "aliases": ["Sprawling", "Takedown defence"],
+    "moveType": "takedown-defense",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "The primary defence to a leg attack: throwing the legs back and dropping the hips onto the opponent's shoulders and head to flatten their shot and take away their grip on your legs.",
+    "keyDetails": [
+      "Hips drop onto them — the sprawl is a weight transfer, not just a leg kick.",
+      "Kick the legs back and wide so they cannot be recaptured.",
+      "Drive your chest and hips down onto their upper back to flatten them out.",
+      "Follow up immediately: circle behind, snap down, or attack the front headlock."
+    ],
+    "commonMistakes": [
+      "Kicking the legs back without dropping the hips, which leaves the legs reachable.",
+      "Sprawling and then standing straight back up, letting them re-shoot.",
+      "Sprawling too late, after they already have the legs locked."
+    ],
+    "relatedMoves": ["front-headlock", "double-leg", "single-leg-defense", "snap-down", "guillotine-choke"]
+  },
+  {
+    "id": "single-leg-defense",
+    "name": "Single leg defence",
+    "aliases": ["Defending the single leg", "Whizzer defence"],
+    "moveType": "takedown-defense",
+    "position": "standing",
+    "category": "takedowns",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Defending once the opponent has hold of one leg, using a whizzer over their arm, limp-legging out, or hopping to re-establish base and free the leg.",
+    "keyDetails": [
+      "The whizzer — an overhook on their attacking arm — stops them from finishing straight away.",
+      "Keep your hips back and away so they cannot close the distance.",
+      "Getting your foot back to the mat is the immediate priority.",
+      "Turning into them with the whizzer often reverses the position entirely."
+    ],
+    "commonMistakes": [
+      "Standing square and letting them pull the leg into their chest.",
+      "Hopping backward in a straight line, which they simply run through.",
+      "Committing fully to the whizzer and getting taken down to the other side."
+    ],
+    "relatedMoves": ["single-leg", "sprawl", "double-leg", "front-headlock"]
+  },
+  {
+    "id": "tani-otoshi",
+    "name": "Tani otoshi",
+    "aliases": ["Valley drop"],
+    "moveType": "takedown",
+    "position": "clinch",
+    "category": "takedowns",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A sacrifice throw where you drop down beside and behind the opponent, extending a leg behind theirs as a block, and drive their upper body backward over it.",
+    "keyDetails": [
+      "Your blocking leg extends behind both of their legs, not just one.",
+      "Drive their upper body backward and over the block as you drop.",
+      "It is often used as a counter when the opponent turns in for their own throw.",
+      "You must land beside them, not underneath, to come out on top."
+    ],
+    "commonMistakes": [
+      "Dropping straight down, which pulls guard rather than throwing them.",
+      "Blocking with the leg too high or too short to actually trap their base.",
+      "Failing to drive the upper body, so they simply step over."
+    ],
+    "relatedMoves": ["osoto-gari", "sumi-gaeshi", "clinch-pummeling", "body-lock-takedown"]
+  }
+]

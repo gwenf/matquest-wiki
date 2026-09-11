@@ -1,0 +1,476 @@
+[
+  {
+    "id": "hip-bump-sweep",
+    "name": "Hip bump sweep",
+    "aliases": ["Sit-up sweep", "Sit up sweep"],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From closed guard, the bottom player sits up, posts on one hand, and drives their hip into the opponent's torso to roll them over into mount. One of the first sweeps taught and a direct partner to the kimura.",
+    "keyDetails": [
+      "Sit up explosively and post on the elbow then the hand before the opponent can react.",
+      "Your free arm reaches over their shoulder or around their back to take them with you.",
+      "The sweep comes from driving the hips upward and over, not from pulling with the arms.",
+      "It works best when the opponent has their weight back or is posturing up."
+    ],
+    "commonMistakes": [
+      "Sitting up without posting, so there is no structure behind the bump.",
+      "Bumping into a well-based opponent instead of waiting for their weight to shift.",
+      "Releasing the legs too early so they can simply step back and rebuild base."
+    ],
+    "relatedMoves": ["closed-guard", "kimura", "guillotine-choke", "scissor-sweep"]
+  },
+  {
+    "id": "scissor-sweep",
+    "name": "Scissor sweep",
+    "aliases": ["Tesoura"],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From guard, the bottom player creates an angle, places one shin across the opponent's torso and the other leg behind their knee, then scissors the legs to tip them over sideways.",
+    "keyDetails": [
+      "Create the angle first — the sweep does not work square on.",
+      "Break the opponent's posture down with a collar or head grip before you scissor.",
+      "The shin across the body blocks while the bottom leg chops the base leg away.",
+      "Pull with the grips in the same direction the legs are moving."
+    ],
+    "commonMistakes": [
+      "Trying to scissor without off-balancing, so the opponent simply bases out.",
+      "Leaving the opponent's posture intact, which makes them too heavy to move.",
+      "Placing the shin too low on the hips instead of across the torso."
+    ],
+    "relatedMoves": ["closed-guard", "pendulum-sweep", "hip-bump-sweep", "cross-collar-choke"]
+  },
+  {
+    "id": "pendulum-sweep",
+    "name": "Pendulum sweep",
+    "aliases": ["Flower sweep", "Balancinho"],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From guard, the bottom player controls a sleeve and the opponent's far leg, then swings their own leg like a pendulum to generate the momentum that rolls the opponent over.",
+    "keyDetails": [
+      "Control the opponent's arm on the side you are sweeping toward so they cannot post.",
+      "Blocking or scooping the far leg removes their ability to step out.",
+      "The swing of your outside leg is the engine of the sweep — commit to it.",
+      "It shares its entry with the armbar from guard, which makes them a natural pair."
+    ],
+    "commonMistakes": [
+      "Sweeping without trapping the posting arm, so they simply catch themselves.",
+      "Using only arm strength instead of the leg swing for momentum.",
+      "Failing to come up on top after the roll, giving up the advantage you created."
+    ],
+    "relatedMoves": ["closed-guard", "armbar-from-guard", "scissor-sweep", "omoplata"]
+  },
+  {
+    "id": "lumberjack-sweep",
+    "name": "Lumberjack sweep",
+    "aliases": [],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Used when the opponent stands up inside closed guard. The bottom player grabs behind both of the opponent's heels or ankles and pulls them forward while lifting with the legs, dropping them backward.",
+    "keyDetails": [
+      "Reach behind both heels rather than gripping the front of the ankles.",
+      "Pull the heels toward you while your legs push their upper body away and up.",
+      "Timing matters — hit it as they stand, before they settle their base."
+    ],
+    "commonMistakes": [
+      "Waiting until the opponent is fully standing and balanced.",
+      "Grabbing the pants or ankles from the front, which does not remove their base.",
+      "Letting go of the closed guard before the opponent is off-balanced."
+    ],
+    "relatedMoves": ["closed-guard", "tripod-sweep", "overhead-sweep"]
+  },
+  {
+    "id": "overhead-sweep",
+    "name": "Overhead sweep",
+    "aliases": ["Balloon sweep", "Helicopter sweep"],
+    "moveType": "sweep",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From open guard with both feet on the opponent's hips or thighs, the bottom player pulls them forward and extends the legs to launch them over their own head, then follows the roll to come up on top.",
+    "keyDetails": [
+      "Pull them off-balance forward first; the extension only works once their weight is over you.",
+      "Both feet load into the hips or thighs and extend together as you roll backward.",
+      "You must follow them over and come up — the sweep is not finished when they land.",
+      "Strong grips on the sleeves or collar keep them connected through the rotation."
+    ],
+    "commonMistakes": [
+      "Kicking upward before their weight is committed forward.",
+      "Letting go of the grips at the moment of extension, so they land free.",
+      "Staying on your back after the launch instead of following to the top."
+    ],
+    "relatedMoves": ["open-guard", "tripod-sweep", "lumberjack-sweep"]
+  },
+  {
+    "id": "tripod-sweep",
+    "name": "Tripod sweep",
+    "aliases": ["Heel grab sweep", "Foot grab sweep"],
+    "moveType": "sweep",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Against a standing opponent, one foot pushes the hip, the other hooks behind their far knee or ankle, and a hand grips their near heel. Pushing and pulling in opposite directions drops them backward.",
+    "keyDetails": [
+      "Three points of contact — foot on hip, hook behind the leg, hand on the heel — give the sweep its name.",
+      "The heel grip is what stops them from stepping back to recover base.",
+      "Push and pull simultaneously in opposing directions rather than one at a time.",
+      "It pairs with the sickle sweep as a left-right combination off the same grips."
+    ],
+    "commonMistakes": [
+      "Pushing on the hip without gripping the heel, so they step out of it.",
+      "Losing the sleeve or pant grip, letting them post a hand on landing.",
+      "Not coming up immediately after the sweep lands."
+    ],
+    "relatedMoves": ["open-guard", "sickle-sweep", "overhead-sweep", "lumberjack-sweep"]
+  },
+  {
+    "id": "sickle-sweep",
+    "name": "Sickle sweep",
+    "aliases": ["Hook sweep"],
+    "moveType": "sweep",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Against a standing opponent, one foot pushes on the hip while the other leg chops behind their ankle in the opposite direction, taking their base out sideways.",
+    "keyDetails": [
+      "The pushing leg and the chopping leg must work in opposite directions at the same time.",
+      "Sleeve control on the side you are sweeping toward stops them from posting.",
+      "It is the natural counter when the opponent steps back to defend the tripod sweep."
+    ],
+    "commonMistakes": [
+      "Chopping too high on the leg instead of at the ankle.",
+      "Failing to control the arm, so they post out on landing.",
+      "Telegraphing the direction by setting up the push too slowly."
+    ],
+    "relatedMoves": ["tripod-sweep", "open-guard", "de-la-riva-sweep"]
+  },
+  {
+    "id": "butterfly-sweep",
+    "name": "Butterfly sweep",
+    "aliases": ["Elevator sweep", "Hook sweep from butterfly"],
+    "moveType": "sweep",
+    "position": "butterfly-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From butterfly guard with an underhook or upper-body grip, the bottom player falls to one side while elevating the opponent with the opposite hook, rolling them over and coming up on top.",
+    "keyDetails": [
+      "Get the underhook or a strong upper-body connection before attempting to elevate.",
+      "Off-balance the opponent toward the side you are sweeping before you lift.",
+      "You fall to one side and the hook lifts on the other — the two happen together.",
+      "Keep your chest connected to theirs through the whole rotation so you arrive on top."
+    ],
+    "commonMistakes": [
+      "Lifting with the hook while lying flat, which has no leverage.",
+      "Sweeping without any upper-body grip, so they simply post and stay up.",
+      "Lifting straight up instead of up and across."
+    ],
+    "relatedMoves": ["butterfly-guard", "arm-drag", "x-guard-sweep", "underhook"]
+  },
+  {
+    "id": "de-la-riva-sweep",
+    "name": "De La Riva sweep",
+    "aliases": ["DLR sweep"],
+    "moveType": "sweep",
+    "position": "de-la-riva-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From De La Riva guard, the bottom player uses the hook behind the opponent's knee together with grips on the ankle or sleeve to off-balance them backward or to the side and come up on top.",
+    "keyDetails": [
+      "The DLR hook pulls their knee toward you while the free leg pushes the far hip away.",
+      "An ankle grip on the hooked leg prevents them from stepping out of the sweep.",
+      "Off-balancing in small increments reveals which direction they are vulnerable in.",
+      "Come up onto a knee as they fall rather than staying on your back."
+    ],
+    "commonMistakes": [
+      "Pulling with the hook alone and giving them time to rebuild base.",
+      "Losing the grip on the ankle, which is what keeps them trapped.",
+      "Flattening onto the back instead of staying on the side."
+    ],
+    "relatedMoves": ["de-la-riva-guard", "berimbolo", "sickle-sweep", "x-guard-sweep"]
+  },
+  {
+    "id": "x-guard-sweep",
+    "name": "X-guard sweep",
+    "aliases": ["Technical stand-up sweep from X"],
+    "moveType": "sweep",
+    "position": "x-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From X-guard underneath a standing opponent, the bottom player extends the legs to stretch the opponent's base and topple them, then follows up to come out on top.",
+    "keyDetails": [
+      "Extending the legs stretches their base wide, which is what removes their balance.",
+      "Keep control of the far ankle or belt so they cannot step to recover.",
+      "Sweep in the direction their weight is already travelling rather than fighting it.",
+      "Follow the sweep by coming up on top — the position ends standing or in a pass."
+    ],
+    "commonMistakes": [
+      "Sweeping before being properly underneath their hips.",
+      "Letting go of the upper-body or ankle control during the extension.",
+      "Staying on the ground after the sweep instead of following up."
+    ],
+    "relatedMoves": ["x-guard", "single-leg-x-guard", "butterfly-sweep", "de-la-riva-sweep"]
+  },
+  {
+    "id": "old-school-sweep",
+    "name": "Old school sweep",
+    "aliases": ["Half guard underhook sweep"],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From half guard with an underhook, the bottom player reaches down to grab the opponent's far ankle and drives forward into them, taking away their base and coming up on top.",
+    "keyDetails": [
+      "The underhook must come first; without it the opponent simply flattens you.",
+      "Grabbing the far ankle removes the leg they would otherwise step out with.",
+      "Drive forward and up into the opponent rather than trying to roll them sideways.",
+      "Come up onto your knees as you drive so you finish in a strong top position."
+    ],
+    "commonMistakes": [
+      "Reaching for the ankle before securing the underhook.",
+      "Staying flat on the back instead of turning onto the side first.",
+      "Driving sideways rather than forward into the space you created."
+    ],
+    "relatedMoves": ["half-guard", "underhook", "underhook-half-guard-sweep", "knee-shield-half-guard"]
+  },
+  {
+    "id": "underhook-half-guard-sweep",
+    "name": "Half guard come-up",
+    "aliases": ["Dogfight sweep", "Coming up from half guard"],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From half guard with an underhook, the bottom player comes up onto their elbow and then their hand into the dogfight position, from where they can finish a sweep or take the back.",
+    "keyDetails": [
+      "Coming up to the elbow and then the hand is what converts the underhook into position.",
+      "Keep your head on the outside of their body, on the same side as the underhook.",
+      "From the dogfight you have a fork: finish the sweep or circle behind to the back.",
+      "Your trapped leg still needs to control their leg until the sweep finishes."
+    ],
+    "commonMistakes": [
+      "Coming up without the underhook, which walks you into a whizzer and a guillotine.",
+      "Putting the head on the inside, which exposes the neck.",
+      "Staying in the dogfight too long and letting them re-flatten you."
+    ],
+    "relatedMoves": ["old-school-sweep", "half-guard", "underhook", "back-control"]
+  },
+  {
+    "id": "john-wayne-sweep",
+    "name": "John Wayne sweep",
+    "aliases": [],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A half guard sweep where the bottom player controls the opponent's far leg and uses their own legs to lift and turn the opponent over the top, ending in a dominant position.",
+    "keyDetails": [
+      "Controlling the far leg is what removes the opponent's ability to post out.",
+      "An angle away from the opponent's hips makes the lift much easier.",
+      "Lift and rotate together rather than trying to push them straight over."
+    ],
+    "commonMistakes": [
+      "Attempting the lift while flat on the back and square to the opponent.",
+      "Letting the far leg slip free before the sweep completes.",
+      "Relying on strength instead of the angle and the off-balance."
+    ],
+    "relatedMoves": ["half-guard", "old-school-sweep", "deep-half-guard"]
+  },
+  {
+    "id": "waiter-sweep",
+    "name": "Waiter sweep",
+    "aliases": ["Muscle sweep"],
+    "moveType": "sweep",
+    "position": "half-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From deep half guard, the bottom player cups the opponent's far leg and presses upward like carrying a tray, lifting their base off the mat and rolling them over.",
+    "keyDetails": [
+      "You must be fully underneath the opponent's hips before the lift will work.",
+      "The lifting arm supports under their thigh, close to the hip, not out near the knee.",
+      "Turning your body as you lift is what sends them over rather than straight up."
+    ],
+    "commonMistakes": [
+      "Lifting from too far away, where their weight is not over you.",
+      "Pressing with the arm alone rather than using the whole body to turn.",
+      "Losing control of their near leg during the rotation."
+    ],
+    "relatedMoves": ["deep-half-guard", "half-guard", "old-school-sweep"]
+  },
+  {
+    "id": "omoplata-sweep",
+    "name": "Omoplata sweep",
+    "aliases": ["Omoplata roll-through"],
+    "moveType": "sweep",
+    "position": "closed-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "When the opponent rolls or postures out of an omoplata, the attacker follows the movement and uses the shoulder lock control to sweep them over into a top position instead of chasing the submission.",
+    "keyDetails": [
+      "Hold the hip or the belt so you travel with them instead of losing the connection.",
+      "The sweep and the submission are the same position; you take whichever the opponent gives.",
+      "Keep the leg over the shoulder throughout so the control never releases."
+    ],
+    "commonMistakes": [
+      "Chasing the submission when the opponent has already posted out.",
+      "Letting go of the hip control, which lets them roll away free.",
+      "Sitting up too slowly, so they re-establish posture and base."
+    ],
+    "relatedMoves": ["omoplata", "closed-guard", "pendulum-sweep", "triangle-choke"]
+  },
+  {
+    "id": "berimbolo",
+    "name": "Berimbolo",
+    "aliases": ["Berimbolo back take"],
+    "moveType": "transition",
+    "position": "de-la-riva-guard",
+    "category": "guard",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "An inverted rotation from De La Riva guard where the bottom player spins underneath the opponent to come out behind them and take the back. A signature technique of the modern competitive guard game.",
+    "keyDetails": [
+      "The De La Riva hook and a grip on the far collar or belt control the rotation.",
+      "Invert under their hips rather than rolling out to the side.",
+      "The goal is the back, so establish hooks as you come out of the rotation.",
+      "It is grip-dependent and works best in the gi, where the collar grip is reliable."
+    ],
+    "commonMistakes": [
+      "Inverting without secure grips, which just puts you on your shoulders under a passer.",
+      "Rotating too slowly, so the opponent steps away before you finish.",
+      "Coming out of the roll without getting hooks in and settling for a scramble."
+    ],
+    "relatedMoves": ["de-la-riva-guard", "back-control", "de-la-riva-sweep"]
+  },
+  {
+    "id": "arm-drag",
+    "name": "Arm drag",
+    "aliases": ["Drag", "Arrasto"],
+    "moveType": "transition",
+    "position": "butterfly-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "Grabbing the opponent's wrist and triceps and pulling their arm across your body, which turns their shoulders and exposes their back or side. Works seated, standing, and from most guards.",
+    "keyDetails": [
+      "Two points of contact — wrist and triceps — give you control of the whole arm.",
+      "Drag the arm across your centre line so their shoulders turn away from you.",
+      "Move your own body to the outside as you drag; the drag alone does not take the back.",
+      "It works identically standing and seated, which makes it high-value to drill."
+    ],
+    "commonMistakes": [
+      "Pulling the arm without moving your own hips, so they simply re-square.",
+      "Gripping only the wrist, which lets them circle the elbow free.",
+      "Dragging and then pausing instead of immediately attacking the exposed back."
+    ],
+    "relatedMoves": ["butterfly-guard", "back-control", "russian-tie", "butterfly-sweep", "collar-drag"]
+  },
+  {
+    "id": "collar-drag",
+    "name": "Collar drag",
+    "aliases": [],
+    "moveType": "transition",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi variation of the arm drag using a collar grip to pull the opponent's upper body down and past you, creating an angle to come up behind them or take the back.",
+    "keyDetails": [
+      "Pull the collar down and across rather than straight toward you.",
+      "Your body has to move as the drag happens — off the line they are travelling on.",
+      "It works particularly well from a seated guard against a standing passer."
+    ],
+    "commonMistakes": [
+      "Pulling the collar while staying square in front of them.",
+      "Holding the collar too loosely to break their posture.",
+      "Failing to follow up immediately once they are dragged past."
+    ],
+    "relatedMoves": ["arm-drag", "open-guard", "back-control", "collar-sleeve-guard"]
+  },
+  {
+    "id": "guard-retention",
+    "name": "Guard retention",
+    "aliases": ["Guard recovery"],
+    "moveType": "movement",
+    "position": "open-guard",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The skill of keeping your legs between you and the opponent as they try to pass, using frames, hip movement, and leg repositioning. Less a single technique than the connective tissue of all guard play.",
+    "keyDetails": [
+      "Frames buy time and space; hips convert that space into a recovered guard.",
+      "Keep at least one leg or frame between you and the opponent at all times.",
+      "Turn to face the opponent constantly — passing happens when you get flattened and square.",
+      "Retention is reactive: you move because they moved, which is why drilling it live matters."
+    ],
+    "commonMistakes": [
+      "Waiting until the pass is nearly complete before reacting.",
+      "Framing with straight, locked arms that collapse under pressure.",
+      "Lying flat on the back rather than staying on a hip."
+    ],
+    "relatedMoves": ["open-guard", "shrimp-escape", "granby-roll", "closed-guard", "half-guard"]
+  },
+  {
+    "id": "guard-pull",
+    "name": "Guard pull",
+    "aliases": ["Pulling guard"],
+    "moveType": "transition",
+    "position": "standing",
+    "category": "guard",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Deliberately sitting or lying down from standing to bring the fight to the ground into your guard, rather than contesting the takedown. A common strategic choice in sport jiu-jitsu.",
+    "keyDetails": [
+      "Establish grips before you sit — pulling guard without grips gives away top position for free.",
+      "Sit down close to the opponent so you land in a connected guard, not out of range.",
+      "Pull them down with you rather than simply dropping away from them.",
+      "Know the ruleset: guard pulling is scored and penalised differently across organisations."
+    ],
+    "commonMistakes": [
+      "Sitting down with no grips, handing over a free passing opportunity.",
+      "Pulling from too far away and landing in a disconnected open guard.",
+      "Flopping straight onto the back instead of landing seated and facing them."
+    ],
+    "relatedMoves": ["closed-guard", "open-guard", "collar-sleeve-guard", "de-la-riva-guard"]
+  }
+]

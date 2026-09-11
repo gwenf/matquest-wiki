@@ -1,0 +1,313 @@
+[
+  {
+    "id": "shrimp-escape",
+    "name": "Shrimp",
+    "aliases": ["Hip escape", "Fuga de quadril", "Elbow escape movement"],
+    "moveType": "movement",
+    "position": "side-control",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The foundational hip movement of jiu-jitsu: bridging slightly onto one shoulder and pushing off a foot to move the hips away from the opponent, creating space to insert a leg or frame.",
+    "keyDetails": [
+      "Push off the mat with the foot and move the hips away, not the shoulders.",
+      "Frames must be in place before you shrimp, or the space closes as fast as you make it.",
+      "Turn onto your side as you move rather than sliding flat on your back.",
+      "It is the base movement for almost every bottom escape, which is why it is drilled endlessly."
+    ],
+    "commonMistakes": [
+      "Shrimping flat on the back, which moves almost nothing.",
+      "Moving the shoulders away instead of the hips.",
+      "Creating space and then not immediately filling it with a knee or a frame."
+    ],
+    "relatedMoves": ["elbow-knee-escape", "side-control-escape", "guard-retention", "bridge-and-roll-escape"]
+  },
+  {
+    "id": "bridge-and-roll-escape",
+    "name": "Bridge and roll",
+    "aliases": ["Upa", "Upa escape", "Bridge escape"],
+    "moveType": "escape",
+    "position": "mount",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The classic mount escape: trap one of the opponent's arms and the leg on the same side, then bridge explosively over that shoulder to roll them off and land inside their guard.",
+    "keyDetails": [
+      "Trap the arm and the leg on the same side, or they will simply post and stop the roll.",
+      "Bridge over your shoulder, not straight up — the roll is diagonal.",
+      "Drive off both feet with the heels close to your hips for maximum power.",
+      "Turn into them as you land so you finish inside their guard rather than beside them."
+    ],
+    "commonMistakes": [
+      "Bridging without trapping the arm, which lets them post out easily.",
+      "Bridging straight up instead of rolling over the trapped shoulder.",
+      "Bridging with the feet too far from the hips, which kills the power."
+    ],
+    "relatedMoves": ["mount", "upa-escape", "elbow-knee-escape", "shrimp-escape"]
+  },
+  {
+    "id": "upa-escape",
+    "name": "Upa",
+    "aliases": ["Trap and roll"],
+    "moveType": "escape",
+    "position": "mount",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The Portuguese name for the bridging mount escape, generally used to describe the explosive hip drive itself. Commonly taught alongside the elbow-knee escape as the two core answers to mount.",
+    "keyDetails": [
+      "The power comes from the hips and the legs, not from pushing with the arms.",
+      "It works best when the opponent commits their weight forward or posts a hand.",
+      "Pair it with the elbow-knee escape: when one is defended, the other opens up."
+    ],
+    "commonMistakes": [
+      "Using it against a low, based mount where there is nothing to roll.",
+      "Bridging repeatedly without changing the attack when it is defended.",
+      "Forgetting to trap the arm first."
+    ],
+    "relatedMoves": ["bridge-and-roll-escape", "mount", "elbow-knee-escape"]
+  },
+  {
+    "id": "elbow-knee-escape",
+    "name": "Elbow-knee escape",
+    "aliases": ["Elbow escape from mount", "Knee-elbow escape"],
+    "moveType": "escape",
+    "position": "mount",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping mount by framing on the opponent's hip, shrimping to create space, and threading a knee through into half guard and then full guard.",
+    "keyDetails": [
+      "Frame on the hip or thigh, not on the chest — the hip is where the space comes from.",
+      "Shrimp and immediately insert the knee before the space closes.",
+      "Getting one leg out to half guard is a genuine win; do not rush for full guard.",
+      "Keep your elbows tight to your body so they cannot be isolated."
+    ],
+    "commonMistakes": [
+      "Pushing on the chest, which is strong for them and weak for you.",
+      "Shrimping without a frame, so the opponent simply follows your hips.",
+      "Letting the elbows drift away from the body and getting armbarred."
+    ],
+    "relatedMoves": ["mount", "shrimp-escape", "bridge-and-roll-escape", "half-guard"]
+  },
+  {
+    "id": "side-control-escape",
+    "name": "Side control escape",
+    "aliases": ["Escaping side control", "Ghost escape"],
+    "moveType": "escape",
+    "position": "side-control",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Recovering guard or turning out from underneath side control, usually by framing on the neck and hip, bridging to create space, and shrimping a knee back in.",
+    "keyDetails": [
+      "Establish frames first: one forearm on the hip, one on the neck or shoulder.",
+      "Bridge to move them, then shrimp into the space the bridge created — in that order.",
+      "Getting to your side facing them is the real goal; guard recovery follows from it.",
+      "If the knee will not fit, turning away to turtle is a legitimate second option."
+    ],
+    "commonMistakes": [
+      "Trying to bench-press the opponent off instead of framing and moving the hips.",
+      "Shrimping before bridging, so there is no space to move into.",
+      "Turning flat onto the back, which is exactly what the top player wants."
+    ],
+    "relatedMoves": ["side-control", "shrimp-escape", "bridge-and-roll-escape", "guard-retention", "turtle"]
+  },
+  {
+    "id": "knee-on-belly-escape",
+    "name": "Knee-on-belly escape",
+    "aliases": ["Escaping knee ride"],
+    "moveType": "escape",
+    "position": "knee-on-belly",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping the knee ride by framing against the knee and hip, turning to the side, and creating enough space to insert a leg and recover guard.",
+    "keyDetails": [
+      "Frame on the knee with both hands and turn your hips toward the opponent's legs.",
+      "Bridge to lift the knee momentarily, then shrimp into the space.",
+      "Act early — knee-on-belly gets harder to escape the longer it is settled.",
+      "Never push the knee with a straight arm; keep the elbows bent and connected."
+    ],
+    "commonMistakes": [
+      "Pushing the knee with straight arms, which gets your arm attacked.",
+      "Turning away from the opponent, giving up the back.",
+      "Waiting passively and absorbing the pressure instead of moving immediately."
+    ],
+    "relatedMoves": ["knee-on-belly", "shrimp-escape", "side-control-escape", "guard-retention"]
+  },
+  {
+    "id": "back-escape",
+    "name": "Back escape",
+    "aliases": ["Escaping back control", "Shoulder slide escape"],
+    "moveType": "escape",
+    "position": "back-control",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping back control by defending the neck, sliding the shoulders down to the mat toward the choking-arm side, and working the hips out to turn in and face the opponent.",
+    "keyDetails": [
+      "Neck defence comes first and never stops — the escape is worthless if you get choked doing it.",
+      "Slide your shoulders toward the mat on the side of their choking arm.",
+      "Clear one hook at a time with your own leg or hand rather than trying to clear both.",
+      "Once your back is flat on the mat you are winning; turn in from there."
+    ],
+    "commonMistakes": [
+      "Sliding toward the wrong shoulder, straight into the choking arm's power.",
+      "Prying at the hooks while leaving the neck exposed.",
+      "Turning in too early, before the hooks are cleared, which gives up the choke."
+    ],
+    "relatedMoves": ["back-control", "rear-naked-choke", "body-triangle", "turtle"]
+  },
+  {
+    "id": "granby-roll",
+    "name": "Granby roll",
+    "aliases": ["Shoulder roll", "Granby"],
+    "moveType": "movement",
+    "position": "turtle",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "A wrestling roll over the shoulders used to invert and spin out of a bad position or to recover guard when the opponent is passing. Rolls over the upper back rather than the head or neck.",
+    "keyDetails": [
+      "Roll across the shoulder line, never over the top of the head or neck.",
+      "Keep tight and compact through the roll so there is nothing for them to grab.",
+      "It is a way of changing the angle of your hips when you cannot move them normally.",
+      "Come out facing the opponent, not with your back turned."
+    ],
+    "commonMistakes": [
+      "Rolling on the head or neck, which is both slow and unsafe.",
+      "Rolling loosely, so the opponent simply follows you around.",
+      "Using it when there is no space, which just hands over the back."
+    ],
+    "relatedMoves": ["turtle", "guard-retention", "sit-out", "shrimp-escape"]
+  },
+  {
+    "id": "sit-out",
+    "name": "Sit-out",
+    "aliases": ["Sit out", "Sit-out and turn"],
+    "moveType": "escape",
+    "position": "turtle",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Wrestling",
+    "description": "From turtle or a bottom wrestling position, kicking one leg through and underneath to turn and face the opponent, often used to escape or to reverse them.",
+    "keyDetails": [
+      "Kick the leg through and sit onto the hip, turning to face the opponent in one motion.",
+      "Clear their arm or grip on the side you are sitting out toward first.",
+      "Speed is the point — a slow sit-out just exposes your back.",
+      "Finish by facing them or by continuing around behind them."
+    ],
+    "commonMistakes": [
+      "Sitting out while they still have a tight waist or a hook in.",
+      "Moving slowly enough that they can follow and take the back.",
+      "Sitting out into the side where they already have control."
+    ],
+    "relatedMoves": ["turtle", "granby-roll", "back-escape", "front-headlock"]
+  },
+  {
+    "id": "technical-stand-up",
+    "name": "Technical stand-up",
+    "aliases": ["Technical get-up", "Standing in base"],
+    "moveType": "movement",
+    "position": "open-guard",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Standing up from the ground safely by posting on one hand and the opposite foot, keeping the other leg forward as a shield against the opponent while you rise.",
+    "keyDetails": [
+      "Post on the hand and the opposite foot, keeping the free hand up to defend.",
+      "The forward leg stays between you and the opponent the whole time.",
+      "Look at the opponent throughout — never turn away to stand.",
+      "It is the safest way to disengage and reset to standing."
+    ],
+    "commonMistakes": [
+      "Standing straight up with both hands on the mat and no guard.",
+      "Turning away from the opponent while rising.",
+      "Rising too slowly, which gives them time to close the distance."
+    ],
+    "relatedMoves": ["open-guard", "guard-retention", "shrimp-escape"]
+  },
+  {
+    "id": "headlock-escape",
+    "name": "Headlock escape",
+    "aliases": ["Escaping scarf hold", "Kesa gatame escape"],
+    "moveType": "escape",
+    "position": "scarf-hold",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping scarf hold or a side headlock by freeing the trapped arm, framing against the opponent's body, and either bridging them backward or turning in to recover guard.",
+    "keyDetails": [
+      "Freeing the trapped arm is the first priority; everything else follows from it.",
+      "Frame into their hip or lower back to stop them settling their weight.",
+      "Bridging backward over your own shoulder exploits the narrow base of scarf hold.",
+      "Getting to your side and facing them is the goal, as with all bottom escapes."
+    ],
+    "commonMistakes": [
+      "Trying to escape with the near arm still pinned under their armpit.",
+      "Bridging into their strong side rather than toward their weak, narrow base.",
+      "Staying flat and absorbing pressure instead of moving immediately."
+    ],
+    "relatedMoves": ["scarf-hold", "side-control-escape", "bridge-and-roll-escape", "kuzure-kesa-gatame"]
+  },
+  {
+    "id": "north-south-escape",
+    "name": "North-south escape",
+    "aliases": ["Escaping north south"],
+    "moveType": "escape",
+    "position": "north-south",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping from underneath north-south by framing on the hips, turning to one side, and moving out to recover guard or reach the opponent's side.",
+    "keyDetails": [
+      "Frame on both of the opponent's hips to stop them settling their weight on your chest.",
+      "Turn to one side and bring a knee toward your chest to make a path out.",
+      "Moving toward one side beats bridging straight up into their weight.",
+      "Protect the arms — north-south is a strong position for kimura and arm attacks."
+    ],
+    "commonMistakes": [
+      "Pushing straight up against their chest, which is their strongest direction.",
+      "Leaving the arms loose where they can be isolated.",
+      "Staying square underneath rather than committing to one side."
+    ],
+    "relatedMoves": ["north-south", "side-control-escape", "kimura", "shrimp-escape"]
+  },
+  {
+    "id": "guillotine-defense",
+    "name": "Guillotine defence",
+    "aliases": ["Defending the guillotine"],
+    "moveType": "escape",
+    "position": "front-headlock",
+    "category": "escapes",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Defending a guillotine choke by improving head and shoulder position, relieving the pressure on the neck, and moving to the side where the choke has no leverage.",
+    "keyDetails": [
+      "Get your shoulder into the side of their neck and turn your head to relieve pressure.",
+      "Moving to the same side as the choking arm takes the leverage away.",
+      "Posture and hand-fighting matter more than trying to rip the arm off.",
+      "Defend early — a fully locked guillotine with the arm in is much harder to escape."
+    ],
+    "commonMistakes": [
+      "Pulling straight back, which tightens the choke rather than loosening it.",
+      "Staying on the wrong side of the choking arm.",
+      "Panicking and burning energy instead of methodically improving position."
+    ],
+    "relatedMoves": ["guillotine-choke", "front-headlock", "turtle", "sprawl"]
+  }
+]

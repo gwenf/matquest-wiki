@@ -1,0 +1,170 @@
+[
+  {
+    "id": "straight-ankle-lock",
+    "name": "Straight ankle lock",
+    "aliases": ["Achilles lock", "Straight footlock", "Ashi garami footlock"],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A leg lock applying pressure to the ankle and Achilles tendon by trapping the foot under the armpit and extending the hips. The most widely legal leg lock across rulesets.",
+    "keyDetails": [
+      "Trap their foot high in your armpit so their heel cannot slip out.",
+      "Your forearm blade goes across the Achilles tendon, not across the soft calf.",
+      "The finish comes from bridging the hips and arching, not from pulling with the arms.",
+      "Control the position with your legs first; a footlock without control is easy to escape."
+    ],
+    "commonMistakes": [
+      "Letting the foot slide down so the heel escapes past your armpit.",
+      "Pulling with the arms instead of extending the hips.",
+      "Attacking before the leg entanglement is established."
+    ],
+    "relatedMoves": ["single-leg-x-guard", "fifty-fifty", "toe-hold", "leg-lock-safety", "heel-hook"]
+  },
+  {
+    "id": "heel-hook",
+    "name": "Heel hook",
+    "aliases": ["Inside heel hook", "Outside heel hook"],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "Catch wrestling",
+    "description": "A rotational leg lock that twists the heel to apply torque to the knee. Extremely effective and correspondingly dangerous, because it damages ligaments before pain gives a clear warning.",
+    "keyDetails": [
+      "Control the hip and the knee line first — without that control there is no safe attack.",
+      "The heel is the handle; the knee is the joint actually under threat.",
+      "It gives very little warning before injury, so both partners must go slowly.",
+      "It is illegal in many gi rulesets and at lower belt levels. Know your competition rules."
+    ],
+    "commonMistakes": [
+      "Applying it quickly. This is the most common cause of serious training injuries.",
+      "Attacking before controlling the hip, which lets the opponent spin free.",
+      "Training it without agreeing on the rules with your partner first."
+    ],
+    "relatedMoves": ["saddle", "fifty-fifty", "single-leg-x-guard", "leg-lock-safety", "kneebar"]
+  },
+  {
+    "id": "kneebar",
+    "name": "Kneebar",
+    "aliases": ["Hiza juji gatame"],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A joint lock that hyperextends the knee, working like an armbar applied to the leg: the leg is trapped between your own and the hips bridge against the joint.",
+    "keyDetails": [
+      "Pinch your knees together to stop the leg from rotating or sliding out.",
+      "Their kneecap should face away from you so the joint extends the wrong way.",
+      "Bridge the hips against the knee joint smoothly and progressively.",
+      "Control their hip so they cannot spin toward you and relieve the pressure."
+    ],
+    "commonMistakes": [
+      "Letting the knees separate, giving them room to turn the leg.",
+      "Bridging explosively rather than applying steady pressure.",
+      "Attacking without hip control, so they simply rotate out."
+    ],
+    "relatedMoves": ["heel-hook", "saddle", "armbar", "leg-lock-safety", "straight-ankle-lock"]
+  },
+  {
+    "id": "toe-hold",
+    "name": "Toe hold",
+    "aliases": ["Ashi dori garami"],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A rotational lock on the ankle and foot using a figure-four grip on the toes and the heel, twisting the foot to apply pressure to the ankle and knee.",
+    "keyDetails": [
+      "Grip the toes with one hand and figure-four with the other around their ankle.",
+      "Rotate the foot toward their backside rather than pulling it straight.",
+      "It affects the ankle and the knee, so apply it slowly.",
+      "It is banned at lower belt levels in many gi rulesets."
+    ],
+    "commonMistakes": [
+      "Twisting sharply rather than rotating with control.",
+      "Attacking without any leg entanglement, which makes it easy to escape.",
+      "Using it in a ruleset where it is not legal for your division."
+    ],
+    "relatedMoves": ["straight-ankle-lock", "heel-hook", "saddle", "leg-lock-safety"]
+  },
+  {
+    "id": "calf-slicer",
+    "name": "Calf slicer",
+    "aliases": ["Calf crush", "Leg slicer"],
+    "moveType": "submission",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Catch wrestling",
+    "description": "A compression lock where your shin is placed behind the opponent's knee and their leg is folded over it, compressing the calf muscle and the knee joint.",
+    "keyDetails": [
+      "The shin acts as a fulcrum in the back of their knee.",
+      "Folding their lower leg over the fulcrum creates the compression.",
+      "Like all compression locks it can cause damage quickly, so apply gradually.",
+      "It is banned in many gi rulesets below brown belt."
+    ],
+    "commonMistakes": [
+      "Applying it suddenly rather than progressively.",
+      "Failing to control their body, so they roll out of it.",
+      "Using it in competition without checking the rules."
+    ],
+    "relatedMoves": ["kneebar", "bicep-slicer", "leg-lock-safety", "saddle"]
+  },
+  {
+    "id": "electric-chair",
+    "name": "Electric chair",
+    "aliases": ["Crotch ripper"],
+    "moveType": "submission",
+    "position": "half-guard",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "Catch wrestling",
+    "description": "A groin and hip stretch applied from a half guard or lockdown position, where the opponent's legs are separated while their upper body is controlled. Also functions as a sweep.",
+    "keyDetails": [
+      "It is primarily a hip and adductor stretch rather than a joint lock.",
+      "Control the upper body so they cannot simply sit up and relieve the pressure.",
+      "It doubles as a sweep, so take the position if the submission is not there.",
+      "Apply gradually — hip and groin injuries take a long time to heal."
+    ],
+    "commonMistakes": [
+      "Applying it explosively.",
+      "Attempting it without upper-body control.",
+      "Chasing the submission when the sweep is clearly available."
+    ],
+    "relatedMoves": ["half-guard", "leg-lock-safety", "old-school-sweep"]
+  },
+  {
+    "id": "twister",
+    "name": "Twister",
+    "aliases": ["Wrestler's guillotine", "Guillotine (wrestling)"],
+    "moveType": "submission",
+    "position": "back-control",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "no-gi",
+    "origin": "Catch wrestling",
+    "description": "A spinal lock that twists the opponent's upper and lower body in opposite directions, controlling their leg with a lockdown-style hook while turning their head and shoulders the other way.",
+    "keyDetails": [
+      "It is a spine lock, so it requires real care and is banned in many rulesets.",
+      "The leg control and the head control must pull in opposite directions.",
+      "Popularised in modern no-gi by Eddie Bravo's system.",
+      "Because it targets the spine, apply it slowly and release instantly."
+    ],
+    "commonMistakes": [
+      "Applying it fast — spinal locks give little warning.",
+      "Using it in a competition where spine locks are illegal.",
+      "Attempting it without first controlling the leg."
+    ],
+    "relatedMoves": ["back-control", "leg-lock-safety", "half-guard"]
+  }
+]

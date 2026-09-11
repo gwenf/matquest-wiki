@@ -1,0 +1,242 @@
+[
+  {
+    "id": "armbar",
+    "name": "Armbar",
+    "aliases": ["Juji gatame", "Straight armbar", "Arm bar"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A joint lock that hyperextends the opponent's elbow by trapping the arm between your legs with the thumb pointing up, and bridging the hips against the joint. Available from almost every position.",
+    "keyDetails": [
+      "Pinch your knees together so the arm cannot slide out.",
+      "The opponent's thumb should point upward so the elbow bends the wrong way against your hips.",
+      "Keep their arm tight to your chest and control the wrist before lifting the hips.",
+      "Bridge the hips slowly and smoothly rather than jerking — this is a joint, not a rope."
+    ],
+    "commonMistakes": [
+      "Letting the knees come apart, which gives them room to pull the arm free.",
+      "Lifting the hips before the arm is controlled at the wrist.",
+      "Crossing the feet over the face and pushing, rather than clamping the knees."
+    ],
+    "relatedMoves": ["armbar-from-guard", "armbar-from-mount", "triangle-choke", "omoplata", "kimura"]
+  },
+  {
+    "id": "armbar-from-guard",
+    "name": "Armbar from guard",
+    "aliases": ["Juji gatame from guard"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From closed guard, breaking the opponent's posture, creating an angle, and swinging a leg over their head to isolate and extend the arm.",
+    "keyDetails": [
+      "Break their posture and create an angle before attempting to swing the leg over.",
+      "Control the target arm at the wrist or sleeve throughout the transition.",
+      "Your leg comes over the head tight and fast; a slow swing gets stacked.",
+      "It shares its setup with the pendulum sweep, so they flow into each other."
+    ],
+    "commonMistakes": [
+      "Attacking from square on with their posture intact.",
+      "Losing control of the arm during the transition.",
+      "Leaving space under the hips so the opponent can stack and posture out."
+    ],
+    "relatedMoves": ["armbar", "closed-guard", "pendulum-sweep", "triangle-choke", "omoplata"]
+  },
+  {
+    "id": "armbar-from-mount",
+    "name": "Armbar from mount",
+    "aliases": ["Mounted armbar"],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "From mount, isolating one of the opponent's arms, stepping over their head, and sitting back to extend the elbow.",
+    "keyDetails": [
+      "Isolate the arm and clear it across their centre line before moving your leg.",
+      "Move to a high mount or S-mount first so there is room to step over.",
+      "Keep your weight down on their chest during the transition to the top of the head.",
+      "Sit back slowly, staying tight, rather than throwing yourself backward."
+    ],
+    "commonMistakes": [
+      "Stepping over the head before the arm is isolated, losing the mount for nothing.",
+      "Sitting back too far and letting them roll or stack you.",
+      "Letting the arm bend and getting stuck defending instead of finishing."
+    ],
+    "relatedMoves": ["armbar", "mount", "s-mount", "americana", "cross-collar-choke"]
+  },
+  {
+    "id": "kimura",
+    "name": "Kimura",
+    "aliases": ["Gyaku ude garami", "Reverse keylock", "Double wristlock"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A shoulder lock using a figure-four grip on the opponent's wrist and your own forearm, rotating their arm behind their back. Named after Masahiko Kimura. Available from guard, side control, north-south, and standing.",
+    "keyDetails": [
+      "Establish the figure-four grip: your hand on their wrist, your other hand over their arm gripping your own wrist.",
+      "Their elbow must be bent to roughly ninety degrees for the lock to work.",
+      "Move their arm behind their back in an arc, keeping their elbow close to their body.",
+      "Control their body as well as their arm, or they will simply roll out of it."
+    ],
+    "commonMistakes": [
+      "Cranking the arm before the grip and body control are established.",
+      "Letting their elbow straighten, which turns it into a different lock entirely.",
+      "Pulling the arm straight up instead of rotating it behind their back."
+    ],
+    "relatedMoves": ["americana", "closed-guard", "side-control", "north-south", "hip-bump-sweep", "omoplata"]
+  },
+  {
+    "id": "americana",
+    "name": "Americana",
+    "aliases": ["Ude garami", "Keylock", "Figure-four armlock", "Paintbrush"],
+    "moveType": "submission",
+    "position": "side-control",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A shoulder lock from a top pin where the opponent's arm is bent at ninety degrees and rotated toward their head using a figure-four grip. The mirror image of the kimura.",
+    "keyDetails": [
+      "Pin their wrist to the mat first, then thread your other arm underneath for the figure-four.",
+      "Slide the elbow toward their hip as you lift, which is what applies the pressure.",
+      "Keep your chest and shoulder weight on them so they cannot turn into you.",
+      "Lift the elbow rather than pushing the wrist down."
+    ],
+    "commonMistakes": [
+      "Lifting the wrist instead of the elbow, which does nothing.",
+      "Losing the pin while setting the grip, letting them turn in.",
+      "Letting their arm straighten out of the ninety-degree angle."
+    ],
+    "relatedMoves": ["kimura", "side-control", "mount", "armbar-from-mount", "scarf-hold"]
+  },
+  {
+    "id": "omoplata",
+    "name": "Omoplata",
+    "aliases": ["Shoulder lock", "Sankaku garami"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A shoulder lock applied with the legs, where you triangle your leg over the opponent's shoulder and arm, then sit up and rotate to pressure the shoulder joint.",
+    "keyDetails": [
+      "Control their hips or belt so they cannot roll forward out of it.",
+      "Sit up and turn toward their body; the pressure comes from the rotation.",
+      "Their posture must be broken down for your leg to get over the shoulder.",
+      "If they roll, follow them — the sweep is available when the submission is not."
+    ],
+    "commonMistakes": [
+      "Staying flat on the back, which gives them no reason to tap and easy escapes.",
+      "Failing to control the hips, so they somersault free.",
+      "Cranking the leg without sitting up, which has no leverage."
+    ],
+    "relatedMoves": ["omoplata-sweep", "triangle-choke", "closed-guard", "armbar-from-guard", "spider-guard"]
+  },
+  {
+    "id": "wrist-lock",
+    "name": "Wrist lock",
+    "aliases": ["Mão de vaca"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "Bending the opponent's wrist beyond its range of motion, usually by trapping their hand against your body or the mat and applying pressure through the forearm.",
+    "keyDetails": [
+      "Trap the hand so it cannot rotate — the wrist must be isolated from the elbow and shoulder.",
+      "Pressure is applied slowly; the wrist has a very short range before injury.",
+      "It appears everywhere, often when the opponent grips your gi or posts a hand.",
+      "Check your competition ruleset, as wrist locks are not legal at all belt levels."
+    ],
+    "commonMistakes": [
+      "Applying it explosively — wrist locks injure fast and deserve extra care.",
+      "Failing to isolate the wrist, so they rotate the elbow and relieve the pressure.",
+      "Chasing it at the expense of a dominant position."
+    ],
+    "relatedMoves": ["kimura", "americana", "closed-guard"]
+  },
+  {
+    "id": "bicep-slicer",
+    "name": "Bicep slicer",
+    "aliases": ["Biceps slicer", "Arm crush"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "Catch wrestling",
+    "description": "A compression lock where a shin or forearm is placed into the crook of the opponent's elbow and their forearm is pulled against it, compressing the muscle and the joint.",
+    "keyDetails": [
+      "The fulcrum goes into the bend of the elbow, and their arm closes around it.",
+      "It is a compression lock, so it hurts before it damages — but it can damage quickly.",
+      "It is banned in many gi rulesets at lower belts, so check before using it in competition.",
+      "Control their body first, or the pressure is easy to roll away from."
+    ],
+    "commonMistakes": [
+      "Applying it without controlling their hips, so they roll straight out.",
+      "Cranking it suddenly rather than applying pressure gradually.",
+      "Using it in a competition where it is not legal for your belt level."
+    ],
+    "relatedMoves": ["kneebar", "armbar", "closed-guard", "leg-lock-safety"]
+  },
+  {
+    "id": "can-opener",
+    "name": "Can opener",
+    "aliases": ["Neck crank", "Fisherman's crank"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A neck crank applied from inside the opponent's closed guard by gripping behind their head and pulling it toward their chest. Legal in some rulesets and banned in others.",
+    "keyDetails": [
+      "It is a neck crank, not a choke — the pressure is on the cervical spine.",
+      "It is illegal in many competition rulesets, including most gi tournaments.",
+      "Because it targets the spine, it deserves particular care in training.",
+      "It is included here mainly so you can recognise and defend it."
+    ],
+    "commonMistakes": [
+      "Applying it in training without care — neck cranks injure with little warning.",
+      "Using it in a competition where it is banned.",
+      "Relying on it instead of learning to open the guard properly."
+    ],
+    "relatedMoves": ["closed-guard", "standing-guard-break", "leg-lock-safety"]
+  },
+  {
+    "id": "leg-lock-safety",
+    "name": "Submission safety",
+    "aliases": ["Tapping", "Leg lock safety", "Training safely"],
+    "moveType": "control",
+    "position": "leg-entanglement",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Not a technique but the practice around submissions: apply slowly, tap early, release immediately, and know which submissions are legal at your level. Especially relevant for heel hooks, neck cranks, and compression locks.",
+    "keyDetails": [
+      "Apply every submission progressively. Speed is what causes injuries, not the technique.",
+      "Tap early and often. There is nothing to win in training and a lot to lose.",
+      "Release the instant your partner taps, speaks, or signals in any way.",
+      "Heel hooks and neck cranks give very little warning before damage — treat them differently."
+    ],
+    "commonMistakes": [
+      "Cranking a submission on to prove it works rather than applying it with control.",
+      "Refusing to tap to a fully locked submission out of pride.",
+      "Applying a submission that is illegal for your belt or ruleset out of habit."
+    ],
+    "relatedMoves": ["heel-hook", "kneebar", "can-opener", "bicep-slicer"]
+  }
+]

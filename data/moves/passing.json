@@ -1,0 +1,358 @@
+[
+  {
+    "id": "guard-passing",
+    "name": "Guard passing",
+    "aliases": [
+      "Passing the guard",
+      "Passagem de guarda"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Getting past the opponent's legs to establish a dominant top position. Passing is best understood as a set of principles — control the hips, beat the legs, settle the pin — rather than a list of individual techniques.",
+    "keyDetails": [
+      "Control the hips first. Legs can only defend where the hips let them go.",
+      "Pressure and speed are alternative strategies, not opposites — good passers use both.",
+      "The pass is not finished until the pin is settled; most passes are lost in the last moment.",
+      "Grips and head position dictate which pass is available to you."
+    ],
+    "commonMistakes": [
+      "Attacking the legs directly without controlling the hips.",
+      "Standing up into the guard with no grips and no plan.",
+      "Celebrating the pass before establishing chest-to-chest control, and losing it."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "torreando-pass",
+      "over-under-pass",
+      "double-under-pass",
+      "leg-drag-pass",
+      "side-control"
+    ]
+  },
+  {
+    "id": "knee-slice-pass",
+    "name": "Knee slice pass",
+    "aliases": [
+      "Knee cut",
+      "Knee slide",
+      "Knee through pass"
+    ],
+    "moveType": "pass",
+    "position": "half-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player slices one knee across the opponent's thigh, cutting through the guard on an angle while controlling the upper body. One of the highest-percentage passes at every level.",
+    "keyDetails": [
+      "Get the underhook or a strong shoulder pressure on the far side before you cut.",
+      "Drive the knee across on a diagonal, not straight down, and keep the hips low.",
+      "Pin the opponent's bottom leg with your trailing leg so they cannot recover half guard.",
+      "Head position matters: your head should be on the same side as your underhook."
+    ],
+    "commonMistakes": [
+      "Cutting the knee through while the opponent still has a knee shield or frame in place.",
+      "Letting the far arm go, which gives them the underhook and the come-up.",
+      "Rushing to the pin and leaving the trailing leg behind for them to trap."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "half-guard",
+      "knee-shield-half-guard",
+      "side-control",
+      "crossface"
+    ]
+  },
+  {
+    "id": "torreando-pass",
+    "name": "Toreando pass",
+    "aliases": [
+      "Torreando",
+      "Bullfighter pass",
+      "Toreada"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player grips both of the opponent's legs at the knees or pants and steers them to one side like a bullfighter's cape, then moves around to the other side into the pin.",
+    "keyDetails": [
+      "Push the legs down and across, away from your passing side, to pin them out of the way.",
+      "Move your own feet quickly — this is a speed and angle pass, not a pressure pass.",
+      "Keep your hips back and out of range of their hooks until the legs are cleared.",
+      "Land with chest-to-chest connection rather than just arriving beside them."
+    ],
+    "commonMistakes": [
+      "Pushing the legs straight down without moving your own body around them.",
+      "Letting the hips drift too close, giving them a hook or a frame.",
+      "Running around the legs without settling the pin, so they recover guard."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "open-guard",
+      "leg-drag-pass",
+      "side-control",
+      "knee-on-belly"
+    ]
+  },
+  {
+    "id": "leg-drag-pass",
+    "name": "Leg drag pass",
+    "aliases": [
+      "Leg drag"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player pulls one of the opponent's legs across their own body and pins it to the mat, taking away the hips' ability to turn back in, then settles into the pass from the side.",
+    "keyDetails": [
+      "Dragging the leg across misaligns the opponent's hips from their shoulders.",
+      "Once the leg is dragged, put your weight on it and connect your hip to theirs.",
+      "Control the upper body with a grip or underhook or they will simply turn back in.",
+      "It is a hub position — from the leg drag you can settle, back-step, or move to the back."
+    ],
+    "commonMistakes": [
+      "Dragging the leg but leaving the upper body free to rotate back.",
+      "Standing too upright after the drag instead of connecting hips.",
+      "Letting the dragged leg slide back underneath you."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "torreando-pass",
+      "open-guard",
+      "back-control",
+      "side-control"
+    ]
+  },
+  {
+    "id": "over-under-pass",
+    "name": "Over-under pass",
+    "aliases": [
+      "Over under"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A heavy pressure pass where the top player takes an underhook on one of the opponent's legs and an over-grip on the other, then drives forward with the shoulder and hips to grind through the guard.",
+    "keyDetails": [
+      "Shoulder pressure into the opponent's thigh or torso is what makes the pass work.",
+      "Keep your head on the over side to stop them from turning into you.",
+      "Drive with the legs and hips — this pass is slow and heavy by design.",
+      "Stay low; lifting your hips gives them room to reframe."
+    ],
+    "commonMistakes": [
+      "Passing too high and getting caught in a triangle or a guillotine.",
+      "Standing up mid-pass, which releases all the pressure you built.",
+      "Letting the underhooked leg free before your chest connects."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "double-under-pass",
+      "side-control",
+      "half-guard"
+    ]
+  },
+  {
+    "id": "double-under-pass",
+    "name": "Double under pass",
+    "aliases": [
+      "Double unders pass",
+      "Stack pass"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player threads both arms under the opponent's legs, lifts the hips, and stacks their weight forward over them before sliding around to a pin.",
+    "keyDetails": [
+      "Lock the hands under the hips or grip the belt to control the whole lower body.",
+      "Stack their weight over their own shoulders to take away hip mobility.",
+      "Walk your feet toward their head as you stack rather than pushing with the arms.",
+      "Come around to the side low and connected, not high over the top."
+    ],
+    "commonMistakes": [
+      "Stacking with the head too low, which invites a guillotine or a back take.",
+      "Lifting with the back instead of walking the hips forward.",
+      "Releasing the stack too early so they can bring the legs back in."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "over-under-pass",
+      "side-control",
+      "closed-guard"
+    ]
+  },
+  {
+    "id": "long-step-pass",
+    "name": "Long step pass",
+    "aliases": [
+      "Backstep pass",
+      "Back step"
+    ],
+    "moveType": "pass",
+    "position": "half-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "The top player steps their trailing leg back and around in a large step, turning away from the opponent momentarily to clear their legs and arrive on the far side.",
+    "keyDetails": [
+      "Commit to the step — a half-step leaves you in the worst of both positions.",
+      "Keep an upper-body connection through the turn so they cannot follow you.",
+      "It pairs with the knee slice: when they block the cut, you back-step instead.",
+      "Re-establish chest contact immediately on landing."
+    ],
+    "commonMistakes": [
+      "Turning away without upper-body control, which exposes your back.",
+      "Stepping too short and landing back in the same guard.",
+      "Pausing after the step instead of settling into the pin."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "half-guard",
+      "guard-passing",
+      "side-control"
+    ]
+  },
+  {
+    "id": "smash-pass",
+    "name": "Smash pass",
+    "aliases": [
+      "Shin smash",
+      "Body lock pass"
+    ],
+    "moveType": "pass",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A pressure-based family of passes where the top player flattens the opponent's legs to one side by pressing their own shin or body weight across them, then walks around the smashed legs.",
+    "keyDetails": [
+      "Trap the legs to one side and keep them pinned with weight, not with the hands.",
+      "Stay chest-down and heavy; lifting up gives them the space to reguard.",
+      "Walk around the top of the legs rather than trying to step over them."
+    ],
+    "commonMistakes": [
+      "Using arm strength to hold the legs down instead of body weight.",
+      "Letting the bottom knee come back in front of your hip.",
+      "Rushing around before the legs are genuinely flattened."
+    ],
+    "relatedMoves": [
+      "guard-passing",
+      "over-under-pass",
+      "leg-drag-pass",
+      "side-control"
+    ]
+  },
+  {
+    "id": "standing-guard-break",
+    "name": "Standing guard break",
+    "aliases": [
+      "Closed guard break",
+      "Standing guard opening"
+    ],
+    "moveType": "pass",
+    "position": "closed-guard",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Standing up inside the opponent's closed guard to use gravity and posture to force the legs open, which is the necessary first step before any pass of the closed guard.",
+    "keyDetails": [
+      "Establish posture and control their hips or collar before you stand.",
+      "Stand with one knee up, keeping a strong base, rather than standing straight up.",
+      "Push down on the knee or thigh to break the ankles apart once you are standing.",
+      "Expect the sweep attempts that come with standing and keep your base wide."
+    ],
+    "commonMistakes": [
+      "Standing with a broken posture, which makes you easy to sweep or submit.",
+      "Standing square with both knees straight, giving up all base.",
+      "Leaving the arms low where they can be attacked as you rise."
+    ],
+    "relatedMoves": [
+      "closed-guard",
+      "guard-passing",
+      "lumberjack-sweep",
+      "knee-slice-pass"
+    ]
+  },
+  {
+    "id": "headquarters-position",
+    "name": "Headquarters",
+    "aliases": [
+      "HQ position",
+      "Combat base passing position"
+    ],
+    "moveType": "control",
+    "position": "open-guard",
+    "category": "passing",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A passing control position where the top player wedges one knee between the opponent's legs while the other leg is posted out, creating a hub from which several passes become available.",
+    "keyDetails": [
+      "The inside knee splits the opponent's legs and takes away half their guard options.",
+      "It is a decision point, not a destination — knee slice, back step, and leg drag all branch from here.",
+      "Keep your posted foot heavy and wide so you are not swept off the position.",
+      "Grips on the legs or upper body determine which branch is open."
+    ],
+    "commonMistakes": [
+      "Settling in headquarters without attacking, letting them build a new guard.",
+      "Letting the inside knee get pushed out or hooked.",
+      "Posting the outside leg too narrow, which makes you easy to off-balance."
+    ],
+    "relatedMoves": [
+      "knee-slice-pass",
+      "long-step-pass",
+      "leg-drag-pass",
+      "guard-passing"
+    ]
+  },
+  {
+    "id": "guard-to-mount-transition",
+    "name": "Passing to mount",
+    "aliases": [
+      "Guard to mount",
+      "Mount transition"
+    ],
+    "moveType": "transition",
+    "position": "side-control",
+    "category": "passing",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Moving from a passed guard or side control up into mount, usually by stepping or sliding the knee across the opponent's belt line while maintaining upper-body control.",
+    "keyDetails": [
+      "Control the far hip or arm before moving the leg, or they will recover guard in the gap.",
+      "Slide the knee across tight to the body rather than swinging the leg over high.",
+      "Keep your chest connected throughout; the transition is where most positions are lost.",
+      "Land in a high mount rather than sitting low on the hips."
+    ],
+    "commonMistakes": [
+      "Swinging the leg over high, giving them space to shrimp underneath.",
+      "Losing upper-body connection mid-transition.",
+      "Transitioning without controlling the far side, so they turn in and recover."
+    ],
+    "relatedMoves": [
+      "side-control",
+      "mount",
+      "knee-on-belly",
+      "guard-passing"
+    ]
+  }
+]

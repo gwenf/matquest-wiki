@@ -1,0 +1,386 @@
+[
+  {
+    "id": "rear-naked-choke",
+    "name": "Rear naked choke",
+    "aliases": ["RNC", "Mata leão", "Mata leao", "Hadaka jime", "Lion killer"],
+    "moveType": "submission",
+    "position": "back-control",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A blood choke from back control where one arm wraps the neck with the elbow under the chin, the hand grips the opposite biceps, and the second hand goes behind the head to close the strangle.",
+    "keyDetails": [
+      "The choking arm's elbow must be lined up under the chin, centred on the throat.",
+      "Grip your own biceps and place the second hand behind their head, not on top of it.",
+      "The squeeze is a chest expansion, not an arm curl — bring the elbows together.",
+      "Strip their defensive hands first; fighting the grip battle is most of the work."
+    ],
+    "commonMistakes": [
+      "Choking across the jaw or chin instead of under it.",
+      "Squeezing with the arms alone rather than expanding the chest.",
+      "Going for the choke before the hooks and upper-body control are secure."
+    ],
+    "relatedMoves": ["back-control", "body-triangle", "bow-and-arrow-choke", "back-escape"]
+  },
+  {
+    "id": "triangle-choke",
+    "name": "Triangle choke",
+    "aliases": ["Sankaku jime", "Triangle"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A blood choke applied with the legs, trapping the opponent's head and one arm in a figure-four so their own shoulder closes one side of the strangle and your thigh closes the other.",
+    "keyDetails": [
+      "One arm in, one arm out — this is what makes the strangle work.",
+      "Create an angle by turning your hips perpendicular to them; a square triangle rarely finishes.",
+      "Pull the head down and bring the trapped arm across their neck.",
+      "Lock your ankle behind your own knee and squeeze the knees together."
+    ],
+    "commonMistakes": [
+      "Squeezing straight on without creating an angle.",
+      "Leaving the trapped arm on their own side of the neck rather than across.",
+      "Locking ankle-to-ankle instead of putting the ankle behind the knee."
+    ],
+    "relatedMoves": ["armbar-from-guard", "omoplata", "closed-guard", "spider-guard", "s-mount"]
+  },
+  {
+    "id": "arm-triangle-choke",
+    "name": "Arm triangle choke",
+    "aliases": ["Head and arm choke", "Kata gatame"],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "Judo",
+    "description": "A choke using your own arm and the opponent's shoulder to compress both sides of their neck, typically finished from side control after sliding off to the side.",
+    "keyDetails": [
+      "Their arm must be across their own neck, pressed by their shoulder into the far carotid.",
+      "Your head goes tight to theirs and your shoulder drives into the near side.",
+      "Come off to the side and drive your hips forward to tighten the finish.",
+      "Walking your hips toward their head increases the pressure considerably."
+    ],
+    "commonMistakes": [
+      "Trying to finish while still square on top, where there is no compression.",
+      "Leaving space between your head and their shoulder.",
+      "Letting their trapped arm slip back down to their side."
+    ],
+    "relatedMoves": ["mount", "side-control", "darce-choke", "north-south-choke"]
+  },
+  {
+    "id": "guillotine-choke",
+    "name": "Guillotine choke",
+    "aliases": ["Guillotine", "Front choke", "Mae hadaka jime"],
+    "moveType": "submission",
+    "position": "front-headlock",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A front choke where the opponent's head is trapped under your arm and their neck is compressed between your forearm and your body. Comes in arm-in and high-elbow variations.",
+    "keyDetails": [
+      "Get the forearm blade across the throat rather than under the jaw.",
+      "Pull their head up and into your chest as you extend your body.",
+      "Closing the guard or hooking a leg stops them from moving out of the choke.",
+      "The arm-in and high-elbow versions finish differently; know which one you have."
+    ],
+    "commonMistakes": [
+      "Pulling on the head rather than lifting and extending through their neck.",
+      "Leaving space between your body and their shoulder for them to escape into.",
+      "Attempting it without controlling their body, so they simply walk around."
+    ],
+    "relatedMoves": ["front-headlock", "snap-down", "closed-guard", "darce-choke", "guillotine-defense"]
+  },
+  {
+    "id": "darce-choke",
+    "name": "D'arce choke",
+    "aliases": ["Darce", "Brabo choke"],
+    "moveType": "submission",
+    "position": "front-headlock",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A head-and-arm choke where your arm threads under the opponent's near arm and across the back of their neck, with the other arm completing the figure-four, compressing their neck against their own shoulder.",
+    "keyDetails": [
+      "Thread the arm deep so your biceps is against the side of their neck.",
+      "Their trapped arm must stay in; if it escapes, the choke disappears.",
+      "Drop your hips and drive your chest down to tighten the compression.",
+      "It is commonly found from a front headlock or when passing a turtled opponent."
+    ],
+    "commonMistakes": [
+      "Threading the arm too shallow, so there is no pressure on the neck.",
+      "Finishing before the figure-four is locked.",
+      "Letting them straighten their trapped arm and clear it."
+    ],
+    "relatedMoves": ["anaconda-choke", "front-headlock", "arm-triangle-choke", "turtle", "guillotine-choke"]
+  },
+  {
+    "id": "anaconda-choke",
+    "name": "Anaconda choke",
+    "aliases": ["Anaconda"],
+    "moveType": "submission",
+    "position": "front-headlock",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A head-and-arm choke from a front headlock where your arm threads under the opponent's near arm and around their neck, finished by rolling them onto their side and driving in.",
+    "keyDetails": [
+      "The arm threads through the same gap as a d'arce, but the finish direction differs.",
+      "Roll the opponent toward the side of the trapped arm and come up on top.",
+      "Drive your chest into them and walk your feet toward their head to finish.",
+      "Lock the figure-four grip before you roll, not during."
+    ],
+    "commonMistakes": [
+      "Rolling before the grip is locked.",
+      "Rolling in the wrong direction, which loosens rather than tightens the choke.",
+      "Staying on the side after the roll instead of driving up and in."
+    ],
+    "relatedMoves": ["darce-choke", "front-headlock", "guillotine-choke", "turtle"]
+  },
+  {
+    "id": "north-south-choke",
+    "name": "North-south choke",
+    "aliases": ["NS choke"],
+    "moveType": "submission",
+    "position": "north-south",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A choke from north-south where your arm wraps under the opponent's neck and your shoulder and chest compress the far side, finished by settling weight and rotating.",
+    "keyDetails": [
+      "The choking arm goes deep under the neck with the shoulder pressed into the far side.",
+      "Control their near arm or it will be used to frame and relieve the pressure.",
+      "The finish comes from dropping your weight and rotating, not from pulling with the arm.",
+      "Small adjustments in angle change it from uncomfortable to finishing."
+    ],
+    "commonMistakes": [
+      "Pulling with the arm instead of settling the shoulder and chest.",
+      "Leaving their near arm free to frame.",
+      "Losing the north-south pin while adjusting for the choke."
+    ],
+    "relatedMoves": ["north-south", "arm-triangle-choke", "kimura", "side-control"]
+  },
+  {
+    "id": "cross-collar-choke",
+    "name": "Cross collar choke",
+    "aliases": ["Cross choke", "X choke", "Juji jime"],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "fundamental",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A gi choke using both hands gripping deep into the opponent's collars in a crossed configuration, closing both carotid arteries when the elbows drop and the hands rotate.",
+    "keyDetails": [
+      "The first grip must be deep, thumb inside the collar, behind their neck.",
+      "The second hand goes under or over the first depending on the variation you want.",
+      "Drop your elbows to the mat and expand your chest — do not pull with the arms.",
+      "Bring your head down beside theirs to close the distance and tighten the choke."
+    ],
+    "commonMistakes": [
+      "Shallow grips that cannot reach the sides of the neck.",
+      "Pulling the collars apart rather than rotating the wrists and dropping the elbows.",
+      "Posturing up to finish, which loses both the mount and the choke."
+    ],
+    "relatedMoves": ["mount", "closed-guard", "loop-choke", "bow-and-arrow-choke", "baseball-choke"]
+  },
+  {
+    "id": "bow-and-arrow-choke",
+    "name": "Bow and arrow choke",
+    "aliases": ["Bow-and-arrow"],
+    "moveType": "submission",
+    "position": "back-control",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke from back control using a deep collar grip with one hand and a grip on the opponent's far pant leg or knee with the other, pulling in opposite directions like drawing a bow.",
+    "keyDetails": [
+      "The collar grip must be deep, over the shoulder and behind the neck.",
+      "The pant grip and the collar grip pull in opposite directions — that opposition is the choke.",
+      "Rotate your body perpendicular to theirs and drop your hips toward the mat.",
+      "It is one of the highest-percentage gi chokes in competition."
+    ],
+    "commonMistakes": [
+      "Pulling both hands in the same direction instead of in opposition.",
+      "A shallow collar grip that slides off under pressure.",
+      "Staying directly behind them rather than rotating to the side."
+    ],
+    "relatedMoves": ["back-control", "rear-naked-choke", "cross-collar-choke", "clock-choke"]
+  },
+  {
+    "id": "loop-choke",
+    "name": "Loop choke",
+    "aliases": ["Loop"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke where a collar grip is looped around the back of the opponent's neck and tightened as they posture forward, using their own forward pressure against them.",
+    "keyDetails": [
+      "It is a counter to forward pressure — let them drive in and use their momentum.",
+      "The grip loops around the neck, and your forearm closes the other side.",
+      "Turning your body as you finish is what applies the pressure.",
+      "It often appears when the opponent lowers their head to pass."
+    ],
+    "commonMistakes": [
+      "Trying to force it against an opponent with upright posture.",
+      "Failing to turn the body, so the loop never tightens.",
+      "Gripping too shallow to reach around the neck."
+    ],
+    "relatedMoves": ["cross-collar-choke", "closed-guard", "collar-sleeve-guard", "guillotine-choke"]
+  },
+  {
+    "id": "baseball-choke",
+    "name": "Baseball bat choke",
+    "aliases": ["Baseball choke"],
+    "moveType": "submission",
+    "position": "knee-on-belly",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke where both hands grip the same collar with the palms facing opposite directions, like holding a baseball bat, then the body rotates to close the strangle.",
+    "keyDetails": [
+      "Both hands grip the same collar, one palm up and one palm down.",
+      "The finish comes from rotating your body, often by moving toward north-south.",
+      "It is commonly entered from knee-on-belly or while passing the guard.",
+      "Set the grips before you commit to the rotation."
+    ],
+    "commonMistakes": [
+      "Setting the second grip too shallow.",
+      "Rotating before the grips are fully established.",
+      "Giving up the position to chase the rotation and losing both."
+    ],
+    "relatedMoves": ["knee-on-belly", "cross-collar-choke", "side-control", "north-south"]
+  },
+  {
+    "id": "clock-choke",
+    "name": "Clock choke",
+    "aliases": ["Relogio"],
+    "moveType": "submission",
+    "position": "turtle",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke applied to a turtled opponent using a deep collar grip from above while your body walks around their head like the hands of a clock.",
+    "keyDetails": [
+      "Get the collar grip deep before you start walking around.",
+      "Your chest weight stays on their back so they cannot roll away.",
+      "The walk around the head is what tightens the choke — the grip stays still.",
+      "Blocking their far arm or hip stops them from rolling out."
+    ],
+    "commonMistakes": [
+      "Walking around before the grip is deep enough.",
+      "Taking the weight off their back, letting them stand or roll.",
+      "Pulling with the arm rather than using the body rotation."
+    ],
+    "relatedMoves": ["turtle", "bow-and-arrow-choke", "back-control", "cross-collar-choke"]
+  },
+  {
+    "id": "paper-cutter-choke",
+    "name": "Paper cutter choke",
+    "aliases": ["Papercutter"],
+    "moveType": "submission",
+    "position": "side-control",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "BJJ",
+    "description": "A gi choke from side control using a grip on the far collar behind the neck and the forearm of the other arm pressed across the near side of the neck.",
+    "keyDetails": [
+      "The far collar grip goes deep behind the neck, over their shoulder.",
+      "Your near forearm blades across the other side of their neck.",
+      "The pressure comes from dropping your chest weight, not from arm strength.",
+      "Keep the side control pin intact while setting up or they will simply turn away."
+    ],
+    "commonMistakes": [
+      "Giving up chest pressure while setting the grips.",
+      "Placing the forearm on the chest rather than across the neck.",
+      "Pulling with the arms rather than settling body weight."
+    ],
+    "relatedMoves": ["side-control", "cross-collar-choke", "baseball-choke", "americana"]
+  },
+  {
+    "id": "ezekiel-choke",
+    "name": "Ezekiel choke",
+    "aliases": ["Sode guruma jime", "Ezequiel choke", "Sleeve choke"],
+    "moveType": "submission",
+    "position": "mount",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "gi",
+    "origin": "Judo",
+    "description": "A choke using your own sleeve: one hand grips inside your opposite sleeve, that forearm goes behind the opponent's neck and the other blades across their throat.",
+    "keyDetails": [
+      "Grip deep inside your own sleeve to give the choke its structure.",
+      "The forearm across the throat does the choking; the sleeve grip provides the frame.",
+      "It works from mount and is one of the few chokes available from inside someone's guard.",
+      "A no-gi version exists using the wrist instead of the sleeve, but it is much harder."
+    ],
+    "commonMistakes": [
+      "A shallow sleeve grip that slips as soon as pressure is applied.",
+      "Placing the forearm on the chin instead of the throat.",
+      "Posturing up to finish and losing the position."
+    ],
+    "relatedMoves": ["mount", "cross-collar-choke", "back-control", "closed-guard"]
+  },
+  {
+    "id": "gogoplata",
+    "name": "Gogoplata",
+    "aliases": ["Kagato jime"],
+    "moveType": "submission",
+    "position": "closed-guard",
+    "category": "submissions",
+    "difficulty": "advanced",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A choke applied with the shin across the opponent's throat while their head is controlled, typically set up from rubber guard or a very high closed guard.",
+    "keyDetails": [
+      "The shin must be placed across the throat, with the foot pulled through past the head.",
+      "Pull down on their head to close the space and apply the pressure.",
+      "It requires significant flexibility to get the leg into position.",
+      "Control their posture completely or the setup will not be available."
+    ],
+    "commonMistakes": [
+      "Attempting it without the flexibility to place the shin properly.",
+      "Failing to break posture first, so the leg cannot get through.",
+      "Letting go of the head, which removes all the pressure."
+    ],
+    "relatedMoves": ["closed-guard", "omoplata", "triangle-choke"]
+  },
+  {
+    "id": "bulldog-choke",
+    "name": "Bulldog choke",
+    "aliases": ["Headlock choke"],
+    "moveType": "submission",
+    "position": "turtle",
+    "category": "submissions",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "A choke applied to a turtled or downed opponent from the side or behind, wrapping the neck with the forearm and squeezing against your own body.",
+    "keyDetails": [
+      "Wrap the neck with the forearm blade against the throat, not the jaw.",
+      "Keep your chest tight against their back or shoulder to close any gap.",
+      "Control their hips or body so they cannot spin out while you tighten.",
+      "It is a common opportunistic attack when someone turtles under pressure."
+    ],
+    "commonMistakes": [
+      "Wrapping the jaw rather than the throat, which becomes a neck crank.",
+      "Leaving space between your body and theirs.",
+      "Squeezing without controlling their hips, so they simply roll free."
+    ],
+    "relatedMoves": ["turtle", "front-headlock", "guillotine-choke", "rear-naked-choke"]
+  }
+]

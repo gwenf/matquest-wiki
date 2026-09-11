@@ -7,17 +7,17 @@ Ordered checklist to a shippable v1. Work top to bottom. After each task:
 
 ## Phase 0 — Content (blocks all UI work)
 
-- [ ] 0.1 Define taxonomy + content types in `src/types/content.ts`
-- [ ] 0.2 Write `scripts/build-data.mjs` (merge, validate, fail on bad refs)
-- [ ] 0.3 Author moves: positions & control (`data/moves/positions.json`)
-- [ ] 0.4 Author moves: guard — sweeps & retention (`data/moves/guard.json`)
-- [ ] 0.5 Author moves: passing (`data/moves/passing.json`)
-- [ ] 0.6 Author moves: escapes (`data/moves/escapes.json`)
-- [ ] 0.7 Author moves: takedowns (`data/moves/takedowns.json`)
-- [ ] 0.8 Author moves: submissions — upper body (`data/moves/submissions-upper.json`)
-- [ ] 0.9 Author moves: submissions — chokes (`data/moves/submissions-chokes.json`)
-- [ ] 0.10 Author moves: submissions — legs (`data/moves/submissions-legs.json`)
-- [ ] 0.11 Verify ≥120 moves, all 8 categories covered, all cross-refs resolve
+- [x] 0.1 Define taxonomy + content types in `src/types/content.ts`
+- [x] 0.2 Write `scripts/build-data.mjs` (merge, validate, fail on bad refs)
+- [x] 0.3 Author moves: positions & control (`data/moves/positions.json`)
+- [x] 0.4 Author moves: guard — sweeps & retention (`data/moves/guard.json`)
+- [x] 0.5 Author moves: passing (`data/moves/passing.json`)
+- [x] 0.6 Author moves: escapes (`data/moves/escapes.json`)
+- [x] 0.7 Author moves: takedowns (`data/moves/takedowns.json`)
+- [x] 0.8 Author moves: submissions — upper body (`data/moves/submissions-upper.json`)
+- [x] 0.9 Author moves: submissions — chokes (`data/moves/submissions-chokes.json`)
+- [x] 0.10 Author moves: submissions — legs (`data/moves/submissions-legs.json`)
+- [x] 0.11 Verify ≥120 moves, all 8 categories covered, all cross-refs resolve
 - [ ] 0.12 **Write 8 sample drills to `data/drills-sample.json`** 👈 **REVIEW ME**
 - [ ] 0.13 Author drills: warm-ups + solo movement
 - [ ] 0.14 Author drills: rep drills
