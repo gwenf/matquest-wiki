@@ -35,13 +35,13 @@ Ordered checklist to a shippable v1. Work top to bottom. After each task:
 
 ## Phase 1 — Foundation
 
-- [ ] 1.1 `src/utils/storage.ts` — versioned Preferences wrapper
-- [ ] 1.2 `src/utils/search.ts` — normalize, score, search, filters
-- [ ] 1.3 Vitest setup + `@capacitor/preferences` in-memory mock
-- [ ] 1.4 Tests for search/filter logic
-- [ ] 1.5 Pinia stores: content, favorites, routines, settings
-- [ ] 1.6 Tests for routine persistence + favorites persistence
-- [ ] 1.7 Theme: `useTheme()` composable, system preference + manual override
+- [x] 1.1 `src/utils/storage.ts` — versioned Preferences wrapper
+- [x] 1.2 `src/utils/search.ts` — normalize, score, search, filters
+- [x] 1.3 Vitest setup + `@capacitor/preferences` in-memory mock
+- [x] 1.4 Tests for search/filter logic
+- [x] 1.5 Pinia stores: content, favorites, routines, settings
+- [x] 1.6 Tests for routine persistence + favorites persistence
+- [x] 1.7 Theme: `useTheme()` composable, system preference + manual override
 
 ## Phase 2 — Navigation shell
 
