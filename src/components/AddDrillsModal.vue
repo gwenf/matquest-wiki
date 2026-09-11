@@ -14,6 +14,8 @@ import {
   IonTitle,
   IonToolbar,
 } from '@ionic/vue'
+import { checkmarkCircleOutline, searchOutline } from 'ionicons/icons'
+import EmptyState from '@/components/EmptyState.vue'
 import { useContentStore } from '@/stores/content'
 import { useRoutinesStore } from '@/stores/routines'
 import { searchContent } from '@/utils/search'
@@ -63,7 +65,7 @@ async function confirm(): Promise<void> {
         <IonButton @click="emit('close')">Cancel</IonButton>
       </IonButtons>
       <IonButtons slot="end">
-        <IonButton strong :disabled="selected.length === 0" @click="confirm">
+        <IonButton strong color="primary" :disabled="selected.length === 0" @click="confirm">
           Add{{ selected.length > 0 ? ` (${selected.length})` : '' }}
         </IonButton>
       </IonButtons>
@@ -78,23 +80,41 @@ async function confirm(): Promise<void> {
       <IonItem v-for="drill in results" :key="drill.id" button :detail="false" @click="toggle(drill.id)">
         <IonCheckbox slot="start" :checked="selected.includes(drill.id)" aria-hidden="true" />
         <IonLabel>
-          <h3>{{ drill.name }}</h3>
-          <IonNote>{{ drill.focusArea }} · {{ drill.durationMinutes }} min</IonNote>
+          <h3 class="drill-name">{{ drill.name }}</h3>
+          <IonNote class="drill-meta">{{ drill.focusArea }} · {{ drill.durationMinutes }} min</IonNote>
         </IonLabel>
       </IonItem>
     </IonList>
 
-    <p v-else class="empty">
-      {{ available.length === 0 ? 'Every drill is already in this routine.' : 'No drills match that search.' }}
-    </p>
+    <EmptyState
+      v-else
+      :icon="available.length === 0 ? checkmarkCircleOutline : searchOutline"
+      :title="available.length === 0 ? 'Everything is already in' : 'No drills match that'"
+      :message="
+        available.length === 0
+          ? 'Every drill in the library is already part of this routine. Remove one to make room, or start a second routine.'
+          : 'This picker searches drills only — moves are not addable to a routine. Try a focus area like retention or takedowns.'
+      "
+    />
   </IonContent>
 </template>
 
 <style scoped>
-.empty {
-  padding: 40px 32px;
-  text-align: center;
-  color: var(--ion-color-medium);
-  line-height: 1.5;
+ion-searchbar {
+  padding: 0 var(--app-space-3) var(--app-space-3);
+}
+
+.drill-name {
+  font-size: var(--app-fs-subhead);
+  font-weight: var(--app-fw-subhead);
+  letter-spacing: var(--app-ls-subhead);
+  color: var(--app-text);
+}
+
+.drill-meta {
+  display: block;
+  margin-top: 1px;
+  font-size: var(--app-fs-small);
+  color: var(--app-text-dim);
 }
 </style>

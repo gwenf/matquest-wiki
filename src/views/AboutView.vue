@@ -17,17 +17,18 @@ import {
 } from '@ionic/vue'
 import { cafeOutline } from 'ionicons/icons'
 import { Browser } from '@capacitor/browser'
+import BrandMark from '@/components/BrandMark.vue'
+import InfoPanel from '@/components/InfoPanel.vue'
 import { useTheme } from '@/composables/useTheme'
 import { useContentStore } from '@/stores/content'
+import { APP_NAME, APP_TAGLINE, APP_VERSION, SUPPORT_URL } from '@/brand'
 import type { ThemeMode } from '@/stores/settings'
-
-const COFFEE_URL = 'https://buymeacoffee.com'
 
 const { theme, setTheme } = useTheme()
 const content = useContentStore()
 
 async function openCoffee(): Promise<void> {
-  await Browser.open({ url: COFFEE_URL })
+  await Browser.open({ url: SUPPORT_URL })
 }
 </script>
 
@@ -40,9 +41,12 @@ async function openCoffee(): Promise<void> {
     </IonHeader>
 
     <IonContent>
+      <!-- The stacked lockup, used here exactly as it appears on the splash. -->
       <div class="intro">
-        <h1>Mat Notes</h1>
-        <p>
+        <BrandMark :size="40" />
+        <h1>{{ APP_NAME }}</h1>
+        <p class="tagline">{{ APP_TAGLINE }}</p>
+        <p class="blurb">
           A free, offline reference for Brazilian Jiu-Jitsu techniques and drills.
           Everything works without a network connection, and nothing you do here
           leaves your device.
@@ -52,10 +56,7 @@ async function openCoffee(): Promise<void> {
       <IonList>
         <IonListHeader><IonLabel>Appearance</IonLabel></IonListHeader>
         <IonItem lines="none">
-          <IonSegment
-            :value="theme"
-            @ion-change="setTheme($event.detail.value as ThemeMode)"
-          >
+          <IonSegment :value="theme" @ion-change="setTheme($event.detail.value as ThemeMode)">
             <IonSegmentButton value="system">System</IonSegmentButton>
             <IonSegmentButton value="light">Light</IonSegmentButton>
             <IonSegmentButton value="dark">Dark</IonSegmentButton>
@@ -67,24 +68,27 @@ async function openCoffee(): Promise<void> {
         <IonListHeader><IonLabel>Library</IonLabel></IonListHeader>
         <IonItem>
           <IonLabel>Moves</IonLabel>
-          <IonNote slot="end">{{ content.moves.length }}</IonNote>
+          <IonNote slot="end" class="figure">{{ content.moves.length }}</IonNote>
         </IonItem>
         <IonItem>
           <IonLabel>Drills</IonLabel>
-          <IonNote slot="end">{{ content.drills.length }}</IonNote>
+          <IonNote slot="end" class="figure">{{ content.drills.length }}</IonNote>
+        </IonItem>
+        <IonItem lines="none">
+          <IonLabel>Version</IonLabel>
+          <IonNote slot="end" class="figure">{{ APP_VERSION }}</IonNote>
         </IonItem>
       </IonList>
 
       <div class="support">
         <IonButton expand="block" fill="outline" @click="openCoffee">
-          <IonIcon slot="start" :icon="cafeOutline" />
+          <IonIcon slot="start" :icon="cafeOutline" aria-hidden="true" />
           Buy me a coffee
         </IonButton>
-        <IonNote class="support-note">Opens in your browser. The app itself is free and always will be.</IonNote>
+        <p class="support-note">Opens in your browser. The app itself is free and always will be.</p>
       </div>
 
-      <div class="disclaimer">
-        <h2>A note on safety</h2>
+      <InfoPanel title="A note on safety" accent="warning">
         <p>
           This app is a reference, not an instructor. Techniques are described in
           general terms and are no substitute for supervised training with a
@@ -92,64 +96,89 @@ async function openCoffee(): Promise<void> {
           immediately. Leg locks, neck cranks, and compression locks deserve
           particular care and are not legal in every ruleset.
         </p>
-        <p class="privacy">
-          No accounts, no analytics, no tracking. Favorites and routines are stored
-          only on this device.
+      </InfoPanel>
+
+      <InfoPanel title="Privacy">
+        <p>
+          No accounts, no analytics, no tracking, no network requests. Favourites
+          and routines are stored only on this device and are removed when you
+          delete the app.
         </p>
-      </div>
+      </InfoPanel>
+
+      <InfoPanel title="Colophon" class="last">
+        <p>Set in Inter, licensed under the SIL Open Font License 1.1 and bundled with the app.</p>
+      </InfoPanel>
     </IonContent>
   </IonPage>
 </template>
 
 <style scoped>
 .intro {
-  padding: 20px 16px 4px;
+  padding: var(--app-space-6) var(--app-space-4) var(--app-space-2);
 }
 
 .intro h1 {
-  margin: 0 0 8px;
-  font-size: 1.5rem;
-  font-weight: 700;
+  margin: var(--app-space-3) 0 0;
+  font-size: var(--app-fs-title);
+  font-weight: var(--app-fw-title);
+  letter-spacing: var(--app-ls-title);
+  line-height: var(--app-lh-title);
+  color: var(--app-text);
 }
 
-.intro p {
-  margin: 0;
-  line-height: 1.6;
-  color: var(--ion-color-medium-shade);
+.tagline {
+  margin: 2px 0 0;
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
+  text-transform: uppercase;
+  color: var(--app-text-dim);
+}
+
+.blurb {
+  margin: var(--app-space-4) 0 0;
+  font-size: var(--app-fs-body);
+  line-height: var(--app-lh-body);
+  color: var(--app-text-dim);
+}
+
+ion-list-header {
+  --color: var(--app-text-dim);
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
+  text-transform: uppercase;
+  min-height: 36px;
+}
+
+.figure {
+  font-variant-numeric: tabular-nums;
+  color: var(--app-text);
 }
 
 .support {
-  padding: 20px 16px 0;
+  padding: var(--app-space-5) var(--app-space-4) 0;
+}
+
+.support ion-button {
+  --border-radius: var(--app-radius-md);
+  --border-width: 1px;
+  --border-color: var(--ion-color-primary);
+  min-height: var(--app-tap-min);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  text-transform: none;
 }
 
 .support-note {
-  display: block;
-  padding-top: 8px;
-  font-size: 0.78rem;
-  line-height: 1.4;
+  margin: var(--app-space-2) 0 0;
+  font-size: var(--app-fs-small);
+  line-height: 1.5;
+  color: var(--app-text-dim);
 }
 
-.disclaimer {
-  padding: 24px 16px 32px;
-}
-
-.disclaimer h2 {
-  margin: 0 0 8px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ion-color-medium);
-}
-
-.disclaimer p {
-  margin: 0 0 10px;
-  font-size: 0.85rem;
-  line-height: 1.6;
-  color: var(--ion-color-medium-shade);
-}
-
-.privacy {
-  font-style: italic;
+.last {
+  margin-bottom: var(--app-space-7);
 }
 </style>

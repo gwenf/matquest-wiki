@@ -86,8 +86,11 @@ async function toggleFavorite(): Promise<void> {
       <EmptyState
         v-else
         :icon="alertCircleOutline"
+        tone="alert"
         title="Drill not found"
-        message="This drill is no longer in the library."
+        message="Nothing in the library has this id. It may have been renamed, or the link you followed is from an older version."
+        action-label="Back to search"
+        action-href="/tabs/search"
       />
 
       <IonModal :is-open="showAddToRoutine" @did-dismiss="showAddToRoutine = false">
@@ -103,28 +106,66 @@ async function toggleFavorite(): Promise<void> {
 
 <style scoped>
 .title {
-  margin: 16px 16px 2px;
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.2;
+  margin: var(--app-space-4) var(--app-space-4) 2px;
+  font-size: var(--app-fs-title);
+  font-weight: var(--app-fw-title);
+  letter-spacing: var(--app-ls-title);
+  line-height: var(--app-lh-title);
+  color: var(--app-text);
 }
 
 .actions {
-  padding: 12px 16px 0;
+  padding: var(--app-space-4) var(--app-space-4) 0;
+}
+
+.actions ion-button {
+  --border-radius: var(--app-radius-md);
+  --border-width: 1px;
+  --border-color: var(--ion-color-primary);
+  min-height: var(--app-tap-min);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  text-transform: none;
 }
 
 .body {
   margin: 0;
-  line-height: 1.6;
+  font-size: var(--app-fs-body);
+  line-height: var(--app-lh-body);
+  color: var(--app-text);
 }
 
+/* Numbered from a counter so the digits can be set in the label style and stay
+   aligned on tabular figures — a drill is a procedure, and reads like one. */
 .steps {
   margin: 0;
-  padding-left: 20px;
-  line-height: 1.6;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
 }
 
 .steps li {
-  margin-bottom: 10px;
+  position: relative;
+  counter-increment: step;
+  padding-left: var(--app-space-6);
+  margin-bottom: var(--app-space-3);
+  font-size: var(--app-fs-body);
+  line-height: var(--app-lh-body);
+}
+
+.steps li:last-child {
+  margin-bottom: 0;
+}
+
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
+  font-variant-numeric: tabular-nums;
+  color: var(--ion-color-primary);
 }
 </style>

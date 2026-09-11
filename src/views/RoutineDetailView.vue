@@ -21,7 +21,7 @@ import {
   alertController,
 } from '@ionic/vue'
 import type { ItemReorderEventDetail } from '@ionic/vue'
-import { addOutline, createOutline, listOutline, trashOutline } from 'ionicons/icons'
+import { addOutline, alertCircleOutline, createOutline, listOutline, trashOutline } from 'ionicons/icons'
 import EmptyState from '@/components/EmptyState.vue'
 import AddDrillsModal from '@/components/AddDrillsModal.vue'
 import { useContentStore } from '@/stores/content'
@@ -129,10 +129,10 @@ async function confirmDelete(): Promise<void> {
               button
               :detail="false"
             >
-              <IonNote slot="start" class="index">{{ index + 1 }}</IonNote>
+              <IonNote slot="start" class="index">{{ String(index + 1).padStart(2, '0') }}</IonNote>
               <IonLabel>
-                <h3>{{ drill.name }}</h3>
-                <IonNote>{{ drill.focusArea }} · {{ drill.durationMinutes }} min</IonNote>
+                <h3 class="drill-name">{{ drill.name }}</h3>
+                <IonNote class="drill-meta">{{ drill.focusArea }} · {{ drill.durationMinutes }} min</IonNote>
               </IonLabel>
               <IonReorder slot="end" />
             </IonItem>
@@ -143,15 +143,20 @@ async function confirmDelete(): Promise<void> {
           v-else
           :icon="listOutline"
           title="No drills yet"
-          message="Add drills to build your session. Drag to reorder them once you have a few."
+          message="Add drills to build the session. Once there are two or more you can drag the handle on the right to set the order you will run them in."
+          action-label="Add drills"
+          @action="showAddDrills = true"
         />
       </template>
 
       <EmptyState
         v-else
-        :icon="listOutline"
+        :icon="alertCircleOutline"
+        tone="alert"
         title="Routine not found"
-        message="This routine has been deleted."
+        message="This routine has been deleted, or it was never on this device — routines are stored locally and do not sync."
+        action-label="Back to routines"
+        action-href="/tabs/routines"
       />
 
       <IonModal :is-open="showAddDrills" @did-dismiss="showAddDrills = false">
@@ -168,22 +173,63 @@ async function confirmDelete(): Promise<void> {
 
 <style scoped>
 .summary {
-  padding: 16px 16px 0;
+  padding: var(--app-space-4) var(--app-space-4) 0;
 }
 
 .summary h1 {
   margin: 0 0 2px;
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-size: var(--app-fs-title);
+  font-weight: var(--app-fw-title);
+  letter-spacing: var(--app-ls-title);
+  line-height: var(--app-lh-title);
+  color: var(--app-text);
+}
+
+.summary ion-note {
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
+  text-transform: uppercase;
+  color: var(--app-text-dim);
 }
 
 .actions {
-  padding: 12px 16px 4px;
+  padding: var(--app-space-4) var(--app-space-4) var(--app-space-1);
 }
 
+.actions ion-button {
+  --border-radius: var(--app-radius-md);
+  --border-width: 1px;
+  --border-color: var(--ion-color-primary);
+  min-height: var(--app-tap-min);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  text-transform: none;
+}
+
+/* The running order is the point of a routine, so the number is set in the
+   accent and on tabular figures — it stays put as the list is dragged. */
 .index {
   font-variant-numeric: tabular-nums;
-  font-size: 0.85rem;
-  min-width: 1.5em;
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
+  color: var(--ion-color-primary);
+  min-width: 2ch;
+  margin-inline-end: var(--app-space-3);
+}
+
+.drill-name {
+  font-size: var(--app-fs-subhead);
+  font-weight: var(--app-fw-subhead);
+  letter-spacing: var(--app-ls-subhead);
+  color: var(--app-text);
+}
+
+.drill-meta {
+  display: block;
+  margin-top: 1px;
+  font-size: var(--app-fs-small);
+  color: var(--app-text-dim);
 }
 </style>

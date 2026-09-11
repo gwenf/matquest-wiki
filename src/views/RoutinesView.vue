@@ -61,6 +61,7 @@ async function confirmDelete(id: string, name: string): Promise<void> {
 function summary(drillIds: string[]): string {
   const count = drillIds.length
   const minutes = totalMinutes(content.resolveDrills(drillIds))
+  if (count === 0) return 'Empty — no drills added'
   const drills = `${count} drill${count === 1 ? '' : 's'}`
   return minutes > 0 ? `${drills} · ${minutes} min` : drills
 }
@@ -84,8 +85,8 @@ function summary(drillIds: string[]): string {
         <IonItemSliding v-for="routine in routines.sorted" :key="routine.id">
           <IonItem :router-link="`/tabs/routines/${routine.id}`" :detail="true" button>
             <IonLabel>
-              <h2>{{ routine.name }}</h2>
-              <IonNote>{{ summary(routine.drillIds) }}</IonNote>
+              <h2 class="routine-name">{{ routine.name }}</h2>
+              <IonNote class="routine-summary">{{ summary(routine.drillIds) }}</IonNote>
             </IonLabel>
           </IonItem>
           <IonItemOptions side="end">
@@ -100,8 +101,35 @@ function summary(drillIds: string[]): string {
         v-else
         :icon="listOutline"
         title="No routines yet"
-        message="Build an ordered sequence of drills for your next session. Tap + to start one, or add drills from any drill page."
+        message="A routine is an ordered list of drills — what you actually plan to run at training, in the order you plan to run it."
+        hint="Stored on this device · never synced"
+        action-label="New routine"
+        @action="promptCreate"
       />
     </IonContent>
   </IonPage>
 </template>
+
+<style scoped>
+ion-item {
+  --padding-top: var(--app-space-2);
+  --padding-bottom: var(--app-space-2);
+}
+
+.routine-name {
+  font-size: var(--app-fs-subhead);
+  font-weight: var(--app-fw-subhead);
+  letter-spacing: var(--app-ls-subhead);
+  color: var(--app-text);
+}
+
+.routine-summary {
+  display: block;
+  margin-top: 1px;
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
+  text-transform: uppercase;
+  color: var(--app-text-dim);
+}
+</style>

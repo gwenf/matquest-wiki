@@ -64,7 +64,7 @@ function clearAll(): void {
         <IonButton :disabled="countActiveFilters(filters) === 0" @click="clearAll">Clear</IonButton>
       </IonButtons>
       <IonButtons slot="end">
-        <IonButton strong @click="emit('close')">Done</IonButton>
+        <IonButton strong color="primary" @click="emit('close')">Done</IonButton>
       </IonButtons>
     </IonToolbar>
   </IonHeader>
@@ -176,15 +176,50 @@ function clearAll(): void {
 
 <style scoped>
 .group {
-  padding: 12px 16px 4px;
+  padding: var(--app-space-3) var(--app-space-4) var(--app-space-1);
 }
 
+/* Same ruled label as DetailSection, so a filter group and a spec section read
+   as the same kind of thing. */
 .group h3 {
-  margin: 0 0 8px;
-  font-size: 0.75rem;
-  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: var(--app-space-3);
+  margin: 0 0 var(--app-space-3);
+  font-size: var(--app-fs-label);
+  font-weight: var(--app-fw-label);
+  letter-spacing: var(--app-ls-label);
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ion-color-medium);
+  color: var(--app-text-dim);
+}
+
+.group h3::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--app-border);
+}
+
+/* Chips are the one place the user sets state, so on/off has to be unmissable
+   at arm's length: filled and inverted, not merely tinted. */
+.group ion-chip {
+  --background: var(--app-surface);
+  --color: var(--app-text-dim);
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius-md);
+  min-height: 34px;
+  margin: 0 var(--app-space-1) var(--app-space-1) 0;
+  font-size: var(--app-fs-small);
+}
+
+.group ion-chip[color='primary'] {
+  --background: var(--ion-color-primary);
+  --color: var(--ion-color-primary-contrast);
+  border-color: var(--ion-color-primary);
+  font-weight: 600;
+}
+
+ion-toolbar ion-button[strong] {
+  font-weight: 600;
 }
 </style>

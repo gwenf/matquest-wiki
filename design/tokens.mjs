@@ -231,3 +231,12 @@ export const CONTRAST_RULES = [
   { fg: 'border', bg: 'bg', min: 1.3, note: 'rule visible against page' },
   { fg: 'ramp.9', bg: 'ramp.0', min: 4.5, note: 'ramp endpoints' },
 ]
+
+/**
+ * The direction the app ships. Change this one string and re-run
+ * `npm run design:theme` to repalette the entire app — nothing in src/
+ * hardcodes a colour, so switching is a one-line change plus a rebuild.
+ */
+export const CHOSEN = 'instrument'
+
+export const chosen = () => directions.find((d) => d.id === CHOSEN)

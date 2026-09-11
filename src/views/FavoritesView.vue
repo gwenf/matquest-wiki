@@ -64,8 +64,14 @@ const shown = computed(() => (segment.value === 'moves' ? favoriteMoves.value : 
       <EmptyState
         v-else
         :icon="heartOutline"
-        :title="segment === 'moves' ? 'No favorite moves' : 'No favorite drills'"
-        message="Tap the heart on any move or drill to keep it here for quick access."
+        :title="segment === 'moves' ? 'No favourite moves' : 'No favourite drills'"
+        :message="
+          segment === 'moves'
+            ? 'Favourites are the shortlist you check between rounds. Open any move and tap the heart in the top corner to put it here.'
+            : 'Open any drill and tap the heart in the top corner. Favourited drills are also the fastest way to build a routine.'
+        "
+        action-label="Browse the library"
+        action-href="/tabs/search"
       />
     </IonContent>
   </IonPage>

@@ -77,8 +77,11 @@ async function toggleFavorite(): Promise<void> {
       <EmptyState
         v-else
         :icon="alertCircleOutline"
+        tone="alert"
         title="Move not found"
-        message="This move is no longer in the library."
+        message="Nothing in the library has this id. It may have been renamed, or the link you followed is from an older version."
+        action-label="Back to search"
+        action-href="/tabs/search"
       />
     </IonContent>
   </IonPage>
@@ -86,35 +89,60 @@ async function toggleFavorite(): Promise<void> {
 
 <style scoped>
 .title {
-  margin: 16px 16px 2px;
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.2;
+  margin: var(--app-space-4) var(--app-space-4) 2px;
+  font-size: var(--app-fs-title);
+  font-weight: var(--app-fw-title);
+  letter-spacing: var(--app-ls-title);
+  line-height: var(--app-lh-title);
+  color: var(--app-text);
 }
 
 .aliases {
   display: block;
-  padding: 0 16px;
-  font-size: 0.8rem;
-  font-style: italic;
+  padding: 0 var(--app-space-4);
+  font-size: var(--app-fs-small);
+  color: var(--app-text-dim);
 }
 
 .body {
   margin: 0;
-  line-height: 1.6;
+  font-size: var(--app-fs-body);
+  line-height: var(--app-lh-body);
+  color: var(--app-text);
 }
 
+/* Square markers rather than discs — the same 2px vocabulary as everything
+   else, and they let the two lists differ by colour instead of by shape. */
 .bullets {
   margin: 0;
-  padding-left: 20px;
-  line-height: 1.6;
+  padding: 0;
+  list-style: none;
 }
 
 .bullets li {
-  margin-bottom: 8px;
+  position: relative;
+  padding-left: var(--app-space-4);
+  margin-bottom: var(--app-space-3);
+  font-size: var(--app-fs-body);
+  line-height: var(--app-lh-body);
 }
 
-.mistakes li::marker {
-  color: var(--ion-color-warning);
+.bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: var(--app-radius-xs);
+  background: var(--ion-color-primary);
+}
+
+.mistakes li::before {
+  background: var(--ion-color-danger);
 }
 </style>

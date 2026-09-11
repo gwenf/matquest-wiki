@@ -34,11 +34,34 @@ npm run data:build # regenerate src/data/*.json from data/ source files
 npm run data:check # validate content without writing
 ```
 
+Design system (see `design/BRAND.md`):
+
+```bash
+npm run design:check      # WCAG audit over every palette pairing. Fails on a miss.
+npm run design:theme      # regenerate src/theme/variables.css + fonts + boot block
+npm run design:assets     # icons, splashes, logos, store art (verifies alpha/dims)
+npm run design:icons      # @capacitor/assets -> ios/ and android/
+npm run design:brand      # regenerate design/BRAND.md
+npm run design:screens    # screenshot every screen, both modes, from the real build
+npm run store:screens     # the same, at Apple's and Google's required sizes
+npm run store:listing     # render + length-check the store copy
+npm run design:all        # check + theme + directions + assets + brand + listing
+```
+
 `npm run build` is the definition of "not broken". Run it after every change.
 
 ## File structure
 
 ```
+design/               Design SOURCE files + generated brand output
+  tokens.mjs            the palette, type scale, spacing. Single source of truth.
+  marks.mjs, icon.mjs   logo + icon geometry
+  build-*.mjs           generators (theme, directions, assets, brand, listing)
+  check-contrast.mjs    the WCAG gate
+  shoot.mjs             Playwright screenshot harness
+  BRAND.md, NAMING.md   GENERATED / hand-authored docs
+  fonts/                vendored OFL woff2 (source for src/theme/fonts)
+  screens/, store/      GENERATED screenshots and store assets
 data/                 Content SOURCE files (hand-authored, category-batched)
   moves/*.json          one file per category bucket
   drills/*.json         one file per drill type
@@ -52,7 +75,7 @@ src/
   data/               GENERATED. moves.json, drills.json. Do not hand-edit.
   router/             Route table
   stores/             Pinia stores (content, favorites, routines, settings)
-  theme/              variables.css — Ionic CSS custom properties
+  theme/              GENERATED. variables.css + fonts/. Do not hand-edit.
   types/              Shared TS types. content.ts is the schema contract.
   utils/              Pure functions (search, filter, normalize). Heavily tested.
   views/              Route-level pages
@@ -85,10 +108,27 @@ that a clean checkout builds without running the generator.
 reads validate shape before use — a corrupt or future-version payload degrades to
 the default rather than throwing.
 
-**Theming.** Light is the base palette in `theme/variables.css`. Dark is applied by
-toggling the `.ion-palette-dark` class on `<html>` (Ionic 8's class-based dark
-palette). The settings store owns the choice: `system | light | dark`. Never read
-`prefers-color-scheme` directly in a component — use `useTheme()`.
+**Theming.** `src/theme/variables.css` is GENERATED from `design/tokens.mjs` by
+`npm run design:theme`. Never hand-edit it — change the token and re-run. Dark is
+applied by toggling the `.ion-palette-dark` class on `<html>` (Ionic 8's
+class-based dark palette). The settings store owns the choice:
+`system | light | dark`. Never read `prefers-color-scheme` directly in a
+component — use `useTheme()`.
+
+Dark rules are emitted under `html.ion-palette-dark, html.ion-palette-dark.ios,
+html.ion-palette-dark.md` on purpose: Ionic's own dark palette uses two-class
+selectors, so a single-class override silently loses and you get stock Ionic
+greys (including pure-black list rows) instead of the palette.
+
+**No hardcoded colours in components — tokens only.** Use `--ion-color-*` or the
+`--app-*` aliases. The only literal hex outside `variables.css` is the boot
+screen in `index.html`, which is generated into place by `design/build-theme.mjs`
+because it has to paint before the stylesheet loads.
+
+**Spend the accent sparingly.** `--ion-color-primary` marks the exception, never
+the rule: the active tab, a drill tag, a step number, the primary action. If two
+things in one screen region are amber, one is wrong. `design/BRAND.md` §2 has the
+full policy.
 
 **No network.** Do not add fetch, axios, CDN links, remote fonts, or analytics. The
 one outbound action is the About tab's "Buy me a coffee" link, which opens in the

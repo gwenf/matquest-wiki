@@ -15,7 +15,16 @@
     "data:build": "node scripts/build-data.mjs",
     "data:check": "node scripts/build-data.mjs --check",
     "design:check": "node design/check-contrast.mjs",
-    "design:directions": "node design/build-directions.mjs"
+    "design:directions": "node design/build-directions.mjs",
+    "design:theme": "node design/build-theme.mjs",
+    "design:build": "npm run design:check && npm run design:theme && npm run design:directions",
+    "design:screens": "npm run build:web && node design/shoot.mjs",
+    "store:screens": "npm run build:web && node design/shoot.mjs store",
+    "design:assets": "node design/build-assets.mjs",
+    "design:icons": "npx capacitor-assets generate --iconBackgroundColor \"#1C1F23\" --iconBackgroundColorDark \"#1C1F23\" --splashBackgroundColor \"#F2F3F5\" --splashBackgroundColorDark \"#0E0F11\"",
+    "design:all": "npm run design:check && npm run design:theme && npm run design:directions && npm run design:assets && npm run design:brand && npm run store:listing",
+    "store:listing": "node design/build-listing.mjs",
+    "design:brand": "node design/build-brand.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",

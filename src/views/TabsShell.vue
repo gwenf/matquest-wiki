@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { IonIcon, IonLabel, IonPage, IonRouterOutlet, IonTabBar, IonTabButton, IonTabs } from '@ionic/vue'
-import { bookOutline, heartOutline, informationCircleOutline, listOutline } from 'ionicons/icons'
+import { heartOutline, informationCircleOutline, listOutline, searchOutline } from 'ionicons/icons'
 </script>
 
 <template>
@@ -9,7 +9,7 @@ import { bookOutline, heartOutline, informationCircleOutline, listOutline } from
       <IonRouterOutlet />
       <IonTabBar slot="bottom">
         <IonTabButton tab="search" href="/tabs/search">
-          <IonIcon aria-hidden="true" :icon="bookOutline" />
+          <IonIcon aria-hidden="true" :icon="searchOutline" />
           <IonLabel>Search</IonLabel>
         </IonTabButton>
         <IonTabButton tab="routines" href="/tabs/routines">
