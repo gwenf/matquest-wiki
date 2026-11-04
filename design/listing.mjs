@@ -6,11 +6,10 @@
  * Limits verified 2026-09-11 against Apple's App Store Connect help and
  * Google's Play Console help; sources are cited in design/store/LISTING.md.
  *
- * The product name is still open — see design/NAMING.md. Everything here uses
- * the working name; swapping it means editing NAME below and re-running.
+ * Renaming means editing NAME and the two title fields below, then re-running.
  */
 
-export const NAME = 'Mat Notes'
+export const NAME = 'MatQuest Wiki'
 
 export const LIMITS = {
   appStoreName: 30,
@@ -24,7 +23,7 @@ export const LIMITS = {
 }
 
 export const appStore = {
-  name: 'Mat Notes: BJJ Reference',
+  name: 'MatQuest Wiki: BJJ Reference',
 
   subtitle: 'Technique, drills, routines',
 
@@ -39,7 +38,7 @@ export const appStore = {
 
   description: `A reference you can actually use between rounds.
 
-Mat Notes is a Brazilian Jiu-Jitsu technique wiki and drill library that works with your phone in airplane mode, in a gym with no signal, in a basement with one bar. Everything ships inside the app. Nothing is fetched, nothing is tracked, and there is no account to make.
+MatQuest Wiki is a Brazilian Jiu-Jitsu technique and drill library that works with your phone in airplane mode, in a gym with no signal, in a basement with one bar. Everything ships inside the app. Nothing is fetched, nothing is tracked, and there is no account to make.
 
 WHAT IS IN IT
 
@@ -76,13 +75,13 @@ Free, and staying that way.`,
 }
 
 export const play = {
-  title: 'Mat Notes: BJJ Reference',
+  title: 'MatQuest Wiki: BJJ Reference',
 
   short: 'Offline BJJ technique wiki and drill library. No account, no ads, no tracking.',
 
   // Google indexes the full description, so it repeats the important nouns
   // naturally rather than relying on a separate keyword field.
-  full: `Mat Notes is a free, offline Brazilian Jiu-Jitsu technique wiki and drill library. It works in airplane mode, in a gym with no signal, and in a basement with one bar — because everything ships inside the app. No account, no ads, no analytics, no network requests.
+  full: `MatQuest Wiki is a free, offline Brazilian Jiu-Jitsu technique and drill library. It works in airplane mode, in a gym with no signal, and in a basement with one bar — because everything ships inside the app. No account, no ads, no analytics, no network requests.
 
 <b>128 techniques</b>
 Submissions, sweeps, guard passes, escapes, takedowns, positions, control and transitions. Closed guard, half guard, butterfly, De La Riva, spider, mount, side control, north-south, back control, turtle, leg entanglements, standing. Each one has a plain-language description, the key details that make it work, and the common mistakes that stop it working.

@@ -18,7 +18,7 @@
  * @param {number} size
  * @param {string} [label]
  */
-export function mark(id, c, size = 64, label = 'Mat Notes') {
+export function mark(id, c, size = 64, label = 'MatQuest Wiki') {
   const plate = c.bg ? `<rect width="64" height="64" fill="${c.bg}"/>` : ''
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="${size}" height="${size}"` +

@@ -86,7 +86,7 @@ function lockupSvg(mode, { stacked = false } = {}) {
   <rect width="420" height="260" fill="${m.bg}"/>
   <g transform="translate(178 52) scale(1.0)">${geometry(d.id, c)}</g>
   <text x="210" y="172" text-anchor="middle" font-family="Inter, sans-serif" font-size="38"
-        font-weight="700" letter-spacing="-1.1" fill="${m.text}">Mat Notes</text>
+        font-weight="700" letter-spacing="-1.1" fill="${m.text}">MatQuest Wiki</text>
   <text x="210" y="200" text-anchor="middle" font-family="Inter, sans-serif" font-size="12"
         font-weight="600" letter-spacing="1.1" fill="${m.textDim}">TECHNIQUE &amp; DRILL REFERENCE</text>
 </svg>`
@@ -95,7 +95,7 @@ function lockupSvg(mode, { stacked = false } = {}) {
   <rect width="420" height="110" fill="${m.bg}"/>
   <g transform="translate(40 23)">${geometry(d.id, c)}</g>
   <text x="122" y="68" font-family="Inter, sans-serif" font-size="40" font-weight="700"
-        letter-spacing="-1.2" fill="${m.text}">Mat Notes</text>
+        letter-spacing="-1.2" fill="${m.text}">MatQuest Wiki</text>
 </svg>`
 }
 
@@ -120,7 +120,7 @@ function featureGraphicSvg() {
   <rect width="${W}" height="${H}" fill="${m.bg}"/>
   <g transform="translate(${W / 2 - 44} 96) scale(1.375)">${geometry(d.id, { ink: m.text, accent: m.primary })}</g>
   <text x="${W / 2}" y="316" text-anchor="middle" font-family="Inter, sans-serif" font-size="62"
-        font-weight="700" letter-spacing="-2" fill="${m.text}">Mat Notes</text>
+        font-weight="700" letter-spacing="-2" fill="${m.text}">MatQuest Wiki</text>
   <text x="${W / 2}" y="356" text-anchor="middle" font-family="Inter, sans-serif" font-size="19"
         font-weight="600" letter-spacing="2.2" fill="${m.primary}">BJJ TECHNIQUE &amp; DRILL REFERENCE</text>
   <text x="${W / 2}" y="392" text-anchor="middle" font-family="Inter, sans-serif" font-size="17"

@@ -1,5 +1,9 @@
 # Naming — Phase 1
 
+> **Decision (2026-11-04): the product is MatQuest Wiki.** The owner already holds
+> the MatQuest name and domains. The research below is kept as the record of why
+> "Mat Notes" was dropped.
+
 ## The finding that matters first
 
 **"Mat Notes" is already taken in the category.** `MatNotes: Jiu-Jitsu` by Jacob

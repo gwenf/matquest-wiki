@@ -12,9 +12,9 @@ import { Preferences } from '@capacitor/preferences'
 export const SCHEMA_VERSION = 1
 
 export const StorageKeys = {
-  favorites: 'matnotes.favorites',
-  routines: 'matnotes.routines',
-  settings: 'matnotes.settings',
+  favorites: 'matquest.favorites',
+  routines: 'matquest.routines',
+  settings: 'matquest.settings',
 } as const
 
 interface Envelope {

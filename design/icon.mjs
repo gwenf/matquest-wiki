@@ -81,7 +81,7 @@ export function splashSvg(size, mode) {
     '</g>',
     `<text x="${size / 2}" y="${size * 0.565}" text-anchor="middle"`,
     ` font-family="Inter, -apple-system, sans-serif" font-size="${size * 0.032}"`,
-    ` font-weight="700" letter-spacing="${-size * 0.0008}" fill="${m.text}">Mat Notes</text>`,
+    ` font-weight="700" letter-spacing="${-size * 0.0008}" fill="${m.text}">MatQuest Wiki</text>`,
     `<text x="${size / 2}" y="${size * 0.592}" text-anchor="middle"`,
     ` font-family="Inter, -apple-system, sans-serif" font-size="${size * 0.0135}"`,
     ` font-weight="600" letter-spacing="${size * 0.0012}" fill="${m.textDim}">TECHNIQUE &amp; DRILL REFERENCE</text>`,

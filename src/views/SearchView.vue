@@ -14,6 +14,7 @@ import {
   IonToolbar,
 } from '@ionic/vue'
 import { closeOutline, optionsOutline, searchOutline } from 'ionicons/icons'
+import { APP_NAME } from '@/brand'
 import BrandMark from '@/components/BrandMark.vue'
 import ContentCard from '@/components/ContentCard.vue'
 import EmptyState from '@/components/EmptyState.vue'
@@ -69,7 +70,7 @@ function clearFilters(): void {
         <IonTitle>
           <span class="brand">
             <BrandMark :size="19" />
-            Mat Notes
+            {{ APP_NAME }}
           </span>
         </IonTitle>
         <IonButtons slot="end">

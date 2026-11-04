@@ -22,11 +22,11 @@ export const PREFIX = 'CapacitorStorage.'
 export const envelope = (data) => JSON.stringify({ v: 1, data })
 
 const SEED_POPULATED = {
-  'matnotes.favorites': envelope({
+  'matquest.favorites': envelope({
     moves: ['triangle-choke', 'armbar-from-guard', 'knee-shield-half-guard', 'shrimp-escape', 'berimbolo'],
     drills: ['drill-triangle-entry-reps', 'drill-guard-retention-flow'],
   }),
-  'matnotes.routines': envelope([
+  'matquest.routines': envelope([
     {
       id: 'r-tuesday',
       name: 'Tuesday guard work',
@@ -46,8 +46,8 @@ const SEED_POPULATED = {
 }
 
 const SEED_EMPTY = {
-  'matnotes.favorites': envelope({ moves: [], drills: [] }),
-  'matnotes.routines': envelope([]),
+  'matquest.favorites': envelope({ moves: [], drills: [] }),
+  'matquest.routines': envelope([]),
 }
 
 async function type(p, text) {
@@ -144,7 +144,7 @@ export const SCREENS = [
     note: 'EMPTY STATE — nothing favorited' },
 
   { id: '17-favorites-drills-empty', path: '/tabs/favorites', seed: { ...SEED_POPULATED,
-      'matnotes.favorites': envelope({ moves: ['triangle-choke', 'armbar-from-guard'], drills: [] }) },
+      'matquest.favorites': envelope({ moves: ['triangle-choke', 'armbar-from-guard'], drills: [] }) },
     note: 'EMPTY STATE — moves favorited but no drills',
     act: async (p) => {
       // Ionic consumes `value` as a property, so it is not in the DOM to match on.
@@ -202,7 +202,7 @@ export async function openScreen(browser, screen, theme, base, viewport, devices
   // Fail fast: a missing selector should surface, not stall the run.
   page.setDefaultTimeout(8000)
 
-  const seed = { ...screen.seed, 'matnotes.settings': envelope({ theme }) }
+  const seed = { ...screen.seed, 'matquest.settings': envelope({ theme }) }
   await page.addInitScript(
     ([prefix, seed]) => {
       for (const [k, v] of Object.entries(seed)) localStorage.setItem(prefix + k, v)

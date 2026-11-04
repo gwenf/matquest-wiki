@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Mat Notes</string>
-    <string name="title_activity_main">Mat Notes</string>
+    <string name="app_name">MatQuest Wiki</string>
+    <string name="title_activity_main">MatQuest Wiki</string>
     <string name="package_name">app.matnotes.bjj</string>
     <string name="custom_url_scheme">app.matnotes.bjj</string>
 </resources>

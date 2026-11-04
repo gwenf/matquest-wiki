@@ -1,4 +1,4 @@
-# PLAN.md — Mat Notes architecture
+# PLAN.md — MatQuest Wiki architecture
 
 ## Goal
 
@@ -94,7 +94,7 @@ interface Routine {
 type ThemeMode = 'system' | 'light' | 'dark'
 ```
 
-Stored under keys `matnotes.favorites`, `matnotes.routines`, `matnotes.settings`,
+Stored under keys `matquest.favorites`, `matquest.routines`, `matquest.settings`,
 each wrapped as `{ v: 1, data }`. Reads validate and fall back to defaults.
 
 ## Content pipeline (Phase 0)

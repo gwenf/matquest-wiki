@@ -307,7 +307,7 @@ const html = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Mat Notes — three directions</title>
+<title>MatQuest Wiki — three directions</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 ${FONT_FACES}

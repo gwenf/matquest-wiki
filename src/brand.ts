@@ -1,12 +1,10 @@
 /**
  * Every user-visible instance of the product name reads from here.
  *
- * The name is still open — design/NAMING.md documents that "Mat Notes" collides
- * with a live App Store listing and proposes alternatives. Keeping it in one
- * constant means renaming is this file plus capacitor.config.ts, not a grep
- * across every view.
+ * Keeping the name in one constant means renaming is this file plus
+ * capacitor.config.ts, not a grep across every view.
  */
-export const APP_NAME = 'Mat Notes'
+export const APP_NAME = 'MatQuest Wiki'
 
 export const APP_TAGLINE = 'Technique & drill reference'
 

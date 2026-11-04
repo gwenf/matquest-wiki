@@ -371,7 +371,7 @@ const bootCss = `<style>
       // Runs before first paint. Mirrors useTheme()'s resolution so the boot
       // screen and the first rendered frame agree.
       try {
-        var raw = localStorage.getItem('CapacitorStorage.matnotes.settings')
+        var raw = localStorage.getItem('CapacitorStorage.matquest.settings')
         var mode = raw ? (JSON.parse(raw).data || {}).theme : 'system'
         if (mode === 'light' || mode === 'dark') {
           document.documentElement.setAttribute('data-boot', mode)

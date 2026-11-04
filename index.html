@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Mat Notes</title>
+    <title>MatQuest Wiki</title>
     <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="msapplication-tap-highlight" content="no" />
@@ -46,7 +46,7 @@
       // Runs before first paint. Mirrors useTheme()'s resolution so the boot
       // screen and the first rendered frame agree.
       try {
-        var raw = localStorage.getItem('CapacitorStorage.matnotes.settings')
+        var raw = localStorage.getItem('CapacitorStorage.matquest.settings')
         var mode = raw ? (JSON.parse(raw).data || {}).theme : 'system'
         if (mode === 'light' || mode === 'dark') {
           document.documentElement.setAttribute('data-boot', mode)

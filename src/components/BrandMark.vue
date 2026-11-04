@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * The Mat Notes mark — a reading bracketed on a scale.
+ * The MatQuest Wiki mark — a reading bracketed on a scale.
  *
  * Geometry is authored on a 64x64 grid in design/marks.mjs and mirrored here;
  * the two must stay in step, which is why the path data is commented in both.
@@ -22,7 +22,7 @@ withDefaults(defineProps<{ size?: number; muted?: boolean }>(), {
     viewBox="0 0 64 64"
     fill="none"
     role="img"
-    aria-label="Mat Notes"
+    aria-label="MatQuest Wiki"
   >
     <g
       fill="none"

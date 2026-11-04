@@ -4,7 +4,7 @@ Guidance for working in this repository.
 
 ## What this is
 
-**Mat Notes** — a free, offline-first Brazilian Jiu-Jitsu technique wiki and drill
+**MatQuest Wiki** — a free, offline-first Brazilian Jiu-Jitsu technique wiki and drill
 library. Cross-platform: web, iOS, Android. No backend, no accounts, no analytics,
 no network calls at runtime. All content ships bundled in the binary.
 
