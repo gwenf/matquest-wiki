@@ -67,16 +67,19 @@ design/               Design SOURCE files + generated brand output
 data/                 Content SOURCE files (hand-authored, category-batched)
   moves/*.json          one file per category bucket
   drills/*.json         one file per drill type
+  map/*.json            transit map: stations, tracks, lines, layout, stats
+  **/*.draft.json       awaiting review. Validated shape, never bundled.
   drills-sample.json    8 drills for human review
 scripts/
   build-data.mjs        merges + validates data/ -> src/data/, fails loudly
+  build-map.mjs         pure validation for data/map/ -> src/data/map.json
 seed/                 Original wiki export from the bjj-journal app. Read-only reference.
 src/
   components/         Reusable presentational components (<200 lines each)
   composables/        useX() reactive helpers
-  data/               GENERATED. moves.json, drills.json. Do not hand-edit.
+  data/               GENERATED. moves.json, drills.json, map.json. Do not hand-edit.
   router/             Route table
-  stores/             Pinia stores (content, favorites, routines, settings)
+  stores/             Pinia stores (content, favorites, routines, mapRoutes, settings)
   theme/              GENERATED. variables.css + fonts/. Do not hand-edit.
   types/              Shared TS types. content.ts is the schema contract.
   utils/              Pure functions (search, filter, normalize). Heavily tested.
@@ -127,7 +130,7 @@ instead of the palette.
 **A passing build proves nothing about which stylesheet won.** `npm run build`,
 `npm run typecheck` and `npm test` all pass with the palette entirely
 overridden. After any change to `variables.css`, the generator, or an Ionic
-version bump, run `npm run design:audit` — it renders all 20 screens in both
+version bump, run `npm run design:audit` — it renders all 24 screens in both
 modes and checks resolved custom properties, every computed colour across the
 DOM *and shadow roots*, and a histogram of the actual bitmap.
 
@@ -135,6 +138,10 @@ DOM *and shadow roots*, and a histogram of the actual bitmap.
 `--app-*` aliases. The only literal hex outside `variables.css` is the boot
 screen in `index.html`, which is generated into place by `design/build-theme.mjs`
 because it has to paint before the stylesheet loads.
+
+**The map is the one multi-hue screen.** Line colors are `--app-map-line-*`
+tokens (`map` in `design/tokens.mjs`), referenced from `data/map/lines.json` by
+name (`blue`, `teal`, `violet`), never by hex, and none of them is amber.
 
 **Spend the accent sparingly.** `--ion-color-primary` marks the exception, never
 the rule: the active tab, a drill tag, a step number, the primary action. If two
@@ -155,6 +162,13 @@ system browser via `@capacitor/browser`.
 - Accuracy over volume. If a technique detail is uncertain, keep the description
   general rather than inventing specifics. A vague-but-correct entry beats a
   precise-but-wrong one.
+- The transit map (`data/map/`) never repeats move content. A track is
+  `{ move, from, to }`; names, descriptions and difficulty come from the move.
+  A move may leave several stations but only once per station, so a route is
+  always a start station plus move ids. Coordinates and routing hints live in
+  `layout.json`, apart from the content.
+- A file named `*.draft.json` under `data/` is skipped by the build. Approving a
+  draft means renaming it to plain `.json`.
 
 ## Gotchas
 

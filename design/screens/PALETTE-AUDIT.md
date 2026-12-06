@@ -5,9 +5,9 @@ the painted result is checked — a passing build says nothing about which
 stylesheet won the cascade. See the header of `design/audit-palette.mjs` for why
 this is a separate check.
 
-- **2114** resolved custom properties and painted surfaces compared against `design/tokens.mjs`
-- **495** computed element colours inspected across the DOM and every shadow root
-- **214** distinct screen colours above 0.3% coverage checked against the palette
+- **3032** resolved custom properties and painted surfaces compared against `design/tokens.mjs`
+- **887** computed element colours inspected across the DOM and every shadow root
+- **286** distinct screen colours above 0.3% coverage checked against the palette
 - **88** Ionic stock colours treated as leak markers, parsed from Ionic's own stylesheets
 
 ## Result: clean
@@ -18,43 +18,51 @@ Every screen paints the palette in both modes.
 
 | Screen | Page | Row | Toolbar | Tab bar | Distinct colours |
 | --- | --- | --- | --- | --- | ---: |
-| `01-search-browse light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 14 |
-| `02-search-results light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 15 |
-| `03-search-filtered light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 14 |
-| `04-search-filter-sheet light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 16 |
-| `05-search-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 12 |
-| `06-move-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 9 |
-| `07-move-detail-scrolled light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 9 |
-| `08-drill-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 11 |
-| `09-move-not-found light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 12 |
-| `10-routines-list light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 8 |
-| `11-routines-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 12 |
-| `12-routine-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 11 |
-| `13-routine-detail-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 15 |
-| `14-routine-not-found light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 13 |
-| `15-favorites light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 10 |
-| `16-favorites-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 13 |
-| `17-favorites-drills-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 13 |
-| `18-about light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 12 |
-| `19-add-to-routine light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 14 |
-| `20-add-drills light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 12 |
-| `01-search-browse dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 14 |
-| `02-search-results dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 15 |
-| `03-search-filtered dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 14 |
-| `04-search-filter-sheet dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 17 |
-| `05-search-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 12 |
-| `06-move-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 9 |
-| `07-move-detail-scrolled dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 9 |
-| `08-drill-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 11 |
-| `09-move-not-found dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 12 |
-| `10-routines-list dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 8 |
-| `11-routines-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 12 |
-| `12-routine-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 11 |
-| `13-routine-detail-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 15 |
-| `14-routine-not-found dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 13 |
-| `15-favorites dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 11 |
-| `16-favorites-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 14 |
-| `17-favorites-drills-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 14 |
-| `18-about dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 13 |
-| `19-add-to-routine dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 14 |
-| `20-add-drills dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 12 |
+| `01-search-browse light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 19 |
+| `02-search-results light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 20 |
+| `03-search-filtered light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 20 |
+| `04-search-filter-sheet light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 21 |
+| `05-search-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `06-move-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `07-move-detail-scrolled light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 13 |
+| `08-drill-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 15 |
+| `09-move-not-found light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `10-routines-list light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 11 |
+| `11-routines-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `12-routine-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 15 |
+| `13-routine-detail-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 20 |
+| `14-routine-not-found light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 17 |
+| `15-favorites light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 14 |
+| `16-favorites-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `17-favorites-drills-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `18-about light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 15 |
+| `19-add-to-routine light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 18 |
+| `20-add-drills light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 16 |
+| `21-map light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 24 |
+| `22-map-station light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 26 |
+| `23-map-planner light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 30 |
+| `24-map-shared-route light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 29 |
+| `01-search-browse dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 19 |
+| `02-search-results dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 20 |
+| `03-search-filtered dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 20 |
+| `04-search-filter-sheet dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 22 |
+| `05-search-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 16 |
+| `06-move-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 16 |
+| `07-move-detail-scrolled dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 13 |
+| `08-drill-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 15 |
+| `09-move-not-found dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 16 |
+| `10-routines-list dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 11 |
+| `11-routines-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 16 |
+| `12-routine-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 15 |
+| `13-routine-detail-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 20 |
+| `14-routine-not-found dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 17 |
+| `15-favorites dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 15 |
+| `16-favorites-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 17 |
+| `17-favorites-drills-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 17 |
+| `18-about dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 16 |
+| `19-add-to-routine dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 18 |
+| `20-add-drills dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 16 |
+| `21-map dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 25 |
+| `22-map-station dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 27 |
+| `23-map-planner dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 31 |
+| `24-map-shared-route dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 30 |

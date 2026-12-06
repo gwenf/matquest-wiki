@@ -113,6 +113,9 @@ function expectedVars(mode) {
     e[`--ion-text-color-step-${n}`] = mix(m.text, m.bg, n / 1000)
   }
   m.ramp.forEach((c, i) => { e[`--app-n${i}`] = c })
+  for (const [k, v] of Object.entries(m.map)) {
+    e[`--app-map-${k.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}`] = v
+  }
   return e
 }
 
@@ -163,7 +166,7 @@ const COLLECT = () => {
   const seen = new Map()
   const vw = window.innerWidth
   const vh = window.innerHeight
-  const PROPS = ['background-color', 'color', 'border-top-color', 'border-bottom-color', 'fill']
+  const PROPS = ['background-color', 'color', 'border-top-color', 'border-bottom-color', 'fill', 'stroke']
 
   // `color` is only painted by an element that owns text; `fill` only by SVG.
   // Without this, <html> reports the UA's default black and every screen shows
@@ -195,7 +198,7 @@ const COLLECT = () => {
 
       for (const p of PROPS) {
         if (p === 'color' && !paintsText(el)) continue
-        if (p === 'fill' && !SVG_SHAPES.has(el.tagName.toLowerCase())) continue
+        if ((p === 'fill' || p === 'stroke') && !SVG_SHAPES.has(el.tagName.toLowerCase())) continue
         const c = norm(s.getPropertyValue(p))
         if (!c || c.alpha < 1) continue
         // A border colour on a zero-width border is not painted.

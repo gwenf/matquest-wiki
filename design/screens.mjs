@@ -43,6 +43,19 @@ const SEED_POPULATED = {
     },
     { id: 'r-comp', name: 'Comp prep — no-gi', drillIds: [], createdAt: 1755000000000, updatedAt: 1755000000000 },
   ]),
+  'matquest.mapRoutes': envelope({
+    seeded: true,
+    routes: [
+      {
+        id: 'mr-closed-guard',
+        name: 'Closed guard A game',
+        start: 'standing',
+        moveIds: ['guard-pull', 'scissor-sweep', 'armbar-from-mount'],
+        createdAt: 1757000000000,
+        updatedAt: 1757600000000,
+      },
+    ],
+  }),
 }
 
 const SEED_EMPTY = {
@@ -166,6 +179,32 @@ export const SCREENS = [
     act: async (p) => {
       await p.locator('ion-button', { hasText: 'Add drills' }).first().click()
       await p.waitForTimeout(900)
+    } },
+
+  { id: '21-map', path: '/tabs/map', seed: SEED_POPULATED, note: 'Transit map' },
+
+  { id: '22-map-station', path: '/tabs/map', seed: SEED_POPULATED,
+    note: 'Map — station selected, sheet open',
+    act: async (p) => {
+      await p.locator('[data-station="closed-guard"]').click()
+      await p.waitForSelector('ion-modal ion-item', { state: 'visible' })
+      await p.waitForTimeout(700)
+    } },
+
+  { id: '23-map-planner', path: '/tabs/map', seed: SEED_POPULATED,
+    note: 'Map — route planner with a saved route',
+    act: async (p) => {
+      await p.locator('ion-header ion-buttons[slot="end"] ion-button', { hasText: 'Routes' }).first().click()
+      await p.waitForSelector('ion-modal ion-select', { state: 'visible' })
+      await p.waitForTimeout(700)
+    } },
+
+  { id: '24-map-shared-route', seed: SEED_POPULATED,
+    path: '/tabs/map?start=standing&route=guard-pull,scissor-sweep,armbar-from-mount&name=Closed%20guard%20A%20game',
+    note: 'Map — a route opened from a shared link',
+    act: async (p) => {
+      await p.waitForSelector('ion-modal ion-item', { state: 'visible' })
+      await p.waitForTimeout(700)
     } },
 ]
 
