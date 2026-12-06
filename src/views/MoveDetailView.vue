@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import { IonContent, IonItem, IonLabel, IonList, IonNote, IonPage } from '@ionic/vue'
-import { alertCircleOutline } from 'ionicons/icons'
+import { IonButton, IonContent, IonIcon, IonItem, IonLabel, IonList, IonNote, IonPage } from '@ionic/vue'
+import { alertCircleOutline, mapOutline } from 'ionicons/icons'
 import DetailHeader from '@/components/DetailHeader.vue'
 import DetailSection from '@/components/DetailSection.vue'
 import EmptyState from '@/components/EmptyState.vue'
@@ -18,6 +18,9 @@ const { moveLink } = useContentLinks()
 
 const move = computed(() => content.findMove(String(route.params['id'] ?? '')))
 const related = computed(() => (move.value ? content.resolveMoves(move.value.relatedMoves) : []))
+// Opened from the map, Back goes to the map; anywhere else, to search.
+const homeHref = computed(() => (route.path.startsWith('/tabs/map') ? '/tabs/map' : '/tabs/search'))
+const onMap = computed(() => content.map.tracks.some((t) => t.move === move.value?.id))
 const isFavorite = computed(() => (move.value ? favorites.isFavorite(move.value) : false))
 
 async function toggleFavorite(): Promise<void> {
@@ -29,7 +32,7 @@ async function toggleFavorite(): Promise<void> {
   <IonPage>
     <DetailHeader
       :title="move?.name ?? 'Move'"
-      default-href="/tabs/search"
+      :default-href="homeHref"
       :favorite="isFavorite"
       @toggle-favorite="toggleFavorite"
     />
@@ -42,6 +45,18 @@ async function toggleFavorite(): Promise<void> {
         </IonNote>
 
         <MetaChips :item="move" />
+
+        <IonButton
+          v-if="onMap"
+          class="on-map"
+          fill="outline"
+          color="medium"
+          :router-link="{ path: '/tabs/map', query: { move: move.id } }"
+          router-direction="root"
+        >
+          <IonIcon slot="start" :icon="mapOutline" aria-hidden="true" />
+          See it on the map
+        </IonButton>
 
         <DetailSection title="Description">
           <p class="body">{{ move.description }}</p>
@@ -102,6 +117,11 @@ async function toggleFavorite(): Promise<void> {
   padding: 0 var(--app-space-4);
   font-size: var(--app-fs-small);
   color: var(--app-text-dim);
+}
+
+.on-map {
+  margin: var(--app-space-2) var(--app-space-4) 0;
+  min-height: 44px;
 }
 
 .body {

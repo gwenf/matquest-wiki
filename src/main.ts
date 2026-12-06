@@ -4,7 +4,9 @@ import { IonicVue } from '@ionic/vue'
 
 import App from './App.vue'
 import router from './router'
+import { useContentStore } from './stores/content'
 import { useFavoritesStore } from './stores/favorites'
+import { useMapRoutesStore } from './stores/mapRoutes'
 import { useRoutinesStore } from './stores/routines'
 import { useSettingsStore } from './stores/settings'
 
@@ -30,6 +32,7 @@ async function bootstrap(): Promise<void> {
     useSettingsStore(pinia).hydrate(),
     useFavoritesStore(pinia).hydrate(),
     useRoutinesStore(pinia).hydrate(),
+    useMapRoutesStore(pinia).hydrate(useContentStore(pinia).map.exampleRoute),
   ])
   await router.isReady()
   app.mount('#app')

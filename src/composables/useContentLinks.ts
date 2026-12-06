@@ -15,6 +15,7 @@ export function useContentLinks(): {
     const path = route.path
     if (path.startsWith('/tabs/favorites')) return 'favorites'
     if (path.startsWith('/tabs/routines')) return 'routines'
+    if (path.startsWith('/tabs/map')) return 'map'
     return 'search'
   }
 
@@ -24,8 +25,9 @@ export function useContentLinks(): {
     return `/tabs/${base}/move/${id}`
   }
 
+  // The map tab has no drill detail route; send those to the search tab.
   const linkTo = (item: ContentItem): string =>
-    item.type === 'move' ? moveLink(item.id) : `/tabs/${tab()}/drill/${item.id}`
+    item.type === 'move' ? moveLink(item.id) : `/tabs/${tab() === 'map' ? 'search' : tab()}/drill/${item.id}`
 
   return { linkTo, moveLink }
 }

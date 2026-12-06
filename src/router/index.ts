@@ -58,6 +58,16 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/DrillDetailView.vue'),
       },
       {
+        path: 'map',
+        name: 'map',
+        component: () => import('@/views/MapView.vue'),
+      },
+      {
+        path: 'map/move/:id',
+        name: 'map-move',
+        component: () => import('@/views/MoveDetailView.vue'),
+      },
+      {
         path: 'about',
         name: 'about',
         component: () => import('@/views/AboutView.vue'),
