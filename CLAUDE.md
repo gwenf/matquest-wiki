@@ -30,6 +30,8 @@ npm run build      # vue-tsc --noEmit && vite build  <- the gate. Must pass.
 npm run typecheck  # vue-tsc --noEmit
 npm test           # vitest run
 npm run sync       # build + cap sync (push web build into ios/ and android/)
+npm run build:pages   # web build for GitHub Pages, under /matquest-wiki/
+npm run preview:pages # serve dist the way GitHub Pages does
 npm run data:build # regenerate src/data/*.json from data/ source files
 npm run data:check # validate content without writing
 ```
@@ -171,6 +173,12 @@ system browser via `@capacitor/browser`.
   draft means renaming it to plain `.json`.
 
 ## Gotchas
+
+- **GitHub Pages is the only build with a base path.** `build:pages` sets
+  `GITHUB_PAGES=true`, which makes Vite's `base` `/matquest-wiki/`; it then
+  copies `index.html` to `404.html` so deep links load the app. Never hardcode a
+  leading-slash URL to a file in `public/` — use a relative path or
+  `import.meta.env.BASE_URL`. Router paths (`/tabs/...`) are fine as they are.
 
 - **iOS `pod install` needs full Xcode**, not just Command Line Tools. On a CLT-only
   machine `npx cap sync ios` fails at the CocoaPods step even though the Xcode
