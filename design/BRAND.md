@@ -125,11 +125,32 @@ that mode's strongest ink. The two ramps are separate palettes, not mirrors.
   every accent used as text. This is enforced, not aspired to:
 
   ```
-  npm run design:check     # 120 pairings across 3 directions x 2 modes
+  npm run design:check     # 160 pairings across 3 directions x 2 modes
   ```
 
   The tightest shipped pairing is 4.86:1
   (`primary` on the light page). Nothing is allowed below 4.5.
+
+### The transit map
+
+The Map tab is the one screen with more than one hue, because its colours are
+data: each named line is a game style. They are still tokens
+(`--app-map-*`, generated from `map` in `design/tokens.mjs`), and none
+of them is amber — the accent keeps its one job even here. Submissions take the
+danger red; everything not on a named line is a neutral rail.
+
+| Token | Light | on map | Dark | on map |
+| --- | --- | --- | --- | --- |
+| `--app-map-rail` | `#6B737B` | 4.33:1 | `#798088` | 4.80:1 |
+| `--app-map-submission` | `#B32318` | 5.97:1 | `#F58A7E` | 8.05:1 |
+| `--app-map-line-blue` | `#1D63C4` | 5.20:1 | `#5AA9F5` | 7.70:1 |
+| `--app-map-line-teal` | `#0B7A6E` | 4.70:1 | `#3CC4A8` | 8.82:1 |
+| `--app-map-line-violet` | `#7A3DB8` | 5.93:1 | `#B58AF0` | 7.18:1 |
+| `--app-map-station-ink` | `#101214` | 16.91:1 | `#F0F2F4` | 17.09:1 |
+
+Tracks and outlines are graphics and must clear 3:1 against the map ground, a
+shaded row and a station (WCAG 1.4.11); station labels are text and clear 4.5:1.
+`npm run design:check` enforces both.
 
 ### Proving the palette actually reaches the screen
 
@@ -144,7 +165,7 @@ specificity loses silently: the build passes, the types check, the tests pass,
 and the app paints Ionic's stock greys — including **pure-black list rows** —
 while looking approximately right in a thumbnail.
 
-`npm run design:audit` renders all 20 screens in both modes and checks three
+`npm run design:audit` renders all 24 screens in both modes and checks three
 layers, because each catches what the one above it cannot:
 
 | Layer | What it reads | What only it can catch |

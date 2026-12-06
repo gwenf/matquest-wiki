@@ -8,7 +8,8 @@ import { writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 import { contrast } from './color.mjs'
-import { chosen, directions } from './tokens.mjs'
+import { chosen, directions, CONTRAST_RULES, MAP_CONTRAST_RULES } from './tokens.mjs'
+import { SCREENS } from './screens.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const d = chosen()
@@ -24,6 +25,18 @@ const REJECTED = {
     'A serif and cream stock read beautifully over ten minutes and scan slowly ' +
     'over ten seconds. The warmth also pulls against "sharp".',
 }
+
+const PAIRINGS =
+  CONTRAST_RULES.length * directions.length * 2 +
+  directions.filter((x) => x.light.map).length * MAP_CONTRAST_RULES.length * 2
+
+const mapRows = ['rail', 'submission', 'lineBlue', 'lineTeal', 'lineViolet', 'stationInk']
+  .map(
+    (k) =>
+      `| \`--app-map-${k.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}\` | \`${d.light.map[k]}\` | ` +
+      `${r2(d.light.map[k], d.light.map.ground)}:1 | \`${d.dark.map[k]}\` | ${r2(d.dark.map[k], d.dark.map.ground)}:1 |`,
+  )
+  .join('\n')
 
 const semanticRows = ['primary', 'secondary', 'tertiary', 'success', 'warning', 'danger']
   .map(
@@ -174,11 +187,27 @@ ${d.light.ramp
   every accent used as text. This is enforced, not aspired to:
 
   \`\`\`
-  npm run design:check     # 120 pairings across 3 directions x 2 modes
+  npm run design:check     # ${PAIRINGS} pairings across 3 directions x 2 modes
   \`\`\`
 
   The tightest shipped pairing is ${r2(d.light.primary, d.light.bg)}:1
   (\`primary\` on the light page). Nothing is allowed below 4.5.
+
+### The transit map
+
+The Map tab is the one screen with more than one hue, because its colours are
+data: each named line is a game style. They are still tokens
+(\`--app-map-*\`, generated from \`map\` in \`design/tokens.mjs\`), and none
+of them is amber — the accent keeps its one job even here. Submissions take the
+danger red; everything not on a named line is a neutral rail.
+
+| Token | Light | on map | Dark | on map |
+| --- | --- | --- | --- | --- |
+${mapRows}
+
+Tracks and outlines are graphics and must clear 3:1 against the map ground, a
+shaded row and a station (WCAG 1.4.11); station labels are text and clear 4.5:1.
+\`npm run design:check\` enforces both.
 
 ### Proving the palette actually reaches the screen
 
@@ -193,7 +222,7 @@ specificity loses silently: the build passes, the types check, the tests pass,
 and the app paints Ionic's stock greys — including **pure-black list rows** —
 while looking approximately right in a thumbnail.
 
-\`npm run design:audit\` renders all ${20} screens in both modes and checks three
+\`npm run design:audit\` renders all ${SCREENS.length} screens in both modes and checks three
 layers, because each catches what the one above it cannot:
 
 | Layer | What it reads | What only it can catch |

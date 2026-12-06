@@ -271,6 +271,18 @@ html.md {
   --app-track-active: #FFFFFF;
   --app-tab-focus: #F2F3F5;
   --app-knob: #FFFFFF;
+
+  /* Transit map. Line colours are game styles; none of them is the accent. */
+  --app-map-ground: #F2F3F5;
+  --app-map-band: #E8EAED;
+  --app-map-station: #FFFFFF;
+  --app-map-station-ink: #101214;
+  --app-map-rail: #6B737B;
+  --app-map-submission: #B32318;
+  --app-map-on-submission: #FFFFFF;
+  --app-map-line-blue: #1D63C4;
+  --app-map-line-teal: #0B7A6E;
+  --app-map-line-violet: #7A3DB8;
 }
 
 /* ----------------------------------------------------------------- dark ---
@@ -447,6 +459,18 @@ html.ion-palette-dark.md {
   --app-track-active: #3A3F45;
   --app-tab-focus: #202327;
   --app-knob: #F0F2F4;
+
+  /* Transit map. Line colours are game styles; none of them is the accent. */
+  --app-map-ground: #0E0F11;
+  --app-map-band: #17191C;
+  --app-map-station: #202327;
+  --app-map-station-ink: #F0F2F4;
+  --app-map-rail: #798088;
+  --app-map-submission: #F58A7E;
+  --app-map-on-submission: #240705;
+  --app-map-line-blue: #5AA9F5;
+  --app-map-line-teal: #3CC4A8;
+  --app-map-line-violet: #B58AF0;
 }
 
 /* --------------------------------------------------------------- global --- */

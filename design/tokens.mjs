@@ -189,6 +189,15 @@ export const directions = [
       success: '#1F6B45', onSuccess: '#FFFFFF',
       warning: '#7D5200', onWarning: '#FFFFFF',
       danger: '#B32318', onDanger: '#FFFFFF',
+      // The transit map. Lines are named game styles and deliberately avoid
+      // amber: the accent stays the one signal colour, even on the map.
+      map: {
+        ground: '#F2F3F5', band: '#E8EAED',
+        station: '#FFFFFF', stationInk: '#101214',
+        rail: '#6B737B',
+        submission: '#B32318', onSubmission: '#FFFFFF',
+        lineBlue: '#1D63C4', lineTeal: '#0B7A6E', lineViolet: '#7A3DB8',
+      },
     },
     dark: {
       bg: '#0E0F11',
@@ -204,6 +213,13 @@ export const directions = [
       success: '#59C892', onSuccess: '#03150C',
       warning: '#E5B44F', onWarning: '#1C1403',
       danger: '#F58A7E', onDanger: '#240705',
+      map: {
+        ground: '#0E0F11', band: '#17191C',
+        station: '#202327', stationInk: '#F0F2F4',
+        rail: '#798088',
+        submission: '#F58A7E', onSubmission: '#240705',
+        lineBlue: '#5AA9F5', lineTeal: '#3CC4A8', lineViolet: '#B58AF0',
+      },
     },
   },
 ]
@@ -230,6 +246,25 @@ export const CONTRAST_RULES = [
   { fg: 'onDanger', bg: 'danger', min: 4.5, note: 'label on danger fill' },
   { fg: 'border', bg: 'bg', min: 1.3, note: 'rule visible against page' },
   { fg: 'ramp.9', bg: 'ramp.0', min: 4.5, note: 'ramp endpoints' },
+]
+
+/**
+ * The transit map's own pairings, checked for any direction that defines a
+ * `map` palette. Tracks and station outlines are graphics, so they answer to
+ * WCAG 1.4.11 (3:1 against what they sit on); station labels are text (4.5:1).
+ */
+export const MAP_LINES = ['lineBlue', 'lineTeal', 'lineViolet']
+export const MAP_CONTRAST_RULES = [
+  ...['rail', 'submission', ...MAP_LINES].flatMap((fg) => [
+    { fg, bg: 'ground', min: 3, note: 'track on the map' },
+    { fg, bg: 'band', min: 3, note: 'track on a shaded row' },
+    { fg, bg: 'station', min: 3, note: 'track or swatch beside a station' },
+  ]),
+  { fg: 'stationInk', bg: 'station', min: 4.5, note: 'station label' },
+  { fg: 'stationInk', bg: 'ground', min: 3, note: 'station outline on the map' },
+  { fg: 'stationInk', bg: 'band', min: 3, note: 'station outline on a shaded row' },
+  { fg: 'onSubmission', bg: 'submission', min: 4.5, note: 'submission station label' },
+  { fg: 'submission', bg: 'ground', min: 3, note: 'submission station on the map' },
 ]
 
 /**

@@ -25,6 +25,8 @@ const d = chosen()
 const SEMANTIC = ['primary', 'secondary', 'tertiary', 'success', 'warning', 'danger']
 const ON = { primary: 'onPrimary', secondary: 'onSecondary', tertiary: 'onTertiary', success: 'onSuccess', warning: 'onWarning', danger: 'onDanger' }
 
+const kebab = (s) => s.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)
+
 /** The six Ionic properties every named colour needs. */
 function ionColor(name, base, contrastColor) {
   return [
@@ -120,6 +122,9 @@ function block(m, isDark) {
   // extreme of the ramp rather than a surface: the knob is the lightest thing
   // in either mode, the scrim the darkest.
   lines.push(`  --app-knob: ${isDark ? m.ramp[9] : m.ramp[0]};`)
+  lines.push('')
+  lines.push('  /* Transit map. Line colours are game styles; none of them is the accent. */')
+  for (const [key, value] of Object.entries(m.map)) lines.push(`  --app-map-${kebab(key)}: ${value};`)
 
   return lines.join('\n')
 }

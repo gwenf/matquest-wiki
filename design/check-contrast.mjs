@@ -3,7 +3,7 @@
  * Run: npm run design:check   (exits non-zero on any failure)
  */
 import { contrast } from './color.mjs'
-import { directions, CONTRAST_RULES } from './tokens.mjs'
+import { directions, CONTRAST_RULES, MAP_CONTRAST_RULES } from './tokens.mjs'
 
 const resolve = (mode, key) => (key.startsWith('ramp.') ? mode.ramp[Number(key.slice(5))] : mode[key])
 
@@ -20,6 +20,15 @@ for (const dir of directions) {
       const pass = ratio >= rule.min
       if (!pass) failures++
       rows.push({ dir: dir.name, mode: modeName, rule, fg, bg, ratio, pass })
+    }
+    // The transit map palette, for directions that define one.
+    for (const rule of mode.map ? MAP_CONTRAST_RULES : []) {
+      const fg = mode.map[rule.fg]
+      const bg = mode.map[rule.bg]
+      const ratio = contrast(fg, bg)
+      const pass = ratio >= rule.min
+      if (!pass) failures++
+      rows.push({ dir: dir.name, mode: modeName, rule: { ...rule, fg: `map.${rule.fg}`, bg: `map.${rule.bg}` }, fg, bg, ratio, pass })
     }
   }
 }
