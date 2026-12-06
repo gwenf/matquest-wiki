@@ -15,6 +15,7 @@ export const StorageKeys = {
   favorites: 'matquest.favorites',
   routines: 'matquest.routines',
   settings: 'matquest.settings',
+  mapRoutes: 'matquest.mapRoutes',
 } as const
 
 interface Envelope {

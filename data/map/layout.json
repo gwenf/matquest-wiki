@@ -1,0 +1,40 @@
+{
+  "width": 1000,
+  "height": 770,
+  "bands": {
+    "standing": [0, 128],
+    "guard": [128, 290],
+    "top": [290, 640],
+    "submissions": [640, 770]
+  },
+  "stations": {
+    "standing": [500, 70],
+    "closed-guard": [220, 190],
+    "open-guard": [500, 190],
+    "half-guard": [800, 190],
+    "turtle": [900, 330],
+    "mount": [330, 400],
+    "side-control": [620, 400],
+    "knee-on-belly": [460, 530],
+    "north-south": [760, 530],
+    "back-control": [900, 580],
+    "triangle-choke": [110, 700],
+    "armbar": [330, 700],
+    "kimura": [640, 700],
+    "rear-naked-choke": [880, 700]
+  },
+  "tracks": {
+    "standing>double-leg": { "mode": "dv" },
+    "closed-guard>hip-bump-sweep": { "offset": [10, 0] },
+    "closed-guard>armbar-from-guard": { "mode": "vd", "offset": [-10, 0], "end": [0, 0] },
+    "closed-guard>triangle-choke": { "mode": "vd", "offset": [-20, 0] },
+    "closed-guard>kimura": { "mode": "dv", "offset": [20, 0] },
+    "open-guard>torreando-pass": { "offset": [12, 0] },
+    "side-control>side-control-escape": { "offset": [-12, 0] },
+    "half-guard>knee-slice-pass": { "offset": [24, 0] },
+    "half-guard>old-school-sweep": { "offset": [36, 0] },
+    "mount>elbow-knee-escape": { "offset": [0, -10] },
+    "north-south>kimura": { "end": [14, 0] },
+    "side-control>kimura": { "offset": [4, 0] }
+  }
+}

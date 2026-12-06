@@ -1,0 +1,16 @@
+[
+  { "id": "standing", "zone": "standing", "position": "standing" },
+  { "id": "closed-guard", "zone": "guard", "position": "closed-guard" },
+  { "id": "open-guard", "zone": "guard", "position": "open-guard" },
+  { "id": "half-guard", "zone": "guard", "position": "half-guard" },
+  { "id": "turtle", "zone": "top", "position": "turtle" },
+  { "id": "side-control", "zone": "top", "position": "side-control" },
+  { "id": "knee-on-belly", "zone": "top", "position": "knee-on-belly" },
+  { "id": "north-south", "zone": "top", "position": "north-south" },
+  { "id": "mount", "zone": "top", "position": "mount" },
+  { "id": "back-control", "zone": "top", "position": "back-control" },
+  { "id": "triangle-choke", "zone": "submissions" },
+  { "id": "armbar", "zone": "submissions" },
+  { "id": "kimura", "zone": "submissions" },
+  { "id": "rear-naked-choke", "zone": "submissions" }
+]

@@ -1,0 +1,462 @@
+{
+  "width": 1000,
+  "height": 770,
+  "bands": [
+    {
+      "zone": "standing",
+      "y0": 0,
+      "y1": 128
+    },
+    {
+      "zone": "guard",
+      "y0": 128,
+      "y1": 290
+    },
+    {
+      "zone": "top",
+      "y0": 290,
+      "y1": 640
+    },
+    {
+      "zone": "submissions",
+      "y0": 640,
+      "y1": 770
+    }
+  ],
+  "stations": [
+    {
+      "id": "standing",
+      "zone": "standing",
+      "position": "standing",
+      "x": 500,
+      "y": 70
+    },
+    {
+      "id": "closed-guard",
+      "zone": "guard",
+      "position": "closed-guard",
+      "x": 220,
+      "y": 190
+    },
+    {
+      "id": "open-guard",
+      "zone": "guard",
+      "position": "open-guard",
+      "x": 500,
+      "y": 190
+    },
+    {
+      "id": "half-guard",
+      "zone": "guard",
+      "position": "half-guard",
+      "x": 800,
+      "y": 190
+    },
+    {
+      "id": "turtle",
+      "zone": "top",
+      "position": "turtle",
+      "x": 900,
+      "y": 330
+    },
+    {
+      "id": "side-control",
+      "zone": "top",
+      "position": "side-control",
+      "x": 620,
+      "y": 400
+    },
+    {
+      "id": "knee-on-belly",
+      "zone": "top",
+      "position": "knee-on-belly",
+      "x": 460,
+      "y": 530
+    },
+    {
+      "id": "north-south",
+      "zone": "top",
+      "position": "north-south",
+      "x": 760,
+      "y": 530
+    },
+    {
+      "id": "mount",
+      "zone": "top",
+      "position": "mount",
+      "x": 330,
+      "y": 400
+    },
+    {
+      "id": "back-control",
+      "zone": "top",
+      "position": "back-control",
+      "x": 900,
+      "y": 580
+    },
+    {
+      "id": "triangle-choke",
+      "zone": "submissions",
+      "x": 110,
+      "y": 700
+    },
+    {
+      "id": "armbar",
+      "zone": "submissions",
+      "x": 330,
+      "y": 700
+    },
+    {
+      "id": "kimura",
+      "zone": "submissions",
+      "x": 640,
+      "y": 700
+    },
+    {
+      "id": "rear-naked-choke",
+      "zone": "submissions",
+      "x": 880,
+      "y": 700
+    }
+  ],
+  "tracks": [
+    {
+      "id": "standing>guard-pull",
+      "move": "guard-pull",
+      "from": "standing",
+      "to": "closed-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "standing>double-leg",
+      "move": "double-leg",
+      "from": "standing",
+      "to": "side-control",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>scissor-sweep",
+      "move": "scissor-sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>hip-bump-sweep",
+      "move": "hip-bump-sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          10,
+          0
+        ],
+        "b": [
+          10,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>armbar-from-guard",
+      "move": "armbar-from-guard",
+      "from": "closed-guard",
+      "to": "armbar",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -10,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>triangle-choke",
+      "move": "triangle-choke",
+      "from": "closed-guard",
+      "to": "triangle-choke",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -20,
+          0
+        ],
+        "b": [
+          -20,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>kimura",
+      "move": "kimura",
+      "from": "closed-guard",
+      "to": "kimura",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          20,
+          0
+        ],
+        "b": [
+          20,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>standing-guard-break",
+      "move": "standing-guard-break",
+      "from": "closed-guard",
+      "to": "open-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>torreando-pass",
+      "move": "torreando-pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          12,
+          0
+        ],
+        "b": [
+          12,
+          0
+        ]
+      }
+    },
+    {
+      "id": "half-guard>knee-slice-pass",
+      "move": "knee-slice-pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          24,
+          0
+        ],
+        "b": [
+          24,
+          0
+        ]
+      }
+    },
+    {
+      "id": "half-guard>old-school-sweep",
+      "move": "old-school-sweep",
+      "from": "half-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          36,
+          0
+        ],
+        "b": [
+          36,
+          0
+        ]
+      }
+    },
+    {
+      "id": "side-control>guard-to-mount-transition",
+      "move": "guard-to-mount-transition",
+      "from": "side-control",
+      "to": "mount",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "side-control>kimura",
+      "move": "kimura",
+      "from": "side-control",
+      "to": "kimura",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          4,
+          0
+        ],
+        "b": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "id": "north-south>kimura",
+      "move": "kimura",
+      "from": "north-south",
+      "to": "kimura",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          14,
+          0
+        ]
+      }
+    },
+    {
+      "id": "knee-on-belly>armbar",
+      "move": "armbar",
+      "from": "knee-on-belly",
+      "to": "armbar",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>armbar-from-mount",
+      "move": "armbar-from-mount",
+      "from": "mount",
+      "to": "armbar",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "back-control>rear-naked-choke",
+      "move": "rear-naked-choke",
+      "from": "back-control",
+      "to": "rear-naked-choke",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>elbow-knee-escape",
+      "move": "elbow-knee-escape",
+      "from": "mount",
+      "to": "half-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          -10
+        ],
+        "b": [
+          0,
+          -10
+        ]
+      }
+    },
+    {
+      "id": "side-control>side-control-escape",
+      "move": "side-control-escape",
+      "from": "side-control",
+      "to": "open-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -12,
+          0
+        ],
+        "b": [
+          -12,
+          0
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "closed-guard-line",
+      "name": "Closed guard line",
+      "color": "blue",
+      "start": "standing",
+      "moves": [
+        "guard-pull",
+        "scissor-sweep",
+        "armbar-from-mount"
+      ]
+    }
+  ],
+  "stats": {},
+  "exampleRoute": null
+}

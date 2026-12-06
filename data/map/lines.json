@@ -1,0 +1,9 @@
+[
+  {
+    "id": "closed-guard-line",
+    "name": "Closed guard line",
+    "color": "blue",
+    "start": "standing",
+    "moves": ["guard-pull", "scissor-sweep", "armbar-from-mount"]
+  }
+]

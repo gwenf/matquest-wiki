@@ -2,7 +2,9 @@ import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
 import movesData from '@/data/moves.json'
 import drillsData from '@/data/drills.json'
+import mapData from '@/data/map.json'
 import type { ContentItem, Drill, Move } from '@/types/content'
+import type { MapData } from '@/types/map'
 
 /**
  * The bundled content. Static for the lifetime of the app — no loading state,
@@ -12,6 +14,7 @@ import type { ContentItem, Drill, Move } from '@/types/content'
 export const useContentStore = defineStore('content', () => {
   const moves = ref<Move[]>(movesData as Move[])
   const drills = ref<Drill[]>(drillsData as Drill[])
+  const map = mapData as MapData
 
   const all = computed<ContentItem[]>(() => [...moves.value, ...drills.value])
 
@@ -35,5 +38,5 @@ export const useContentStore = defineStore('content', () => {
     return ids.map((id) => drillsById.value.get(id)).filter((d): d is Drill => d !== undefined)
   }
 
-  return { moves, drills, all, findMove, findDrill, resolveMoves, resolveDrills }
+  return { moves, drills, map, all, findMove, findDrill, resolveMoves, resolveDrills }
 })

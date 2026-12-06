@@ -135,7 +135,7 @@ function passes<T>(selected: T[], value: T): boolean {
  * `both` content satisfies a gi or no-gi filter, since it is valid for either.
  * Without this, filtering by "gi" would hide almost the entire library.
  */
-function passesGiNoGi(selected: GiNoGi[], value: GiNoGi): boolean {
+export function passesGiNoGi(selected: GiNoGi[], value: GiNoGi): boolean {
   if (selected.length === 0) return true
   if (value === 'both') return true
   return selected.includes(value) || selected.includes('both')

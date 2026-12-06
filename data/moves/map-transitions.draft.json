@@ -1,0 +1,122 @@
+[
+  {
+    "id": "side-control-to-knee-on-belly",
+    "name": "Side control to knee-on-belly",
+    "aliases": ["Knee-on-belly transition", "Pop up to knee ride"],
+    "moveType": "transition",
+    "position": "side-control",
+    "category": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Rising from side control to place the near knee across the opponent's abdomen, trading a heavy chest-to-chest pin for a more mobile one. It is usually done when the opponent starts to frame and turn in, or to open up attacks that side control does not offer.",
+    "keyDetails": [
+      "Secure upper-body grips before you rise, so the opponent cannot follow you up or turn into you.",
+      "Post on their chest or hip as you come up, and slide the knee across rather than hopping onto it.",
+      "Post the other leg wide and keep your weight driving through the knee, not sitting back on your heel.",
+      "Be ready to drop back to side control or step to mount as soon as they react."
+    ],
+    "commonMistakes": [
+      "Lifting the chest before controlling the upper body, which gives the opponent room to recover guard.",
+      "Leaving the trailing foot close to their hips, where it can be hooked or pushed.",
+      "Staying static once the knee is on, instead of using the position to move or attack."
+    ],
+    "relatedMoves": ["side-control", "knee-on-belly", "knee-on-belly-escape", "guard-to-mount-transition"]
+  },
+  {
+    "id": "side-control-to-north-south",
+    "name": "Side control to north-south",
+    "aliases": ["North-south transition", "Walking to north-south"],
+    "moveType": "transition",
+    "position": "side-control",
+    "category": "side-control",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Walking around the opponent's head from side control to settle in north-south while keeping chest pressure throughout. It is used to get away from their frames and hips, to switch sides, and to set up attacks on the far arm.",
+    "keyDetails": [
+      "Keep your chest heavy on theirs for the whole walk — the pressure should never come off.",
+      "Move in small steps around the head, staying low on your toes.",
+      "Control the near arm or hip as you go so they cannot turn to their knees or follow you.",
+      "Clear their frames by moving around them rather than pushing through them."
+    ],
+    "commonMistakes": [
+      "Lifting the hips or chest while walking, which lets the opponent sit up or bring a knee inside.",
+      "Rushing around the head and losing control of the near arm.",
+      "Ending too high over their head, with your weight on the mat instead of on their chest."
+    ],
+    "relatedMoves": ["side-control", "north-south", "kimura", "north-south-choke", "north-south-escape"]
+  },
+  {
+    "id": "back-take-from-mount",
+    "name": "Back take from mount",
+    "aliases": ["Mount to back", "Taking the back from mount"],
+    "moveType": "transition",
+    "position": "mount",
+    "category": "back",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Taking the back when the mounted opponent turns onto their side to escape, or when the top player forces that turn by pinning an arm across their body. The top player follows the turn, secures upper-body control, and brings the hooks in.",
+    "keyDetails": [
+      "Give them room to turn rather than fighting it — the turn is what exposes the back.",
+      "Secure the upper body first, usually with a seatbelt grip, before worrying about hooks.",
+      "Stay tight to their back as they turn so no space opens between your chest and their shoulders.",
+      "Bring the hooks in one at a time, keeping your weight on them until the second is set."
+    ],
+    "commonMistakes": [
+      "Staying square in mount while they turn, and getting tipped off balance.",
+      "Reaching for hooks before controlling the upper body, so the opponent slides out.",
+      "Sitting too high on their back, which lets them shake you off over the top."
+    ],
+    "relatedMoves": ["mount", "back-control", "rear-naked-choke", "s-mount", "elbow-knee-escape"]
+  },
+  {
+    "id": "seatbelt-back-take",
+    "name": "Seatbelt back take",
+    "aliases": ["Back take from turtle", "Turtle back take"],
+    "moveType": "transition",
+    "position": "turtle",
+    "category": "back",
+    "difficulty": "intermediate",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Taking the back of a turtled opponent by locking a seatbelt grip — one arm over the shoulder, one under the armpit — and using it to bring them onto their side so the hooks can come in.",
+    "keyDetails": [
+      "Stay chest-to-back with your weight on them before reaching for any grip.",
+      "Lock the seatbelt first; the grip is what keeps you attached while the hooks come in.",
+      "Insert the near-side hook, then take them off their base to make space for the second.",
+      "Keep your head tight beside theirs so they cannot turn to face you."
+    ],
+    "commonMistakes": [
+      "Diving for hooks with no upper-body control, so the opponent rolls or sits out.",
+      "Riding too high over their shoulders, which invites a forward roll that dumps you off.",
+      "Leaving space between your chest and their back while fighting for the second hook."
+    ],
+    "relatedMoves": ["turtle", "back-control", "rear-naked-choke", "sit-out", "granby-roll"]
+  },
+  {
+    "id": "turn-to-turtle",
+    "name": "Turn to turtle",
+    "aliases": ["Turtle escape from side control", "Turning to the knees"],
+    "moveType": "escape",
+    "position": "side-control",
+    "category": "escapes",
+    "difficulty": "fundamental",
+    "giNoGi": "both",
+    "origin": "BJJ",
+    "description": "Escaping side control by turning onto the knees and elbows instead of recovering guard. It gets you out from under the pin when a knee will not fit back inside, at the cost of briefly exposing the back.",
+    "keyDetails": [
+      "Frame and bridge to make space first, exactly as you would for a guard recovery.",
+      "Turn in one committed motion, bringing the elbows and knees together under you.",
+      "Keep the elbows tight to the knees and the chin tucked so there is no room for hooks or a choke.",
+      "Treat turtle as a stopping point, not a destination — move straight on to a stand-up, sit-out or guard recovery."
+    ],
+    "commonMistakes": [
+      "Turning with no frames or space, which hands the opponent the back.",
+      "Stopping halfway on your side with the arms extended.",
+      "Settling in turtle and waiting, instead of continuing to a better position."
+    ],
+    "relatedMoves": ["side-control", "turtle", "side-control-escape", "sit-out", "granby-roll"]
+  }
+]

@@ -71,6 +71,14 @@ export const DRILL_TYPES = [
 ] as const
 export type DrillType = (typeof DRILL_TYPES)[number]
 
+/** Rows of the transit map, top to bottom. */
+export const MAP_ZONES = ['standing', 'guard', 'top', 'submissions'] as const
+export type MapZone = (typeof MAP_ZONES)[number]
+
+/** Named line colors. Each is a token in design/tokens.mjs, never a hex. */
+export const MAP_LINE_COLORS = ['blue', 'teal', 'violet'] as const
+export type MapLineColor = (typeof MAP_LINE_COLORS)[number]
+
 export interface Move {
   id: string
   type: 'move'
@@ -130,6 +138,13 @@ export const POSITION_LABELS: Record<Position, string> = {
   'knee-on-belly': 'Knee-on-belly',
   mount: 'Mount',
   'back-control': 'Back control',
+}
+
+export const MAP_ZONE_LABELS: Record<MapZone, string> = {
+  standing: 'Standing',
+  guard: 'Guard',
+  top: 'Top control & back',
+  submissions: 'Submissions',
 }
 
 export const CATEGORY_LABELS: Record<Category, string> = {

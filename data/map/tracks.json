@@ -1,0 +1,21 @@
+[
+  { "move": "guard-pull", "from": "standing", "to": "closed-guard" },
+  { "move": "double-leg", "from": "standing", "to": "side-control" },
+  { "move": "scissor-sweep", "from": "closed-guard", "to": "mount" },
+  { "move": "hip-bump-sweep", "from": "closed-guard", "to": "mount" },
+  { "move": "armbar-from-guard", "from": "closed-guard", "to": "armbar" },
+  { "move": "triangle-choke", "from": "closed-guard", "to": "triangle-choke" },
+  { "move": "kimura", "from": "closed-guard", "to": "kimura" },
+  { "move": "standing-guard-break", "from": "closed-guard", "to": "open-guard" },
+  { "move": "torreando-pass", "from": "open-guard", "to": "side-control" },
+  { "move": "knee-slice-pass", "from": "half-guard", "to": "side-control" },
+  { "move": "old-school-sweep", "from": "half-guard", "to": "side-control" },
+  { "move": "guard-to-mount-transition", "from": "side-control", "to": "mount" },
+  { "move": "kimura", "from": "side-control", "to": "kimura" },
+  { "move": "kimura", "from": "north-south", "to": "kimura" },
+  { "move": "armbar", "from": "knee-on-belly", "to": "armbar" },
+  { "move": "armbar-from-mount", "from": "mount", "to": "armbar" },
+  { "move": "rear-naked-choke", "from": "back-control", "to": "rear-naked-choke" },
+  { "move": "elbow-knee-escape", "from": "mount", "to": "half-guard" },
+  { "move": "side-control-escape", "from": "side-control", "to": "open-guard" }
+]

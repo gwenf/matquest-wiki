@@ -9,6 +9,8 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { isContentFile } from './content-files.mjs'
+import { loadMapSources, validateMap } from './build-map.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CHECK_ONLY = process.argv.includes('--check')
@@ -21,6 +23,8 @@ const T = {
   difficulty: ['fundamental', 'intermediate', 'advanced'],
   giNoGi: ['gi', 'no-gi', 'both'],
   drillType: ['warm-up', 'solo-movement', 'rep', 'chain', 'flow', 'positional-sparring'],
+  zone: ['standing', 'guard', 'top', 'submissions'],
+  lineColor: ['blue', 'teal', 'violet'],
 }
 
 const errors = []
@@ -30,7 +34,7 @@ function loadDir(sub) {
   const dir = join(ROOT, 'data', sub)
   if (!existsSync(dir)) return []
   const out = []
-  for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+  for (const file of readdirSync(dir).filter(isContentFile).sort()) {
     let parsed
     try {
       parsed = JSON.parse(readFileSync(join(dir, file), 'utf8'))
@@ -131,6 +135,16 @@ for (const d of T.drillType) {
   if (!drills.some((x) => x.drillType === d)) err('COVERAGE', `no drills of type "${d}"`)
 }
 
+// The transit map: stations, tracks and lines over the moves validated above.
+let map = null
+try {
+  const result = validateMap(loadMapSources(join(ROOT, 'data', 'map')), moves, T)
+  errors.push(...result.errors)
+  map = result.map
+} catch (e) {
+  err('map', `invalid JSON — ${e.message}`)
+}
+
 if (errors.length) {
   console.error(`\n✖ ${errors.length} content problem(s):\n`)
   for (const e of errors) console.error('  ' + e)
@@ -147,9 +161,11 @@ if (!CHECK_ONLY) {
   mkdirSync(outDir, { recursive: true })
   writeFileSync(join(outDir, 'moves.json'), JSON.stringify(moves, null, 2) + '\n')
   writeFileSync(join(outDir, 'drills.json'), JSON.stringify(drills, null, 2) + '\n')
+  writeFileSync(join(outDir, 'map.json'), JSON.stringify(map, null, 2) + '\n')
 }
 
 const tally = (arr, key) => Object.entries(arr.reduce((a, x) => ((a[x[key]] = (a[x[key]] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}:${v}`).join(' ')
 console.log(`✔ ${moves.length} moves, ${drills.length} drills${CHECK_ONLY ? ' (check only)' : ' -> src/data/'}`)
 console.log(`  categories   ${tally(moves, 'category')}`)
 console.log(`  drill types  ${tally(drills, 'drillType')}`)
+console.log(`  map          ${map.stations.length} stations, ${map.tracks.length} tracks, ${map.lines.length} lines`)
