@@ -31,7 +31,8 @@ const emit = defineEmits<{ station: [id: string]; background: [] }>()
 
 const TAP_MIN = 44
 const frame = ref<HTMLElement | null>(null)
-const pz = usePanZoom(frame, props.width, props.height)
+// A phone opens on the first station (Standing), wherever the canvas has grown to.
+const pz = usePanZoom(frame, props.width, props.height, props.stations[0]?.x)
 
 watch(() => props.focus, (point) => { if (point) pz.panTo(point.x, point.y) })
 

@@ -52,5 +52,10 @@
   { "move": "americana", "from": "mount", "to": "americana" },
   { "move": "cross-collar-choke", "from": "mount", "to": "cross-collar-choke" },
   { "move": "cross-collar-choke", "from": "closed-guard", "to": "cross-collar-choke" },
-  { "move": "arm-triangle-choke", "from": "mount", "to": "arm-triangle-choke" }
+  { "move": "arm-triangle-choke", "from": "mount", "to": "arm-triangle-choke" },
+  { "move": "sickle-sweep", "from": "open-guard", "to": "side-control" },
+  { "move": "tripod-sweep", "from": "open-guard", "to": "side-control" },
+  { "move": "omoplata", "from": "closed-guard", "to": "omoplata" },
+  { "move": "north-south-choke", "from": "north-south", "to": "north-south-choke" },
+  { "move": "bow-and-arrow-choke", "from": "back-control", "to": "bow-and-arrow-choke" }
 ]

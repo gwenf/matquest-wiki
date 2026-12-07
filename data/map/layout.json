@@ -1,5 +1,5 @@
 {
-  "width": 1000,
+  "width": 1100,
   "height": 850,
   "bands": {
     "standing": [0, 128],
@@ -24,7 +24,10 @@
     "rear-naked-choke": [880, 700],
     "americana": [490, 700],
     "cross-collar-choke": [185, 790],
-    "arm-triangle-choke": [390, 790]
+    "arm-triangle-choke": [390, 790],
+    "omoplata": [565, 790],
+    "north-south-choke": [748, 790],
+    "bow-and-arrow-choke": [992, 790]
   },
   "tracks": {
     "standing>double-leg": { "mode": "dv" },
@@ -68,6 +71,11 @@
     "mount>americana": { "mode": "vd", "offset": [20, 0], "end": [0, 0] },
     "mount>cross-collar-choke": { "mode": "dv", "offset": [-10, 0], "end": [28, 0] },
     "closed-guard>cross-collar-choke": { "offset": [-25, 0], "end": [14, 0] },
-    "mount>arm-triangle-choke": { "mode": "dv", "offset": [16, 0], "end": [-14, 0] }
+    "mount>arm-triangle-choke": { "mode": "dv", "offset": [16, 0], "end": [-14, 0] },
+    "open-guard>sickle-sweep": { "mode": "vd", "offset": [-20, 0], "end": [-22, 0] },
+    "open-guard>tripod-sweep": { "mode": "vd", "offset": [-10, 0], "end": [-12, 0] },
+    "closed-guard>omoplata": { "mode": "dv", "offset": [30, 0], "end": [0, 0] },
+    "north-south>north-south-choke": { "mode": "dv", "offset": [-12, 0], "end": [0, 0] },
+    "back-control>bow-and-arrow-choke": { "mode": "dv", "offset": [20, 0], "end": [0, 0] }
   }
 }

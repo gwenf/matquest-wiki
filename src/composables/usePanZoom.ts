@@ -12,7 +12,8 @@ const DRAG_SLOP = 6
  * its own units inside a <g>; this owns that group's transform, so the page
  * around it never has to scroll.
  */
-export function usePanZoom(container: Ref<HTMLElement | null>, width: number, height: number) {
+/** `homeX` is the map x a zoomed-in view starts centered on; the middle of the map by default. */
+export function usePanZoom(container: Ref<HTMLElement | null>, width: number, height: number, homeX = width / 2) {
   const k = ref(1)
   const tx = ref(0)
   const ty = ref(0)
@@ -38,7 +39,7 @@ export function usePanZoom(container: Ref<HTMLElement | null>, width: number, he
   /** Whole map on a wide screen; on a phone, large enough to read, starting at the top. */
   function reset(): void {
     k.value = fit() >= FITS_WHOLE ? fit() : MIN_READABLE
-    tx.value = (size.value.w - width * k.value) / 2
+    tx.value = size.value.w / 2 - homeX * k.value
     ty.value = 0
     touched = false
     clamp()

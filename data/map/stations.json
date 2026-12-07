@@ -15,5 +15,8 @@
   { "id": "rear-naked-choke", "zone": "submissions" },
   { "id": "americana", "zone": "submissions" },
   { "id": "cross-collar-choke", "zone": "submissions" },
-  { "id": "arm-triangle-choke", "zone": "submissions" }
+  { "id": "arm-triangle-choke", "zone": "submissions" },
+  { "id": "omoplata", "zone": "submissions" },
+  { "id": "north-south-choke", "zone": "submissions" },
+  { "id": "bow-and-arrow-choke", "zone": "submissions" }
 ]

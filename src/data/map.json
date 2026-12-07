@@ -1,5 +1,5 @@
 {
-  "width": 1000,
+  "width": 1100,
   "height": 850,
   "bands": [
     {
@@ -134,6 +134,24 @@
       "id": "arm-triangle-choke",
       "zone": "submissions",
       "x": 390,
+      "y": 790
+    },
+    {
+      "id": "omoplata",
+      "zone": "submissions",
+      "x": 565,
+      "y": 790
+    },
+    {
+      "id": "north-south-choke",
+      "zone": "submissions",
+      "x": 748,
+      "y": 790
+    },
+    {
+      "id": "bow-and-arrow-choke",
+      "zone": "submissions",
+      "x": 992,
       "y": 790
     }
   ],
@@ -1052,6 +1070,91 @@
         ],
         "b": [
           -14,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>sickle-sweep",
+      "move": "sickle-sweep",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -20,
+          0
+        ],
+        "b": [
+          -22,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>tripod-sweep",
+      "move": "tripod-sweep",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -10,
+          0
+        ],
+        "b": [
+          -12,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>omoplata",
+      "move": "omoplata",
+      "from": "closed-guard",
+      "to": "omoplata",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          30,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "north-south>north-south-choke",
+      "move": "north-south-choke",
+      "from": "north-south",
+      "to": "north-south-choke",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          -12,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "back-control>bow-and-arrow-choke",
+      "move": "bow-and-arrow-choke",
+      "from": "back-control",
+      "to": "bow-and-arrow-choke",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          20,
+          0
+        ],
+        "b": [
+          0,
           0
         ]
       }
