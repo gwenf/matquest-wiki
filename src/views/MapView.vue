@@ -53,7 +53,15 @@ const {
         </p>
       </div>
 
-      <IonModal :is-open="sheetOpen" :initial-breakpoint="0.45" :breakpoints="[0, 0.45, 0.9]" :backdrop-breakpoint="0.5" @did-dismiss="sheetOpen = false">
+      <!-- expand-to-scroll off: the list scrolls at the half breakpoint too, so a wheel or trackpad can reach it. -->
+      <IonModal
+        :is-open="sheetOpen"
+        :initial-breakpoint="0.45"
+        :breakpoints="[0, 0.45, 0.9]"
+        :backdrop-breakpoint="0.5"
+        :expand-to-scroll="false"
+        @did-dismiss="sheetOpen = false"
+      >
         <StationSheet
           v-if="selection.kind === 'station'"
           :station-id="selection.id"
