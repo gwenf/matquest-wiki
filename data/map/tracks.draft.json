@@ -1,0 +1,7 @@
+[
+  { "move": "sickle-sweep", "from": "open-guard", "to": "side-control" },
+  { "move": "tripod-sweep", "from": "open-guard", "to": "side-control" },
+  { "move": "omoplata", "from": "closed-guard", "to": "omoplata" },
+  { "move": "north-south-choke", "from": "north-south", "to": "north-south-choke" },
+  { "move": "bow-and-arrow-choke", "from": "back-control", "to": "bow-and-arrow-choke" }
+]
