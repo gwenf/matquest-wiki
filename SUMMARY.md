@@ -39,7 +39,7 @@ Last updated 2026-11-04.
 
 ### Content
 
-128 moves and 53 drills, hand-authored and validated.
+133 moves and 53 drills, hand-authored and validated.
 
 The seed export in `seed/` was the terminology and tone reference but was not
 directly usable. It had duplicate entries (`Kimura` and `Kimura (Gyaku ude

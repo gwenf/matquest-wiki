@@ -35,6 +35,7 @@
     "half-guard>old-school-sweep": { "offset": [36, 0] },
     "mount>elbow-knee-escape": { "offset": [0, -10] },
     "north-south>kimura": { "end": [14, 0] },
-    "side-control>kimura": { "offset": [4, 0] }
+    "side-control>kimura": { "offset": [4, 0] },
+    "mount>back-take-from-mount": { "offset": [0, 9] }
   }
 }

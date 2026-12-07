@@ -6,8 +6,8 @@ stylesheet won the cascade. See the header of `design/audit-palette.mjs` for why
 this is a separate check.
 
 - **3032** resolved custom properties and painted surfaces compared against `design/tokens.mjs`
-- **887** computed element colours inspected across the DOM and every shadow root
-- **286** distinct screen colours above 0.3% coverage checked against the palette
+- **917** computed element colours inspected across the DOM and every shadow root
+- **284** distinct screen colours above 0.3% coverage checked against the palette
 - **88** Ionic stock colours treated as leak markers, parsed from Ionic's own stylesheets
 
 ## Result: clean
@@ -38,10 +38,10 @@ Every screen paints the palette in both modes.
 | `18-about light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 15 |
 | `19-add-to-routine light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 18 |
 | `20-add-drills light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 16 |
-| `21-map light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 24 |
-| `22-map-station light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 26 |
-| `23-map-planner light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 30 |
-| `24-map-shared-route light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 29 |
+| `21-map light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 28 |
+| `22-map-station light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 29 |
+| `23-map-planner light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 34 |
+| `24-map-shared-route light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 33 |
 | `01-search-browse dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 19 |
 | `02-search-results dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 20 |
 | `03-search-filtered dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 20 |
@@ -62,7 +62,7 @@ Every screen paints the palette in both modes.
 | `18-about dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 16 |
 | `19-add-to-routine dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 18 |
 | `20-add-drills dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 16 |
-| `21-map dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 25 |
-| `22-map-station dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 27 |
-| `23-map-planner dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 31 |
-| `24-map-shared-route dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 30 |
+| `21-map dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 29 |
+| `22-map-station dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 30 |
+| `23-map-planner dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 35 |
+| `24-map-shared-route dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 34 |

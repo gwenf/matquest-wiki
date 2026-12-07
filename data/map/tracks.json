@@ -17,5 +17,10 @@
   { "move": "armbar-from-mount", "from": "mount", "to": "armbar" },
   { "move": "rear-naked-choke", "from": "back-control", "to": "rear-naked-choke" },
   { "move": "elbow-knee-escape", "from": "mount", "to": "half-guard" },
-  { "move": "side-control-escape", "from": "side-control", "to": "open-guard" }
+  { "move": "side-control-escape", "from": "side-control", "to": "open-guard" },
+  { "move": "side-control-to-knee-on-belly", "from": "side-control", "to": "knee-on-belly" },
+  { "move": "side-control-to-north-south", "from": "side-control", "to": "north-south" },
+  { "move": "back-take-from-mount", "from": "mount", "to": "back-control" },
+  { "move": "seatbelt-back-take", "from": "turtle", "to": "back-control" },
+  { "move": "turn-to-turtle", "from": "side-control", "to": "turtle" }
 ]

@@ -442,6 +442,91 @@
           0
         ]
       }
+    },
+    {
+      "id": "side-control>side-control-to-knee-on-belly",
+      "move": "side-control-to-knee-on-belly",
+      "from": "side-control",
+      "to": "knee-on-belly",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "side-control>side-control-to-north-south",
+      "move": "side-control-to-north-south",
+      "from": "side-control",
+      "to": "north-south",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>back-take-from-mount",
+      "move": "back-take-from-mount",
+      "from": "mount",
+      "to": "back-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          9
+        ],
+        "b": [
+          0,
+          9
+        ]
+      }
+    },
+    {
+      "id": "turtle>seatbelt-back-take",
+      "move": "seatbelt-back-take",
+      "from": "turtle",
+      "to": "back-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "side-control>turn-to-turtle",
+      "move": "turn-to-turtle",
+      "from": "side-control",
+      "to": "turtle",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
     }
   ],
   "lines": [
@@ -455,8 +540,40 @@
         "scissor-sweep",
         "armbar-from-mount"
       ]
+    },
+    {
+      "id": "pressure-passing-line",
+      "name": "Pressure passing line",
+      "color": "teal",
+      "start": "half-guard",
+      "moves": [
+        "knee-slice-pass",
+        "guard-to-mount-transition",
+        "back-take-from-mount",
+        "rear-naked-choke"
+      ]
+    },
+    {
+      "id": "kimura-line",
+      "name": "Kimura line",
+      "color": "violet",
+      "start": "standing",
+      "moves": [
+        "double-leg",
+        "side-control-to-north-south",
+        "kimura"
+      ]
     }
   ],
   "stats": {},
-  "exampleRoute": null
+  "exampleRoute": {
+    "name": "Gwen's A Game",
+    "start": "standing",
+    "moves": [
+      "guard-pull",
+      "hip-bump-sweep",
+      "back-take-from-mount",
+      "rear-naked-choke"
+    ]
+  }
 }

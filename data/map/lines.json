@@ -5,5 +5,19 @@
     "color": "blue",
     "start": "standing",
     "moves": ["guard-pull", "scissor-sweep", "armbar-from-mount"]
+  },
+  {
+    "id": "pressure-passing-line",
+    "name": "Pressure passing line",
+    "color": "teal",
+    "start": "half-guard",
+    "moves": ["knee-slice-pass", "guard-to-mount-transition", "back-take-from-mount", "rear-naked-choke"]
+  },
+  {
+    "id": "kimura-line",
+    "name": "Kimura line",
+    "color": "violet",
+    "start": "standing",
+    "moves": ["double-leg", "side-control-to-north-south", "kimura"]
   }
 ]
