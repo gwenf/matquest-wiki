@@ -16,6 +16,7 @@
     "sync": "npm run build && cap sync",
     "data:build": "node scripts/build-data.mjs",
     "data:check": "node scripts/build-data.mjs --check",
+    "data:check:drafts": "node scripts/build-data.mjs --drafts",
     "design:check": "node design/check-contrast.mjs",
     "design:directions": "node design/build-directions.mjs",
     "design:theme": "node design/build-theme.mjs",

@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { loadMapSources, validateMap, type MapSources } from '../scripts/build-map.mjs'
 import { isContentFile } from '../scripts/content-files.mjs'
+import { loadMapDrafts, mergeMapDrafts } from '../scripts/map-drafts.mjs'
 import { MAP_LINE_COLORS, MAP_ZONES, POSITIONS } from '@/types/content'
 import movesJson from '@/data/moves.json'
 
@@ -156,5 +157,25 @@ describe('draft content', () => {
       const drafts = JSON.parse(readFileSync(join(dir, file), 'utf8')) as Array<{ id: string }>
       for (const draft of drafts) expect(bundled.has(draft.id), `${draft.id} from ${file} is bundled`).toBe(false)
     }
+  })
+
+  it('never lets a draft track or station into src/data/map.json', () => {
+    const drafts = loadMapDrafts(join(ROOT, 'data', 'map'))
+    const live = loadMapSources(join(ROOT, 'data', 'map'))
+    const key = (t: unknown): string => JSON.stringify(t)
+    const liveTracks = new Set(live.tracks.map(key))
+    for (const t of drafts.tracks) expect(liveTracks.has(key(t)), `${key(t)} is both draft and live`).toBe(false)
+    expect(live.tracks.length + drafts.tracks.length).toBe(mergeMapDrafts(live, drafts).src.tracks.length)
+  })
+
+  it('parks an unplaced draft station in its row and reports it', () => {
+    const src = valid()
+    const { src: merged, unplaced } = mergeMapDrafts(src, {
+      stations: [{ id: 'scissor-sweep', zone: 'top', position: 'mount' }],
+      tracks: [{ move: 'guard-pull', from: 'mount', to: 'scissor-sweep' }],
+    })
+    expect(unplaced).toEqual(['scissor-sweep'])
+    expect(validateMap(merged, MOVES, T).errors).toEqual([])
+    expect(src.tracks).toHaveLength(3)
   })
 })

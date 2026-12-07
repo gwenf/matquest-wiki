@@ -5,15 +5,19 @@
  *
  *   node scripts/build-data.mjs          write src/data/*.json
  *   node scripts/build-data.mjs --check  validate only
+ *   node scripts/build-data.mjs --drafts validate live content plus *.draft.json; never writes
  */
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { isContentFile } from './content-files.mjs'
 import { loadMapSources, validateMap } from './build-map.mjs'
+import { loadMapDrafts, mergeMapDrafts } from './map-drafts.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
-const CHECK_ONLY = process.argv.includes('--check')
+const DRAFTS = process.argv.includes('--drafts')
+const CHECK_ONLY = DRAFTS || process.argv.includes('--check')
+const wanted = (file) => (DRAFTS ? file.endsWith('.json') : isContentFile(file))
 
 // Mirrors src/types/content.ts. Kept in sync by the TAXONOMY test.
 const T = {
@@ -34,7 +38,7 @@ function loadDir(sub) {
   const dir = join(ROOT, 'data', sub)
   if (!existsSync(dir)) return []
   const out = []
-  for (const file of readdirSync(dir).filter(isContentFile).sort()) {
+  for (const file of readdirSync(dir).filter(wanted).sort()) {
     let parsed
     try {
       parsed = JSON.parse(readFileSync(join(dir, file), 'utf8'))
@@ -137,8 +141,14 @@ for (const d of T.drillType) {
 
 // The transit map: stations, tracks and lines over the moves validated above.
 let map = null
+let draftInfo = null
 try {
-  const result = validateMap(loadMapSources(join(ROOT, 'data', 'map')), moves, T)
+  let src = loadMapSources(join(ROOT, 'data', 'map'))
+  if (DRAFTS) {
+    draftInfo = mergeMapDrafts(src, loadMapDrafts(join(ROOT, 'data', 'map')))
+    src = draftInfo.src
+  }
+  const result = validateMap(src, moves, T)
   errors.push(...result.errors)
   map = result.map
 } catch (e) {
@@ -169,3 +179,8 @@ console.log(`✔ ${moves.length} moves, ${drills.length} drills${CHECK_ONLY ? ' 
 console.log(`  categories   ${tally(moves, 'category')}`)
 console.log(`  drill types  ${tally(drills, 'drillType')}`)
 console.log(`  map          ${map.stations.length} stations, ${map.tracks.length} tracks, ${map.lines.length} lines`)
+if (draftInfo) {
+  const { counts, unplaced } = draftInfo
+  console.log(`  drafts       ${counts.stations} stations, ${counts.tracks} tracks, ${counts.lines} lines included above; nothing written`)
+  if (unplaced.length) console.log(`  not placed   ${unplaced.length} draft station(s) have no coordinates yet: ${unplaced.join(', ')}`)
+}

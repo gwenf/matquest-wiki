@@ -34,6 +34,7 @@ npm run build:pages   # web build for GitHub Pages, under /matquest-wiki/
 npm run preview:pages # serve dist the way GitHub Pages does
 npm run data:build # regenerate src/data/*.json from data/ source files
 npm run data:check # validate content without writing
+npm run data:check:drafts # the same, with *.draft.json folded in. Never writes.
 ```
 
 Design system (see `design/BRAND.md`):

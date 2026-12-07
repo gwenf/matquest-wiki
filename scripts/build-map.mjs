@@ -73,7 +73,7 @@ function checkTracks(src, stationIds, moveById, err) {
   const keys = new Set()
   const out = []
   for (const [i, t] of (src.tracks ?? []).entries()) {
-    const where = `map/tracks.json[${i}]`
+    const where = `map/tracks[${i}] ${t.from}>${t.move}`
     if (!moveById.has(t.move)) err(where, `move "${t.move}" does not exist`)
     for (const end of ['from', 'to']) {
       if (!stationIds.has(t[end])) err(where, `${end} -> unknown station "${t[end]}"`)
