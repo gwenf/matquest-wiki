@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url'
 import { isContentFile } from './content-files.mjs'
 import { loadMapSources, validateMap } from './build-map.mjs'
 import { loadMapDrafts, mergeMapDrafts } from './map-drafts.mjs'
+import { loadVideoSources, validateVideos } from './build-videos.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DRAFTS = process.argv.includes('--drafts')
@@ -139,6 +140,21 @@ for (const d of T.drillType) {
   if (!drills.some((x) => x.drillType === d)) err('COVERAGE', `no drills of type "${d}"`)
 }
 
+// Videos: links only, from the approved channels in data/videos/sources.json.
+let videoSources = []
+let videoCount = 0
+try {
+  const result = validateVideos(loadVideoSources(join(ROOT, 'data', 'videos'), { drafts: DRAFTS }), moveIds)
+  errors.push(...result.errors)
+  videoSources = result.sources
+  for (const m of moves) {
+    const list = result.byMove[m.id]
+    if (list) { m.videos = list; videoCount += list.length }
+  }
+} catch (e) {
+  err('videos', `invalid JSON — ${e.message}`)
+}
+
 // The transit map: stations, tracks and lines over the moves validated above.
 let map = null
 let draftInfo = null
@@ -172,6 +188,7 @@ if (!CHECK_ONLY) {
   writeFileSync(join(outDir, 'moves.json'), JSON.stringify(moves, null, 2) + '\n')
   writeFileSync(join(outDir, 'drills.json'), JSON.stringify(drills, null, 2) + '\n')
   writeFileSync(join(outDir, 'map.json'), JSON.stringify(map, null, 2) + '\n')
+  writeFileSync(join(outDir, 'video-sources.json'), JSON.stringify(videoSources, null, 2) + '\n')
 }
 
 const tally = (arr, key) => Object.entries(arr.reduce((a, x) => ((a[x[key]] = (a[x[key]] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}:${v}`).join(' ')
@@ -179,6 +196,7 @@ console.log(`✔ ${moves.length} moves, ${drills.length} drills${CHECK_ONLY ? ' 
 console.log(`  categories   ${tally(moves, 'category')}`)
 console.log(`  drill types  ${tally(drills, 'drillType')}`)
 console.log(`  map          ${map.stations.length} stations, ${map.tracks.length} tracks, ${map.lines.length} lines`)
+console.log(`  videos       ${videoCount} on ${moves.filter((m) => m.videos).length} moves, ${videoSources.length} channels`)
 if (draftInfo) {
   const { counts, unplaced } = draftInfo
   console.log(`  drafts       ${counts.stations} stations, ${counts.tracks} tracks, ${counts.lines} lines included above; nothing written`)

@@ -5,6 +5,7 @@
  * the same list drives TypeScript narrowing, the build-time validator, and the
  * filter UI. Adding a value is a one-line change here.
  */
+import type { MoveVideo } from './video'
 
 export const MOVE_TYPES = [
   'position',
@@ -94,6 +95,7 @@ export interface Move {
   commonMistakes: string[]
   relatedMoves: string[]
   origin?: string
+  videos?: MoveVideo[]
 }
 
 export interface Drill {

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "james-clingerman",
+    "name": "James Clingerman",
+    "handle": "@JamesClingerman",
+    "channelId": "UCzz9ku7ba7H1OBSuz94hrlg",
+    "tier": "preferred"
+  },
+  {
+    "id": "chewjitsu",
+    "name": "Chewjitsu",
+    "handle": "@Chewjitsu",
+    "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+    "tier": "preferred"
+  },
+  {
+    "id": "bjj-fanatics",
+    "name": "BJJ Fanatics",
+    "handle": "@BJJ.Fanatics",
+    "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+    "tier": "preferred"
+  },
+  {
+    "id": "stephan-kesting",
+    "name": "Stephan Kesting",
+    "handle": "@StephanKesting",
+    "channelId": "UCXpu025o8edxR9b4NMbH11A",
+    "tier": "approved"
+  },
+  {
+    "id": "knight-jiu-jitsu",
+    "name": "Knight Jiu-Jitsu",
+    "handle": "@KnightJiuJitsu",
+    "channelId": "UCDaSNu2fM3JL4VdlSwcFtOw",
+    "tier": "approved"
+  },
+  {
+    "id": "jon-thomas-bjj",
+    "name": "JonThomasBJJ",
+    "handle": "@JonThomasBJJ",
+    "channelId": "UCBNsOFfO-TZDIpygfz5paaQ",
+    "tier": "approved"
+  },
+  {
+    "id": "absolute-mma-st-kilda",
+    "name": "Absolute MMA St Kilda - Melbourne",
+    "handle": "@AbsoluteMMAStKilda",
+    "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+    "tier": "approved"
+  }
+]

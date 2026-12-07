@@ -17,6 +17,7 @@
     "data:build": "node scripts/build-data.mjs",
     "data:check": "node scripts/build-data.mjs --check",
     "data:check:drafts": "node scripts/build-data.mjs --drafts",
+    "videos:check": "node scripts/check-videos.mjs",
     "design:check": "node design/check-contrast.mjs",
     "design:directions": "node design/build-directions.mjs",
     "design:theme": "node design/build-theme.mjs",
