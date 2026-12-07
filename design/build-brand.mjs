@@ -30,7 +30,7 @@ const PAIRINGS =
   CONTRAST_RULES.length * directions.length * 2 +
   directions.filter((x) => x.light.map).length * MAP_CONTRAST_RULES.length * 2
 
-const mapRows = ['rail', 'submission', 'lineBlue', 'lineTeal', 'lineViolet', 'stationInk']
+const mapRows = ['rail', 'submission', 'lineBlue', 'lineTeal', 'lineViolet', 'route', 'stationInk']
   .map(
     (k) =>
       `| \`--app-map-${k.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}\` | \`${d.light.map[k]}\` | ` +
@@ -199,7 +199,9 @@ The Map tab is the one screen with more than one hue, because its colours are
 data: each named line is a game style. They are still tokens
 (\`--app-map-*\`, generated from \`map\` in \`design/tokens.mjs\`), and none
 of them is amber — the accent keeps its one job even here. Submissions take the
-danger red; everything not on a named line is a neutral rail.
+danger red; everything not on a named line is a neutral rail. The one use of
+amber on the map is \`--app-map-route\`: the route you are building, which is
+an action in progress rather than a line.
 
 | Token | Light | on map | Dark | on map |
 | --- | --- | --- | --- | --- |

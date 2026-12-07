@@ -4,6 +4,7 @@ import type { LocationQuery } from 'vue-router'
 import { toastController } from '@ionic/vue'
 import { useMapData } from '@/composables/useMapData'
 import { useMapSelection } from '@/composables/useMapSelection'
+import { useRouteBuilder } from '@/composables/useRouteBuilder'
 import type { ShownRoute } from '@/composables/useMapSelection'
 import { useRouteShare } from '@/composables/useRouteShare'
 import { useMapRoutesStore } from '@/stores/mapRoutes'
@@ -23,7 +24,8 @@ export function useMapPage() {
   const route = useRoute()
   const router = useRouter()
   const data = useMapData()
-  const { selection, highlight, highlightStations, forced, focus, title, activeLineId, clear } = useMapSelection(data)
+  const sel = useMapSelection(data)
+  const { selection, forced, title, activeLineId, clear } = sel
   const routes = useMapRoutesStore()
   const { canShare, share } = useRouteShare()
 
@@ -38,14 +40,41 @@ export function useMapPage() {
     }),
   )
   const passingIds = computed(() => new Set(passing.value.map((t) => t.id)))
-  /** Filtered tracks, plus anything an explicit route or move needs drawn. */
-  const visible = computed(() => new Set([...passingIds.value, ...forced.value]))
+  /** Filtered tracks, plus anything an explicit route, a move or the route being built needs drawn. */
+  const visible = computed(() => new Set([...passingIds.value, ...forced.value, ...builder.routeIds.value]))
   const hidden = computed(() => new Set([...forced.value].filter((id) => !passingIds.value.has(id))))
   const shown = computed(() => (selection.value.kind === 'route' ? selection.value.route : null))
 
   async function toast(message: string): Promise<void> {
     const t = await toastController.create({ message, duration: 2400, position: 'bottom' })
     await t.present()
+  }
+
+  /** A saved route may name moves that have since left the library; those steps are dropped, not fatal. */
+  function showSaved(saved: SavedRoute): void {
+    const { steps, dropped } = resolveLoose(data.map.tracks, saved.start, saved.moveIds)
+    showRoute({ source: 'saved', title: saved.name, start: saved.start, steps, dropped, savedId: saved.id })
+  }
+
+  const builder = useRouteBuilder(data, {
+    allowed: (t) => passingIds.value.has(t.id), toast, onSaved: showSaved, share,
+  })
+  // While building, the map shows the builder's highlights instead of the selection's.
+  const highlight = computed(() => (builder.active.value ? builder.highlight.value : sel.highlight.value))
+  const highlightStations = computed(() => (builder.active.value ? builder.highlightStations.value : sel.highlightStations.value))
+  const focus = computed(() => (builder.active.value ? builder.focus.value : sel.focus.value))
+
+  /** Opens the builder: empty, from a station, or on an existing route. */
+  function build(start: string | null = null, moveIds: string[] = [], editingId: string | null = null): void {
+    clear()
+    sheetOpen.value = false
+    plannerOpen.value = false
+    builder.begin(start, moveIds, editingId)
+  }
+
+  function editShown(): void {
+    const r = shown.value
+    if (r) build(r.start, r.steps.map((t) => t.move), r.savedId ?? null)
   }
 
   function showRoute(r: ShownRoute): void {
@@ -55,11 +84,13 @@ export function useMapPage() {
   }
 
   function selectStation(id: string): void {
+    if (builder.active.value) return builder.tap(id)
     selection.value = { kind: 'station', id }
     sheetOpen.value = true
   }
 
   function reset(): void {
+    if (builder.active.value) return
     clear()
     sheetOpen.value = false
   }
@@ -72,12 +103,6 @@ export function useMapPage() {
 
   function showPlanned(start: string, finish: string, steps: MapTrack[]): void {
     showRoute({ source: 'planned', title: `${data.stationName(start)} to ${data.stationName(finish)}`, start, steps, dropped: 0 })
-  }
-
-  /** A saved route may name moves that have since left the library; those steps are dropped, not fatal. */
-  function showSaved(saved: SavedRoute): void {
-    const { steps, dropped } = resolveLoose(data.map.tracks, saved.start, saved.moveIds)
-    showRoute({ source: 'saved', title: saved.name, start: saved.start, steps, dropped, savedId: saved.id })
   }
 
   async function saveShown(name: string): Promise<void> {
@@ -113,7 +138,9 @@ export function useMapPage() {
     if (Object.keys(query).length === 0) return
     const link = parseRouteLink(query, data.map.tracks)
     const moveId = typeof query['move'] === 'string' ? query['move'] : null
-    if (link.status === 'ok') {
+    if (builder.active.value && (link.status !== 'absent' || moveId)) {
+      void toast('Finish or exit the route you are building to open that link.')
+    } else if (link.status === 'ok') {
       showRoute({ source: 'shared', title: link.name, start: link.start, steps: link.steps, dropped: 0 })
     } else if (link.status === 'broken') {
       void toast('That shared link is broken, so there is no route to show.')
@@ -133,5 +160,6 @@ export function useMapPage() {
     data, selection, highlight, highlightStations, focus, title, activeLineId, canShare,
     filters, sheetOpen, plannerOpen, passing, visible, hidden, shown, find,
     selectStation, reset, toggleLine, showPlanned, showSaved, saveShown, shareShown, openMove, details,
+    builder, build, editShown,
   }
 }

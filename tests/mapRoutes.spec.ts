@@ -125,3 +125,62 @@ describe('mapRoutes store', () => {
     expect(steps.map((t) => t.move)).toEqual(['guard-pull', 'scissor-sweep'])
   })
 })
+
+describe('route draft', () => {
+  it('saves a draft and reads it back after a restart', async () => {
+    const store = useMapRoutesStore()
+    await store.hydrate()
+    await store.setDraft({ start: 'standing', moveIds: ['guard-pull', 'scissor-sweep'], editingId: null })
+    expect(stored().v).toBe(1)
+
+    const reloaded = fresh()
+    await reloaded.hydrate()
+    expect(reloaded.draft).toEqual({ start: 'standing', moveIds: ['guard-pull', 'scissor-sweep'], editingId: null })
+  })
+
+  it('keeps a draft with no start yet, and clears one', async () => {
+    const store = useMapRoutesStore()
+    await store.hydrate()
+    await store.setDraft({ start: null, moveIds: [], editingId: null })
+    let reloaded = fresh()
+    await reloaded.hydrate()
+    expect(reloaded.draft).toEqual({ start: null, moveIds: [], editingId: null })
+
+    await reloaded.setDraft(null)
+    reloaded = fresh()
+    await reloaded.hydrate()
+    expect(reloaded.draft).toBeNull()
+  })
+
+  it('reads a payload written before drafts existed', async () => {
+    rawStorage.seed(KEY, JSON.stringify({ v: 1, data: { seeded: true, routes: [route('a', 'A')] } }))
+    const store = useMapRoutesStore()
+    await store.hydrate()
+    expect(store.draft).toBeNull()
+    expect(store.routes).toHaveLength(1)
+  })
+
+  it('drops a corrupt draft but keeps the saved routes', async () => {
+    for (const draft of ['nope', { start: 7, moveIds: [] }, { start: 'standing', moveIds: 'guard-pull' }]) {
+      rawStorage.reset()
+      rawStorage.seed(KEY, JSON.stringify({ v: 1, data: { seeded: true, routes: [route('a', 'A')], draft } }))
+      const store = fresh()
+      await store.hydrate()
+      expect(store.draft).toBeNull()
+      expect(store.routes).toHaveLength(1)
+    }
+  })
+
+  it('updates a saved route in place and forgets the edit link when it is deleted', async () => {
+    const store = useMapRoutesStore()
+    await store.hydrate()
+    const saved = await store.create('A game', 'standing', ['guard-pull'])
+    await store.update(saved.id, 'standing', ['double-leg', 'mount-transition'], 'B game')
+    expect(store.find(saved.id)).toMatchObject({ name: 'B game', moveIds: ['double-leg', 'mount-transition'] })
+    expect(resolveLoose(TRACKS, 'standing', store.find(saved.id)?.moveIds ?? []).dropped).toBe(0)
+
+    await store.setDraft({ start: 'standing', moveIds: ['double-leg'], editingId: saved.id })
+    await store.remove(saved.id)
+    expect(store.draft?.editingId).toBeNull()
+  })
+})

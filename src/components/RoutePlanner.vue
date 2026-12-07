@@ -19,6 +19,7 @@ const emit = defineEmits<{
   close: []
   found: [start: string, finish: string, steps: MapTrack[]]
   saved: [route: SavedRoute]
+  edit: [route: SavedRoute]
 }>()
 
 // A submission ends a route, so it can be a finish but never a start.
@@ -71,7 +72,7 @@ function go(): void {
       <p v-if="message" class="message" role="status">{{ message }}</p>
     </div>
 
-    <SavedRoutes @open="(route) => emit('saved', route)" />
+    <SavedRoutes @open="(route) => emit('saved', route)" @edit="(route) => emit('edit', route)" />
   </IonContent>
 </template>
 

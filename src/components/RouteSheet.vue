@@ -18,7 +18,7 @@ const props = defineProps<{
   stationName: (id: string) => string
 }>()
 
-const emit = defineEmits<{ close: []; open: [moveId: string]; save: [name: string]; share: [] }>()
+const emit = defineEmits<{ close: []; open: [moveId: string]; save: [name: string]; share: []; edit: [] }>()
 
 const name = ref('')
 
@@ -72,6 +72,10 @@ function save(): void {
       </IonButton>
     </div>
 
+    <div v-if="route.steps.length && route.source !== 'line'" class="edit">
+      <IonButton expand="block" fill="outline" color="medium" @click="emit('edit')">Edit in builder</IonButton>
+    </div>
+
     <div v-if="canShare && route.steps.length" class="share">
       <IonButton expand="block" fill="outline" color="medium" @click="emit('share')">
         <IonIcon slot="start" :icon="shareOutline" aria-hidden="true" />
@@ -92,6 +96,10 @@ function save(): void {
 }
 
 .save {
+  padding: var(--app-space-3) var(--app-space-4) 0;
+}
+
+.edit {
   padding: var(--app-space-3) var(--app-space-4) 0;
 }
 

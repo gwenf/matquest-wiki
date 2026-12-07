@@ -283,6 +283,7 @@ html.md {
   --app-map-line-blue: #1D63C4;
   --app-map-line-teal: #0B7A6E;
   --app-map-line-violet: #7A3DB8;
+  --app-map-route: #A8521C;
 }
 
 /* ----------------------------------------------------------------- dark ---
@@ -471,6 +472,7 @@ html.ion-palette-dark.md {
   --app-map-line-blue: #5AA9F5;
   --app-map-line-teal: #3CC4A8;
   --app-map-line-violet: #B58AF0;
+  --app-map-route: #F2A03F;
 }
 
 /* --------------------------------------------------------------- global --- */

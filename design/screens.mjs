@@ -210,6 +210,19 @@ export const SCREENS = [
       await p.waitForSelector('ion-modal ion-item', { state: 'visible' })
       await p.waitForTimeout(700)
     } },
+
+  { id: '26-map-route-builder', path: '/tabs/map', seed: SEED_POPULATED,
+    note: 'Map — building a route by tapping stations',
+    act: async (p) => {
+      await p.locator('ion-header ion-button', { hasText: 'Build route' }).first().click()
+      // Enter works wherever the station sits; a click needs it on screen.
+      for (const id of ['standing', 'closed-guard', 'side-control']) {
+        await p.locator(`[data-station="${id}"]`).press('Enter')
+        await p.waitForTimeout(350)
+      }
+      await p.waitForSelector('.bar .stops')
+      await p.waitForTimeout(500)
+    } },
 ]
 
 /** The subset that sells the app, at store sizes. */

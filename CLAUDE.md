@@ -135,7 +135,7 @@ instead of the palette.
 **A passing build proves nothing about which stylesheet won.** `npm run build`,
 `npm run typecheck` and `npm test` all pass with the palette entirely
 overridden. After any change to `variables.css`, the generator, or an Ionic
-version bump, run `npm run design:audit` — it renders all 25 screens in both
+version bump, run `npm run design:audit` — it renders all 26 screens in both
 modes and checks resolved custom properties, every computed colour across the
 DOM *and shadow roots*, and a histogram of the actual bitmap.
 

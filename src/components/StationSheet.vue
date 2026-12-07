@@ -15,12 +15,13 @@ const props = defineProps<{
   stationName: (id: string) => string
 }>()
 
-const emit = defineEmits<{ close: []; open: [moveId: string] }>()
+const emit = defineEmits<{ close: []; open: [moveId: string]; start: [] }>()
 
 const groups = computed(() => [
   { title: 'From here', word: 'to', rows: tracksFrom(props.tracks, props.stationId).map((t) => ({ t, other: t.to })) },
   { title: 'Ways in', word: 'from', rows: tracksInto(props.tracks, props.stationId).map((t) => ({ t, other: t.from })) },
 ])
+const canStart = computed(() => props.tracks.some((t) => t.from === props.stationId))
 const empty = computed(() => groups.value.every((g) => g.rows.length === 0))
 </script>
 
@@ -35,6 +36,9 @@ const empty = computed(() => groups.value.every((g) => g.rows.length === 0))
   </IonHeader>
 
   <IonContent>
+    <div v-if="canStart" class="start">
+      <IonButton expand="block" fill="outline" color="medium" @click="emit('start')">Start a route here</IonButton>
+    </div>
     <template v-for="group in groups" :key="group.title">
       <IonList v-if="group.rows.length" lines="full">
         <IonListHeader><IonLabel>{{ group.title }}</IonLabel></IonListHeader>
@@ -51,6 +55,8 @@ const empty = computed(() => groups.value.every((g) => g.rows.length === 0))
 </template>
 
 <style scoped>
+.start { padding: var(--app-space-3) var(--app-space-4) 0; }
+
 ion-list-header {
   --color: var(--app-text-dim);
   font-size: var(--app-fs-label);

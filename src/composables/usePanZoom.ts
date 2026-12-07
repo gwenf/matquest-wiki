@@ -21,6 +21,8 @@ export function usePanZoom(container: Ref<HTMLElement | null>, width: number, he
   const pointers = new Map<number, { x: number; y: number }>()
   let moved = 0
   let touched = false
+  /** True while the whole map is on screen at the fit scale, so a resize should refit it. */
+  let whole = false
   let observer: ResizeObserver | null = null
 
   const transform = computed(() => `translate(${tx.value} ${ty.value}) scale(${k.value})`)
@@ -42,6 +44,7 @@ export function usePanZoom(container: Ref<HTMLElement | null>, width: number, he
     tx.value = size.value.w / 2 - homeX * k.value
     ty.value = 0
     touched = false
+    whole = fit() >= FITS_WHOLE
     clamp()
   }
 
@@ -52,11 +55,14 @@ export function usePanZoom(container: Ref<HTMLElement | null>, width: number, he
     ty.value = cy - (cy - ty.value) * ratio
     k.value = next
     touched = true
+    whole = false
     clamp()
   }
 
   /** Brings a map point to the upper middle of the view, clear of a half-height sheet. */
   function panTo(x: number, y: number): void {
+    // Nothing to bring into view when the whole map is already showing.
+    if (whole) return
     tx.value = size.value.w / 2 - x * k.value
     ty.value = size.value.h * 0.22 - y * k.value
     touched = true
@@ -114,7 +120,7 @@ export function usePanZoom(container: Ref<HTMLElement | null>, width: number, he
     if (!el || typeof ResizeObserver === 'undefined') return
     observer = new ResizeObserver(() => {
       size.value = { w: el.clientWidth, h: el.clientHeight }
-      if (touched) clamp()
+      if (touched && !whole) clamp()
       else reset()
     })
     observer.observe(el)

@@ -1,17 +1,15 @@
 <script setup lang="ts">
-/** A strip above the map naming what is highlighted, with a way back out. */
-defineProps<{ title: string }>()
-const emit = defineEmits<{ details: []; clear: [] }>()
+/** A strip above the map naming what is highlighted or in progress, with its actions. */
+defineProps<{ title: string; actions: Array<{ id: string; label: string }> }>()
+const emit = defineEmits<{ action: [id: string] }>()
 </script>
 
 <template>
   <div class="status" role="status">
     <span class="title">{{ title }}</span>
-    <button type="button" @click="emit('details')">Details</button>
-    <button type="button" @click="emit('clear')">Clear</button>
+    <button v-for="a in actions" :key="a.id" type="button" @click="emit('action', a.id)">{{ a.label }}</button>
   </div>
 </template>
-
 <style scoped>
 .status {
   display: flex;

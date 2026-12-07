@@ -8,7 +8,7 @@ import { useMapRoutesStore } from '@/stores/mapRoutes'
 import type { SavedRoute } from '@/stores/mapRoutes'
 import { MAX_ROUTE_NAME } from '@/utils/routeLink'
 
-const emit = defineEmits<{ open: [route: SavedRoute] }>()
+const emit = defineEmits<{ open: [route: SavedRoute]; edit: [route: SavedRoute] }>()
 const routes = useMapRoutesStore()
 
 async function rename(route: SavedRoute): Promise<void> {
@@ -53,6 +53,9 @@ async function confirmDelete(route: SavedRoute): Promise<void> {
         <h3 class="name">{{ route.name }}</h3>
         <IonNote class="meta">{{ route.moveIds.length }} move{{ route.moveIds.length === 1 ? '' : 's' }}</IonNote>
       </IonLabel>
+      <IonButton slot="end" fill="clear" color="medium" :aria-label="`Edit ${route.name} in the builder`" @click.stop="emit('edit', route)">
+        Edit
+      </IonButton>
       <IonButton slot="end" fill="clear" color="medium" :aria-label="`Rename ${route.name}`" @click.stop="rename(route)">
         <IonIcon slot="icon-only" :icon="createOutline" />
       </IonButton>

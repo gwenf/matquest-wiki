@@ -197,6 +197,8 @@ export const directions = [
         rail: '#6B737B',
         submission: '#B32318', onSubmission: '#FFFFFF',
         lineBlue: '#1D63C4', lineTeal: '#0B7A6E', lineViolet: '#7A3DB8',
+        // A route being built is the one thing on the map allowed the accent.
+        route: '#A8521C',
       },
     },
     dark: {
@@ -219,6 +221,7 @@ export const directions = [
         rail: '#798088',
         submission: '#F58A7E', onSubmission: '#240705',
         lineBlue: '#5AA9F5', lineTeal: '#3CC4A8', lineViolet: '#B58AF0',
+        route: '#F2A03F',
       },
     },
   },
@@ -255,7 +258,7 @@ export const CONTRAST_RULES = [
  */
 export const MAP_LINES = ['lineBlue', 'lineTeal', 'lineViolet']
 export const MAP_CONTRAST_RULES = [
-  ...['rail', 'submission', ...MAP_LINES].flatMap((fg) => [
+  ...['rail', 'submission', 'route', ...MAP_LINES].flatMap((fg) => [
     { fg, bg: 'ground', min: 3, note: 'track on the map' },
     { fg, bg: 'band', min: 3, note: 'track on a shaded row' },
     { fg, bg: 'station', min: 3, note: 'track or swatch beside a station' },

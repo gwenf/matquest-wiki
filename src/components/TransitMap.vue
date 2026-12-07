@@ -25,9 +25,12 @@ const props = defineProps<{
   highlightStations: Set<string> | null
   /** A point, in map units, to bring into view when the selection changes. */
   focus: { x: number; y: number } | null
+  /** Route builder: the route so far, drawn thick in the accent over everything else. */
+  route?: string[]
+  marks?: Map<string, 'end' | 'reachable'>
 }>()
 
-const emit = defineEmits<{ station: [id: string]; background: [] }>()
+const emit = defineEmits<{ station: [id: string]; background: []; back: [] }>()
 
 const TAP_MIN = 44
 const frame = ref<HTMLElement | null>(null)
@@ -37,6 +40,9 @@ const pz = usePanZoom(frame, props.width, props.height, props.stations[0]?.x)
 watch(() => props.focus, (point) => { if (point) pz.panTo(point.x, point.y) })
 
 const shown = computed(() => props.tracks.filter((t) => props.visible.has(t.id)))
+const routePaths = computed(() => props.tracks.filter((t) => props.route?.includes(t.id)))
+/** While building, only the stations you can add are tab stops. */
+const tabbable = (id: string): boolean => !props.marks?.size || props.marks.get(id) === 'reachable'
 /** Hit areas grow as the map shrinks, so a station is never a smaller target than 44px. */
 const hit = computed(() => TAP_MIN / pz.k.value)
 
@@ -63,7 +69,14 @@ function tapBackground(): void {
     @pointerleave="pz.onPointerUp"
     @wheel.prevent="pz.onWheel"
   >
-    <svg class="map" role="group" aria-label="Map of positions and the moves between them" @click="tapBackground">
+    <svg
+      class="map"
+      :class="{ building: route !== undefined }"
+      role="group"
+      aria-label="Map of positions and the moves between them"
+      @click="tapBackground"
+      @keydown.backspace.prevent="emit('back')"
+    >
       <g :transform="pz.transform.value">
         <g v-for="(band, i) in bands" :key="band.zone">
           <rect
@@ -89,12 +102,16 @@ function tapBackground(): void {
           :data-track="t.id"
         />
 
+        <path v-for="t in routePaths" :key="`route-${t.id}`" class="track route" :d="t.d" />
+
         <MapStation
           v-for="s in stations"
           :key="s.id"
           :station="s"
           :faded="stationFaded(s.id)"
           :hit="hit"
+          :mark="marks?.get(s.id)"
+          :tabbable="tabbable(s.id)"
           @tap="tapStation(s.id)"
           @activate="emit('station', s.id)"
         />
@@ -143,7 +160,15 @@ function tapBackground(): void {
   transition: opacity 0.2s;
 }
 
-.faded { opacity: 0.14; }
+.faded { opacity: var(--map-fade, 0.14); }
+
+/* While building, what you cannot add yet dims but stays readable. */
+.building { --map-fade: 0.32; }
+
+.route {
+  stroke: var(--app-map-route);
+  stroke-width: 9;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .track { transition: none; }
