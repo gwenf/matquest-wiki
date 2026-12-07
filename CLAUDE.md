@@ -35,6 +35,7 @@ npm run preview:pages # serve dist the way GitHub Pages does
 npm run data:build # regenerate src/data/*.json from data/ source files
 npm run data:check # validate content without writing
 npm run data:check:drafts # the same, with *.draft.json folded in. Never writes.
+npm run videos:check # re-verify stored YouTube links via oEmbed. By hand only.
 ```
 
 Design system (see `design/BRAND.md`):
@@ -71,6 +72,7 @@ data/                 Content SOURCE files (hand-authored, category-batched)
   moves/*.json          one file per category bucket
   drills/*.json         one file per drill type
   map/*.json            transit map: stations, tracks, lines, layout, stats
+  videos/*.json         approved channels (sources.json) and video links by move id
   **/*.draft.json       awaiting review. Validated shape, never bundled.
   drills-sample.json    8 drills for human review
 scripts/
@@ -133,7 +135,7 @@ instead of the palette.
 **A passing build proves nothing about which stylesheet won.** `npm run build`,
 `npm run typecheck` and `npm test` all pass with the palette entirely
 overridden. After any change to `variables.css`, the generator, or an Ionic
-version bump, run `npm run design:audit` — it renders all 24 screens in both
+version bump, run `npm run design:audit` — it renders all 25 screens in both
 modes and checks resolved custom properties, every computed colour across the
 DOM *and shadow roots*, and a histogram of the actual bitmap.
 
@@ -152,8 +154,9 @@ things in one screen region are amber, one is wrong. `design/BRAND.md` §2 has t
 full policy.
 
 **No network.** Do not add fetch, axios, CDN links, remote fonts, or analytics. The
-one outbound action is the About tab's "Buy me a coffee" link, which opens in the
-system browser via `@capacitor/browser`.
+only outbound actions are links the user taps, opened in the system browser via
+`@capacitor/browser`: the About tab's "Buy me a coffee" link and the "Watch on
+YouTube" rows on a move.
 
 ## Domain rules
 
@@ -170,6 +173,10 @@ system browser via `@capacitor/browser`.
   A move may leave several stations but only once per station, so a route is
   always a start station plus move ids. Coordinates and routing hints live in
   `layout.json`, apart from the content.
+- Videos are links, never embeds. A move's `videos` hold a YouTube id from a
+  channel in `data/videos/sources.json`; the app builds the URL and opens it
+  with `@capacitor/browser`. No player, iframe or thumbnail is loaded, and
+  every id is verified through oEmbed before it is stored.
 - A file named `*.draft.json` under `data/` is skipped by the build. Approving a
   draft means renaming it to plain `.json`.
 

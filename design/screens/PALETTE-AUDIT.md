@@ -5,9 +5,9 @@ the painted result is checked — a passing build says nothing about which
 stylesheet won the cascade. See the header of `design/audit-palette.mjs` for why
 this is a separate check.
 
-- **3032** resolved custom properties and painted surfaces compared against `design/tokens.mjs`
-- **917** computed element colours inspected across the DOM and every shadow root
-- **285** distinct screen colours above 0.3% coverage checked against the palette
+- **3154** resolved custom properties and painted surfaces compared against `design/tokens.mjs`
+- **947** computed element colours inspected across the DOM and every shadow root
+- **299** distinct screen colours above 0.3% coverage checked against the palette
 - **88** Ionic stock colours treated as leak markers, parsed from Ionic's own stylesheets
 
 ## Result: clean
@@ -24,7 +24,8 @@ Every screen paints the palette in both modes.
 | `04-search-filter-sheet light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 21 |
 | `05-search-empty light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
 | `06-move-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 16 |
-| `07-move-detail-scrolled light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 13 |
+| `07-move-detail-scrolled light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 14 |
+| `25-move-detail-videos light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 14 |
 | `08-drill-detail light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 15 |
 | `09-move-not-found light` | `#F2F3F5` | `—` | `#FFFFFF` | `#FFFFFF` | 16 |
 | `10-routines-list light` | `#F2F3F5` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | 11 |
@@ -48,7 +49,8 @@ Every screen paints the palette in both modes.
 | `04-search-filter-sheet dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 22 |
 | `05-search-empty dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 16 |
 | `06-move-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 16 |
-| `07-move-detail-scrolled dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 13 |
+| `07-move-detail-scrolled dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 14 |
+| `25-move-detail-videos dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 14 |
 | `08-drill-detail dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 15 |
 | `09-move-not-found dark` | `#0E0F11` | `—` | `#17191C` | `#17191C` | 16 |
 | `10-routines-list dark` | `#0E0F11` | `#17191C` | `#17191C` | `#17191C` | 11 |

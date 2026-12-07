@@ -97,7 +97,7 @@ The full system is in `design/`. `design/BRAND.md` is the generated reference.
   contains a hex colour.
 - **Accent policy.** Amber marks the exception. Drills get a filled tag, moves a
   quiet outline. Toolbar controls take the text colour, not the brand tint.
-- **Verified by rendering.** `npm run design:audit` renders all 24 screens in
+- **Verified by rendering.** `npm run design:audit` renders all 25 screens in
   both modes. It checks resolved variables, every computed colour including
   inside shadow roots, and a histogram of the bitmap. It caught two
   cascade-specificity bugs that the build, types and tests all passed over;

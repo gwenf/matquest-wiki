@@ -129,6 +129,10 @@ export const SCREENS = [
     note: 'Move detail, key details and mistakes',
     act: async (p) => { await scroll(p, 620) } },
 
+  { id: '25-move-detail-videos', path: '/tabs/search/move/triangle-choke', seed: SEED_POPULATED,
+    note: 'Move detail, Watch on YouTube links',
+    act: async (p) => { await scroll(p, 300) } },
+
   { id: '08-drill-detail', path: '/tabs/search/drill/drill-triangle-entry-reps', seed: SEED_POPULATED,
     note: 'Drill detail' },
 

@@ -7,6 +7,7 @@ import DetailHeader from '@/components/DetailHeader.vue'
 import DetailSection from '@/components/DetailSection.vue'
 import EmptyState from '@/components/EmptyState.vue'
 import MetaChips from '@/components/MetaChips.vue'
+import MoveVideos from '@/components/MoveVideos.vue'
 import { useContentStore } from '@/stores/content'
 import { useFavoritesStore } from '@/stores/favorites'
 import { useContentLinks } from '@/composables/useContentLinks'
@@ -61,6 +62,8 @@ async function toggleFavorite(): Promise<void> {
         <DetailSection title="Description">
           <p class="body">{{ move.description }}</p>
         </DetailSection>
+
+        <MoveVideos v-if="move.videos?.length" :videos="move.videos" :sources="content.videoSources" />
 
         <DetailSection v-if="move.keyDetails.length" title="Key details">
           <ul class="bullets">

@@ -19,7 +19,7 @@ export interface FilterChip {
 
 /**
  * Flattens the active filters into removable chips. `value: null` marks a
- * boolean group (favorites) that is cleared rather than having an item removed.
+ * boolean group (favorites, has video) that is cleared rather than having an item removed.
  */
 export function useFilterChips(filters: Ref<Filters>): {
   chips: Ref<FilterChip[]>
@@ -44,12 +44,15 @@ export function useFilterChips(filters: Ref<Filters>): {
     if (f.favoritesOnly) {
       out.push({ key: 'favoritesOnly', label: 'Favorites', group: 'favoritesOnly', value: null })
     }
+    if (f.hasVideo) {
+      out.push({ key: 'hasVideo', label: 'Has video', group: 'hasVideo', value: null })
+    }
     return out
   })
 
   function removeChip(chip: FilterChip): void {
     if (chip.value === null) {
-      filters.value = { ...filters.value, favoritesOnly: false }
+      filters.value = { ...filters.value, [chip.group]: false }
       return
     }
     const current = filters.value[chip.group] as unknown as string[]

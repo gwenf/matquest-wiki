@@ -98,6 +98,7 @@ export interface Filters {
   difficulties: Difficulty[]
   giNoGi: GiNoGi[]
   favoritesOnly: boolean
+  hasVideo: boolean
 }
 
 export function emptyFilters(): Filters {
@@ -110,6 +111,7 @@ export function emptyFilters(): Filters {
     difficulties: [],
     giNoGi: [],
     favoritesOnly: false,
+    hasVideo: false,
   }
 }
 
@@ -122,7 +124,8 @@ export function countActiveFilters(filters: Filters): number {
     filters.categories.length +
     filters.difficulties.length +
     filters.giNoGi.length +
-    (filters.favoritesOnly ? 1 : 0)
+    (filters.favoritesOnly ? 1 : 0) +
+    (filters.hasVideo ? 1 : 0)
   )
 }
 
@@ -152,6 +155,8 @@ export function matchesFilters(
   if (!passes(filters.difficulties, item.difficulty)) return false
   if (!passesGiNoGi(filters.giNoGi, item.giNoGi)) return false
   if (filters.favoritesOnly && !isFavorite(item)) return false
+  // Only moves carry videos, so this hides every drill.
+  if (filters.hasVideo && !(isMove(item) && (item.videos?.length ?? 0) > 0)) return false
 
   // A type-specific group, once used, implies you want that content type:
   // picking a move type hides drills, and picking a drill type hides moves.

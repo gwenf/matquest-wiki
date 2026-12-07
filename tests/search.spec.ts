@@ -245,3 +245,21 @@ describe('filterAndSearch', () => {
     expect(filterAndSearch(items, '', { ...emptyFilters(), favoritesOnly: true })).toEqual([])
   })
 })
+
+describe('has video filter', () => {
+  const video = { youtubeId: 'abcDEF12_-x', title: 'T', channelId: 'UCaaaaaaaaaaaaaaaaaaaaaa', kind: 'tutorial', gi: 'both', verifiedOn: '2026-12-06' } as const
+  const on = { ...emptyFilters(), hasVideo: true }
+  const never = (): boolean => false
+
+  it('keeps only moves that have at least one video', () => {
+    const base = move()
+    expect(matchesFilters({ ...base, videos: [video] }, on, never)).toBe(true)
+    expect(matchesFilters({ ...base, videos: [] }, on, never)).toBe(false)
+    expect(matchesFilters(base, on, never)).toBe(false)
+    expect(matchesFilters(base, emptyFilters(), never)).toBe(true)
+  })
+
+  it('counts as one active filter', () => {
+    expect(countActiveFilters(on)).toBe(1)
+  })
+})

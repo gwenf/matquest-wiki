@@ -79,6 +79,14 @@ function clearAll(): void {
           Favorites only
         </IonToggle>
       </IonItem>
+      <IonItem lines="none">
+        <IonToggle
+          :checked="filters.hasVideo"
+          @ion-change="filters = { ...filters, hasVideo: !filters.hasVideo }"
+        >
+          Has video
+        </IonToggle>
+      </IonItem>
     </IonList>
 
     <section class="group">

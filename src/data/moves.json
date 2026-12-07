@@ -232,7 +232,25 @@
       "omoplata",
       "kimura"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "oXXyf6QexDE",
+        "title": "7 Armbar Drills From Side Control And Knee On Belly",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "drill",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "hpHL6iFyq60",
+        "title": "Knee On Belly With Armbars by Luis Heredia",
+        "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "armbar-from-guard",
@@ -265,7 +283,25 @@
       "triangle-choke",
       "omoplata"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "XUrxSihViJI",
+        "title": "Fundamental Armbar from Full Guard for Beginners in BJJ",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "55Z5bDrhqws",
+        "title": "Closed Guard - Armbar and Dealing with a Standing Opponent",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "armbar-from-mount",
@@ -298,7 +334,25 @@
       "americana",
       "cross-collar-choke"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "7TGdRZfPD_I",
+        "title": "Basic BJJ Armbar from Full Mount",
+        "channelId": "UCzz9ku7ba7H1OBSuz94hrlg",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "SiYKgLe-gk8",
+        "title": "Setting up S-Mount Armbar with an Americana",
+        "channelId": "UCzz9ku7ba7H1OBSuz94hrlg",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "back-control",
@@ -400,7 +454,17 @@
       "s-mount",
       "elbow-knee-escape"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "0xsus1ksJSc",
+        "title": "Mount to Back Control",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "baseball-choke",
@@ -1146,7 +1210,25 @@
       "clinch-pummeling",
       "snap-down"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "tgIXxV6Ax1o",
+        "title": "Effective Double Leg Takedown for BJJ Beginners (No Knee Drop!)",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "3POIjOdgbxA",
+        "title": "Double Leg From Standing by Matt Arroyo",
+        "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "double-under-pass",
@@ -1274,7 +1356,25 @@
       "bridge-and-roll-escape",
       "half-guard"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "QRD3lfwntUY",
+        "title": "INSIDE ELBOW ESCAPE From BOTTOM MOUNT by Gordon Ryan",
+        "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+        "kind": "tutorial",
+        "gi": "no-gi",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "lSAYNVWIbnA",
+        "title": "Escaping the mount  Choosing the escape based on where their weight is placed",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "breakdown",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "electric-chair",
@@ -1372,7 +1472,17 @@
       "arm-drag",
       "seoi-nage"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "Ur55EzfW6jo",
+        "title": "How to do Fireman's Carry by Charles Negromonte",
+        "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+        "kind": "tutorial",
+        "gi": "no-gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "front-headlock",
@@ -1536,7 +1646,17 @@
       "collar-sleeve-guard",
       "de-la-riva-guard"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "H2udU0rEE4o",
+        "title": "A Simple and Easy Way to Pull Guard in BJJ",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "guard-retention",
@@ -1899,7 +2019,17 @@
       "guillotine-choke",
       "scissor-sweep"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "SM0pm_izzmk",
+        "title": "Foot placement for a good hip bump sweep",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "breakdown",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "john-wayne-sweep",
@@ -1963,7 +2093,25 @@
       "hip-bump-sweep",
       "omoplata"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "mVkKOPNGvjA",
+        "title": "Kimura From Closed Guard For White Belts (Small Details To Improve Success)",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "VG904IeScWE",
+        "title": "Kimura to Armbar from Bottom (Lachlan Giles)",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "knee-shield-half-guard",
@@ -2029,7 +2177,25 @@
       "side-control",
       "crossface"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "Hcjo1LI4LKw",
+        "title": "Knee through pass, and common issues (Lachlan Giles)",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "3C2I17zeCU8",
+        "title": "This is how to Knee Cut",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "no-gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "knee-tap",
@@ -2806,7 +2972,17 @@
       "knee-on-belly",
       "guard-passing"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "3KCm38aFuV8",
+        "title": "Side Control to Mount Transition for White Belts (Avoid 2 Costly Mistakes!)",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "pendulum-sweep",
@@ -2908,7 +3084,25 @@
       "bow-and-arrow-choke",
       "back-escape"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "176SLdBhj_A",
+        "title": "A Rear Naked Choke Tutorial",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "tutorial",
+        "gi": "no-gi",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "YMnPVye0Hs4",
+        "title": "Chin Strap Grip To Choke A Muscular Person",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "breakdown",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "reverse-de-la-riva-guard",
@@ -3104,7 +3298,25 @@
       "hip-bump-sweep",
       "cross-collar-choke"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "UBf7uF5x8GQ",
+        "title": "Scissor Sweep for BJJ White Belts (Try These Adjustments)",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "raKyncn_Sp4",
+        "title": "Scissor Sweep by Malachy Friedman",
+        "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "seatbelt-back-take",
@@ -3304,7 +3516,25 @@
       "guard-retention",
       "turtle"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "gnAhAdE_A90",
+        "title": "The best way to escape side control (Lachlan Giles)",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "5ALqUk9uefk",
+        "title": "How to Escape a Really Tight Side Control",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "side-control-to-knee-on-belly",
@@ -3371,7 +3601,17 @@
       "north-south-choke",
       "north-south-escape"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "vvZJYBd7z3o",
+        "title": "Side Control to North/South Position by Joao Crus",
+        "channelId": "UCAqme-CE-yLm01BV5nUjPPA",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "single-leg-defense",
@@ -3438,7 +3678,25 @@
       "single-leg-defense",
       "sprawl"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "64z25NDWlQo",
+        "title": "Single Leg Takedown For BJJ W/ Gi (Don't Double Butt Scoot)",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "mRIDD2zoKJ8",
+        "title": "How to Do the Single Leg Takedown with the Gi in BJJ",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "single-leg-x-guard",
@@ -3669,7 +3927,25 @@
       "lumberjack-sweep",
       "knee-slice-pass"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "nLonQ45zYy8",
+        "title": "3 Ways to Break the Closed Guard",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "y_XH2Qknulo",
+        "title": "Breaking Closed Guard For White Belts (Don't Make These 2 Mistakes)",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "straight-ankle-lock",
@@ -3935,7 +4211,25 @@
       "side-control",
       "knee-on-belly"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "LGwa2fQwWYc",
+        "title": "3 Variations of the toreando pass (Lachlan Giles)",
+        "channelId": "UCVX5F9uZyzzSI9juQRp_2Hw",
+        "kind": "tutorial",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "BZCnqNI9CVI",
+        "title": "Toreando Pass - Complete Guide",
+        "channelId": "UCBNsOFfO-TZDIpygfz5paaQ",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "triangle-choke",
@@ -3969,7 +4263,33 @@
       "spider-guard",
       "s-mount"
     ],
-    "type": "move"
+    "type": "move",
+    "videos": [
+      {
+        "youtubeId": "9pjdpFCr4UI",
+        "title": "No Gi Triangle Choke From Closed Guard",
+        "channelId": "UCGCZBBvu7ZnqHYHuScODbAQ",
+        "kind": "tutorial",
+        "gi": "no-gi",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "aR7JafPJ1lw",
+        "title": "How to Reliably Hit the Triangle Choke from the Overhook Grip in Closed Guard, with Jon Thomas",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "tutorial",
+        "gi": "gi",
+        "verifiedOn": "2026-12-06"
+      },
+      {
+        "youtubeId": "GzgQmvNMrxA",
+        "title": "Secrets of Tightening Your Triangle Choke",
+        "channelId": "UCXpu025o8edxR9b4NMbH11A",
+        "kind": "breakdown",
+        "gi": "both",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
   },
   {
     "id": "tripod-sweep",
