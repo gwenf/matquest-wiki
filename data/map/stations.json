@@ -12,5 +12,8 @@
   { "id": "triangle-choke", "zone": "submissions" },
   { "id": "armbar", "zone": "submissions" },
   { "id": "kimura", "zone": "submissions" },
-  { "id": "rear-naked-choke", "zone": "submissions" }
+  { "id": "rear-naked-choke", "zone": "submissions" },
+  { "id": "americana", "zone": "submissions" },
+  { "id": "cross-collar-choke", "zone": "submissions" },
+  { "id": "arm-triangle-choke", "zone": "submissions" }
 ]

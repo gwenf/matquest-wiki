@@ -1,11 +1,11 @@
 {
   "width": 1000,
-  "height": 770,
+  "height": 850,
   "bands": {
     "standing": [0, 128],
     "guard": [128, 290],
     "top": [290, 640],
-    "submissions": [640, 770]
+    "submissions": [640, 850]
   },
   "stations": {
     "standing": [500, 70],
@@ -21,7 +21,10 @@
     "triangle-choke": [110, 700],
     "armbar": [330, 700],
     "kimura": [640, 700],
-    "rear-naked-choke": [880, 700]
+    "rear-naked-choke": [880, 700],
+    "americana": [490, 700],
+    "cross-collar-choke": [185, 790],
+    "arm-triangle-choke": [390, 790]
   },
   "tracks": {
     "standing>double-leg": { "mode": "dv" },
@@ -36,6 +39,35 @@
     "mount>elbow-knee-escape": { "offset": [0, -10] },
     "north-south>kimura": { "end": [14, 0] },
     "side-control>kimura": { "offset": [4, 0] },
-    "mount>back-take-from-mount": { "offset": [0, 9] }
+    "mount>back-take-from-mount": { "offset": [0, 9] },
+    "standing>single-leg": { "mode": "dv", "offset": [10, 0] },
+    "standing>high-crotch": { "mode": "dv", "offset": [20, 0] },
+    "standing>fireman-carry": { "mode": "dv", "offset": [30, 0] },
+    "standing>ankle-pick": { "offset": [-8, 0] },
+    "open-guard>technical-stand-up": { "offset": [-18, 0] },
+    "closed-guard>pendulum-sweep": { "offset": [-10, 0] },
+    "closed-guard>lumberjack-sweep": { "offset": [20, 0] },
+    "mount>bridge-and-roll-escape": { "offset": [-19, 0] },
+    "mount>upa-escape": { "offset": [-27, 0] },
+    "open-guard>double-under-pass": { "offset": [21, 0] },
+    "open-guard>over-under-pass": { "offset": [30, 0] },
+    "open-guard>leg-drag-pass": { "offset": [39, 0] },
+    "open-guard>smash-pass": { "offset": [3, 0] },
+    "half-guard>underhook-half-guard-sweep": { "offset": [12, 0] },
+    "half-guard>john-wayne-sweep": { "offset": [0, 0] },
+    "half-guard>waiter-sweep": { "offset": [48, 0] },
+    "half-guard>long-step-pass": { "offset": [-12, 0] },
+    "back-control>back-escape": { "offset": [-14, 0] },
+    "north-south>north-south-escape": { "mode": "vd", "offset": [-10, 0], "end": [40, 0] },
+    "knee-on-belly>knee-on-belly-escape": { "offset": [-30, 0] },
+    "turtle>granby-roll": { "offset": [0, 9] },
+    "closed-guard>omoplata-sweep": { "mode": "vd", "offset": [0, 10], "end": [-30, 0] },
+    "open-guard>overhead-sweep": { "mode": "vd", "offset": [-30, 0], "end": [0, 0] },
+    "open-guard>collar-drag": { "offset": [55, 0], "end": [12, -6] },
+    "side-control>americana": { "mode": "vd", "offset": [-40, 0], "end": [0, 0] },
+    "mount>americana": { "mode": "vd", "offset": [20, 0], "end": [0, 0] },
+    "mount>cross-collar-choke": { "mode": "dv", "offset": [-10, 0], "end": [28, 0] },
+    "closed-guard>cross-collar-choke": { "offset": [-25, 0], "end": [14, 0] },
+    "mount>arm-triangle-choke": { "mode": "dv", "offset": [16, 0], "end": [-14, 0] }
   }
 }

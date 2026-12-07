@@ -7,7 +7,7 @@ this is a separate check.
 
 - **3032** resolved custom properties and painted surfaces compared against `design/tokens.mjs`
 - **917** computed element colours inspected across the DOM and every shadow root
-- **284** distinct screen colours above 0.3% coverage checked against the palette
+- **285** distinct screen colours above 0.3% coverage checked against the palette
 - **88** Ionic stock colours treated as leak markers, parsed from Ionic's own stylesheets
 
 ## Result: clean

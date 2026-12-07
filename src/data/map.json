@@ -1,6 +1,6 @@
 {
   "width": 1000,
-  "height": 770,
+  "height": 850,
   "bands": [
     {
       "zone": "standing",
@@ -20,7 +20,7 @@
     {
       "zone": "submissions",
       "y0": 640,
-      "y1": 770
+      "y1": 850
     }
   ],
   "stations": [
@@ -117,6 +117,24 @@
       "zone": "submissions",
       "x": 880,
       "y": 700
+    },
+    {
+      "id": "americana",
+      "zone": "submissions",
+      "x": 490,
+      "y": 700
+    },
+    {
+      "id": "cross-collar-choke",
+      "zone": "submissions",
+      "x": 185,
+      "y": 790
+    },
+    {
+      "id": "arm-triangle-choke",
+      "zone": "submissions",
+      "x": 390,
+      "y": 790
     }
   ],
   "tracks": [
@@ -524,6 +542,516 @@
         ],
         "b": [
           0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "standing>single-leg",
+      "move": "single-leg",
+      "from": "standing",
+      "to": "side-control",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          10,
+          0
+        ],
+        "b": [
+          10,
+          0
+        ]
+      }
+    },
+    {
+      "id": "standing>high-crotch",
+      "move": "high-crotch",
+      "from": "standing",
+      "to": "side-control",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          20,
+          0
+        ],
+        "b": [
+          20,
+          0
+        ]
+      }
+    },
+    {
+      "id": "standing>fireman-carry",
+      "move": "fireman-carry",
+      "from": "standing",
+      "to": "side-control",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          30,
+          0
+        ],
+        "b": [
+          30,
+          0
+        ]
+      }
+    },
+    {
+      "id": "standing>ankle-pick",
+      "move": "ankle-pick",
+      "from": "standing",
+      "to": "open-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -8,
+          0
+        ],
+        "b": [
+          -8,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>bridge-and-roll-escape",
+      "move": "bridge-and-roll-escape",
+      "from": "mount",
+      "to": "closed-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -19,
+          0
+        ],
+        "b": [
+          -19,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>upa-escape",
+      "move": "upa-escape",
+      "from": "mount",
+      "to": "closed-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -27,
+          0
+        ],
+        "b": [
+          -27,
+          0
+        ]
+      }
+    },
+    {
+      "id": "back-control>back-escape",
+      "move": "back-escape",
+      "from": "back-control",
+      "to": "half-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -14,
+          0
+        ],
+        "b": [
+          -14,
+          0
+        ]
+      }
+    },
+    {
+      "id": "knee-on-belly>knee-on-belly-escape",
+      "move": "knee-on-belly-escape",
+      "from": "knee-on-belly",
+      "to": "open-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -30,
+          0
+        ],
+        "b": [
+          -30,
+          0
+        ]
+      }
+    },
+    {
+      "id": "north-south>north-south-escape",
+      "move": "north-south-escape",
+      "from": "north-south",
+      "to": "open-guard",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -10,
+          0
+        ],
+        "b": [
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "id": "turtle>sit-out",
+      "move": "sit-out",
+      "from": "turtle",
+      "to": "standing",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "turtle>granby-roll",
+      "move": "granby-roll",
+      "from": "turtle",
+      "to": "open-guard",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          9
+        ],
+        "b": [
+          0,
+          9
+        ]
+      }
+    },
+    {
+      "id": "open-guard>technical-stand-up",
+      "move": "technical-stand-up",
+      "from": "open-guard",
+      "to": "standing",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -18,
+          0
+        ],
+        "b": [
+          -18,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>pendulum-sweep",
+      "move": "pendulum-sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -10,
+          0
+        ],
+        "b": [
+          -10,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>lumberjack-sweep",
+      "move": "lumberjack-sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          20,
+          0
+        ],
+        "b": [
+          20,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>omoplata-sweep",
+      "move": "omoplata-sweep",
+      "from": "closed-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          0,
+          10
+        ],
+        "b": [
+          -30,
+          0
+        ]
+      }
+    },
+    {
+      "id": "half-guard>underhook-half-guard-sweep",
+      "move": "underhook-half-guard-sweep",
+      "from": "half-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          12,
+          0
+        ],
+        "b": [
+          12,
+          0
+        ]
+      }
+    },
+    {
+      "id": "half-guard>john-wayne-sweep",
+      "move": "john-wayne-sweep",
+      "from": "half-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "half-guard>waiter-sweep",
+      "move": "waiter-sweep",
+      "from": "half-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          48,
+          0
+        ],
+        "b": [
+          48,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>overhead-sweep",
+      "move": "overhead-sweep",
+      "from": "open-guard",
+      "to": "mount",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -30,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>double-under-pass",
+      "move": "double-under-pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          21,
+          0
+        ],
+        "b": [
+          21,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>over-under-pass",
+      "move": "over-under-pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          30,
+          0
+        ],
+        "b": [
+          30,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>leg-drag-pass",
+      "move": "leg-drag-pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          39,
+          0
+        ],
+        "b": [
+          39,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>smash-pass",
+      "move": "smash-pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          3,
+          0
+        ],
+        "b": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "half-guard>long-step-pass",
+      "move": "long-step-pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -12,
+          0
+        ],
+        "b": [
+          -12,
+          0
+        ]
+      }
+    },
+    {
+      "id": "open-guard>collar-drag",
+      "move": "collar-drag",
+      "from": "open-guard",
+      "to": "back-control",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          55,
+          0
+        ],
+        "b": [
+          12,
+          -6
+        ]
+      }
+    },
+    {
+      "id": "side-control>americana",
+      "move": "americana",
+      "from": "side-control",
+      "to": "americana",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          -40,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>americana",
+      "move": "americana",
+      "from": "mount",
+      "to": "americana",
+      "routing": {
+        "mode": "vd",
+        "a": [
+          20,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>cross-collar-choke",
+      "move": "cross-collar-choke",
+      "from": "mount",
+      "to": "cross-collar-choke",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          -10,
+          0
+        ],
+        "b": [
+          28,
+          0
+        ]
+      }
+    },
+    {
+      "id": "closed-guard>cross-collar-choke",
+      "move": "cross-collar-choke",
+      "from": "closed-guard",
+      "to": "cross-collar-choke",
+      "routing": {
+        "mode": "auto",
+        "a": [
+          -25,
+          0
+        ],
+        "b": [
+          14,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mount>arm-triangle-choke",
+      "move": "arm-triangle-choke",
+      "from": "mount",
+      "to": "arm-triangle-choke",
+      "routing": {
+        "mode": "dv",
+        "a": [
+          16,
+          0
+        ],
+        "b": [
+          -14,
           0
         ]
       }
