@@ -184,7 +184,10 @@ YouTube" rows on a move.
 
 - **GitHub Pages is the only build with a base path.** `build:pages` sets
   `GITHUB_PAGES=true`, which makes Vite's `base` `/matquest-wiki/`; it then
-  copies `index.html` to `404.html` so deep links load the app. Never hardcode a
+  copies `index.html` to `404.html` so deep links load the app. It also copies it to
+  `tabs/<name>/index.html` for each fixed tab route, so shared links answer 200
+  and get link previews; a new fixed route goes in `STATIC_ROUTES` in
+  `scripts/build-pages.mjs`. Never hardcode a
   leading-slash URL to a file in `public/` — use a relative path or
   `import.meta.env.BASE_URL`. Router paths (`/tabs/...`) are fine as they are.
 
